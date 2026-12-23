@@ -1,0 +1,122 @@
+{
+  "size": {
+    "w": 4096,
+    "h": 4096
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_kpe6bv",
+      "x": 0.09889421729688111,
+      "y": 0.3172570492025144,
+      "layer": "default",
+      "link": "The Solemn Sphere",
+      "iconKey": "pinRed",
+      "tooltip": "The Solemn Sphere",
+      "minZoom": 0.4,
+      "tooltipAlwaysOn": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_a58hv3",
+      "x": 0.19302242802763764,
+      "y": 0.42363240706293714,
+      "layer": "default",
+      "link": "",
+      "iconKey": "pinRed",
+      "tooltip": "Town Hall",
+      "minZoom": 0.4
+    },
+    {
+      "type": "pin",
+      "id": "marker_lw6ofk",
+      "x": 0.5909515623441359,
+      "y": 0.29993133903974734,
+      "layer": "default",
+      "link": "",
+      "iconKey": "pinRed",
+      "tooltip": "Barracks",
+      "minZoom": 0.4
+    },
+    {
+      "type": "pin",
+      "id": "marker_az7zlg",
+      "x": 0.7433568404959957,
+      "y": 0.12609146926775056,
+      "layer": "default",
+      "link": "",
+      "iconKey": "pinRed",
+      "tooltip": "Captain Hashimoto's House",
+      "minZoom": 0.4
+    },
+    {
+      "type": "pin",
+      "id": "marker_89zad1",
+      "x": 0.6748569638384494,
+      "y": 0.7103869661220106,
+      "layer": "default",
+      "link": "",
+      "iconKey": "pinRed",
+      "tooltip": "Gizmo's House",
+      "minZoom": 0.4
+    }
+  ],
+  "bases": [
+    {
+      "path": "z_assets/images/Port 7/IMG-Port 7 Map-20260724031324762.webp"
+    }
+  ],
+  "overlays": [],
+  "activeBase": "z_assets/images/Port 7/IMG-Port 7 Map-20260724031324762.webp",
+  "measurement": {
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false,
+    "displayUnit": "km"
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": [],
+  "deleted": [
+    {
+      "id": "undo_oot6ru",
+      "label": "Delete marker",
+      "createdAt": "2026-08-06T13:45:01.382Z",
+      "payload": {
+        "kind": "marker",
+        "marker": {
+          "id": "marker_3st6zi",
+          "x": 0.6464713715046605,
+          "y": 0.3901891094420601,
+          "layer": "default",
+          "link": "",
+          "iconKey": "pinRed",
+          "tooltip": "",
+          "anchorSpace": "viewport",
+          "hudX": 485.5,
+          "hudY": 181.828125,
+          "hudModeX": "right",
+          "hudModeY": "top",
+          "hudLastWidth": 751,
+          "hudLastHeight": 466
+        },
+        "index": 2
+      }
+    }
+  ]
+}

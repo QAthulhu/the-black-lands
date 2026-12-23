@@ -1,0 +1,50 @@
+{
+  "size": {
+    "w": 2048,
+    "h": 1536
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_rshfy2",
+      "x": 0.5156443549397748,
+      "y": 0.4397519142352941,
+      "layer": "default",
+      "link": "",
+      "iconKey": "pinRed",
+      "tooltip": "Feywilds",
+      "tooltipAlwaysOn": true
+    }
+  ],
+  "bases": [
+    {
+      "path": "z_assets/images/Faerun Map/IMG-Faerun Map-20260713175514537.png"
+    }
+  ],
+  "overlays": [],
+  "activeBase": "z_assets/images/Faerun Map/IMG-Faerun Map-20260713175514537.png",
+  "measurement": {
+    "displayUnit": "km",
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": []
+}
