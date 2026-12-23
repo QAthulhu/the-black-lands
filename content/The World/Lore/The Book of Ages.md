@@ -3,7 +3,7 @@ publish: true
 title: The Book of Ages
 description: The story detailing the creation of the world.
 created: 2026-12-18T21:01:37.626Z
-modified: 2026-12-18T21:01:37.626Z
+modified: 2026-12-23T12:01:12.922Z
 ---
 
 > [!infobox]

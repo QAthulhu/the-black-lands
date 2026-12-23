@@ -2,7 +2,7 @@
 publish: true
 title: Grindle, the Strange One
 created: 2026-12-18T21:01:36.252Z
-modified: 2026-12-18T21:01:36.252Z
+modified: 2026-12-23T12:01:12.887Z
 ---
 
 
