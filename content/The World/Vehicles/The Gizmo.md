@@ -1,7 +1,7 @@
 ---
 publish: true
 description: The airship of [[The Party of Heroes]].
-created: 2025-06-27T14:35:39.745Z
+created: 2026-12-18T21:00:19.496Z
 modified: 2026-12-18T21:00:19.496Z
 ---
 

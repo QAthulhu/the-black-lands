@@ -1,7 +1,7 @@
 ---
 publish: true
 description: A group of potato farmers try to go about their day.
-created: 2026-12-18T16:57:10.404Z
+created: 2026-12-18T17:05:16.206Z
 modified: 2026-12-18T17:05:16.206Z
 ---
 

@@ -2,7 +2,7 @@
 publish: true
 title: The Dai Lo's Son
 created: 2026-06-14
-modified: 2026-12-18T15:47:33.926Z
+modified: 2026-12-23T09:47:12.885Z
 ---
 
 
@@ -10,29 +10,22 @@ modified: 2026-12-18T15:47:33.926Z
 ![[THOF - S01E04 - AW - 06-07-26#Summary]]
 
 ## Player Characters
-| Name                                                               | Class                                                                                                                                                  | Race                                                       | Description                                                                         | Player |
-| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------- | ----------------------------------------------------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Alyx Featherpaw.md\|Alyx Featherpaw]]       | [[z_assets/CLI/classes/rogue.md\|Rogue]] ([[z_assets/CLI/classes/rogue-swashbuckler-xge.md\|Swashbuckler]])                                            | [[z_assets/CLI/races/tabaxi-mpmm.md\|Tabaxi]]              | A tabaxi thief on the search for her parents.                                       | Mia    |
-| [[_Players and PCs/PCs/Dakresh.md\|Dakresh]]                       | [[z_assets/CLI/classes/warlock.md\|Warlock]] ([[z_assets/CLI/classes/warlock-the-fathomless-tce.md\|The Fathomless]])                                  | [[z_assets/CLI/races/hobgoblin-mpmm.md\|Hobgoblin]]        | A former dockhand that made a deal with an entity of the depths.
-                   | Pando  |
-| [[_Players and PCs/PCs/Franklyn Woo.md\|Franklyn Woo]]             | [[z_assets/CLI/classes/ranger.md\|Ranger]] ([[z_assets/CLI/classes/ranger-swarmkeeper-tce.md\|Swarmkeeper]])                                           | [[z_assets/CLI/races/human.md\|Human]]                     | A courier of the [[Woo Clan]] with a penchant for breaking shins.                   | Igi    |
-| [[_Players and PCs/PCs/Manny the Manotaur.md\|Manny the Manotaur]] | [[z_assets/CLI/classes/barbarian.md\|Barbarian]] ([[z_assets/CLI/classes/barbarian-path-of-the-totem-warrior.md\|Path of the Totem Warrior]])          | [[centaur-mpmm\|Centaur]]-[[minotaur-mpmm\|Minotaur]]      | An outcast of the [[Windhoof]], he seeks to bring home a trophy to earn his place.
- | Toplis |
-| [[_Players and PCs/PCs/Maya intra Meti.md\|Maya intra Meti]]       | [[z_assets/CLI/classes/wizard.md\|Wizard]] ([[z_assets/CLI/classes/wizard-order-of-scribes-tce.md\|Order of Scribes]])                                 | [[z_assets/CLI/races/human.md\|Human]]                     | A Scribe Wizard in search of purpose and knowledge.
-                                | Leo    |
-| [[_Players and PCs/PCs/Petal Bramblefoot.md\|Petal Bramblefoot]]   | [[fighter\|Fighter]]/[[z_assets/CLI/classes/druid\|Druid]] ([[fighter-battle-master\|Battle Master]]/[[druid-circle-of-spores-tce\|Circle of Spores]]) | [[z_assets/CLI/races/halfling-stout.md\|Halfling (Stout)]] | A former pit fighter-turned florist and part-time grudgby player.                   | Thea   |
-| [[_Players and PCs/PCs/Xiān Wáng Zuò.md\|Xiān Wáng Zuò]]           | [[z_assets/CLI/classes/cleric.md\|Cleric]] ([[z_assets/CLI/classes/cleric-life-domain.md\|Life Domain]])                                               | [[z_assets/CLI/races/yuan-ti-mpmm.md\|Yuan-Ti]]            | An outcast on the run from his family's death.
-                                     | Jham   |
-| [[_Players and PCs/PCs/Yuri Skorinov.md\|Yuri Skorinov]]           | [[z_assets/CLI/classes/fighter.md\|Fighter]] ([[z_assets/CLI/classes/fighter-battle-master.md\|Battle Master]])                                        | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]]            | A member of the [[Windhoof Clan]] on a mission across [[Faerûn]].
-                  | Thorr  |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Alyx Featherpaw\|Alyx Featherpaw]]|[[z_assets/CLI/classes/rogue-swashbuckler-xge\|Swashbuckler]] [[z_assets/CLI/classes/rogue\|Rogue]]|[[z_assets/CLI/races/tabaxi-mpmm\|Tabaxi]]|A tabaxi thief on the search for her parents.|Mia|
+|[[_Players and PCs/PCs/Dakresh\|Dakresh]]|[[z_assets/CLI/classes/warlock-the-fathomless-tce\|The Fathomless]] [[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/hobgoblin-mpmm\|Hobgoblin]]|A former dockhand that made a deal with an entity of the depths.|Pando|
+|[[_Players and PCs/PCs/Franklyn Woo\|Franklyn Woo]]|[[z_assets/CLI/classes/ranger-swarmkeeper-tce\|Swarmkeeper]] [[z_assets/CLI/classes/ranger\|Ranger]]|[[z_assets/CLI/races/human\|Human]]|A courier of the [[Woo Clan\|Woo Clan]] with a penchant for breaking shins.|Igi|
+|[[_Players and PCs/PCs/Manny the Manotaur\|Manny the Manotaur]]|[[z_assets/CLI/classes/barbarian-path-of-the-totem-warrior\|Path of the Totem Warrior]] [[z_assets/CLI/classes/barbarian\|Barbarian]]|[[centaur-mpmm\|Centaur]]-[[minotaur-mpmm\|Minotaur]]|An outcast of the [[Windhoof\|Windhoof]], he seeks to bring home a trophy to earn his place.|Toplis|
+|[[_Players and PCs/PCs/Maya intra Meti\|Maya intra Meti]]|[[z_assets/CLI/classes/wizard-order-of-scribes-tce\|Order of Scribes]] [[z_assets/CLI/classes/wizard\|Wizard]]|[[z_assets/CLI/races/human\|Human]]|A Scribe Wizard in search of purpose and knowledge.|Leo|
+|[[_Players and PCs/PCs/Petal Bramblefoot\|Petal Bramblefoot]]|[[fighter-battle-master\|Battle Master]] [[fighter\|Fighter]] / [[druid-circle-of-spores-tce\|Circle of Spores]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/halfling-stout\|Halfling (Stout)]]|A former pit fighter-turned florist and part-time grudgby player.|Thea|
+|[[_Players and PCs/PCs/Xiān Wáng Zuò\|Xiān Wáng Zuò]]|[[z_assets/CLI/classes/cleric-life-domain\|Life Domain]] [[z_assets/CLI/classes/cleric\|Cleric]]|[[z_assets/CLI/races/yuan-ti-mpmm\|Yuan-Ti]]|An outcast on the run from his family's death.|Jham|
+|[[_Players and PCs/PCs/Yuri Skorinov\|Yuri Skorinov]]|[[z_assets/CLI/classes/fighter-battle-master\|Battle Master]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|A member of the [[Windhoof Clan\|Windhoof Clan]] on a mission across [[Faerûn\|Faerûn]].|Thorr|
 
 ## NPCs
-| Name                                                   | Class                                  | Race                                         | Description                             | Occupation                           |
-| ------------------------------------------------------ | -------------------------------------- | -------------------------------------------- | --------------------------------------- | ------------------------------------ |
-| [[The World/NPCs/Jack Woo.md\|Jack Woo]]               |                                        | Human                                        | The [[Dai Lo]] of the [[Woo Clan]]      | [[The World/Lore/Dai Lo.md\|Dai Lo]] |
-| [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]] | [[z_assets/CLI/classes/bard.md\|Bard]] | [[z_assets/CLI/races/halfling.md\|Halfling]] | A traveling bard and a gambling addict. | Adventurer                           |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[The World/NPCs/Jack Woo\|Jack Woo]]||Human|The [[Dai Lo\|Dai Lo]] of the [[Woo Clan\|Woo Clan]]|[[The World/Lore/Dai Lo\|Dai Lo]]|
+|[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|[[z_assets/CLI/classes/bard-college-of-eloquence-tce\|College of Eloquence]] [[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/halfling\|Halfling]]|A traveling bard and a gambling addict.|Adventurer|
 
 ## Locations
 | Name                                                      | Description                                                                  |

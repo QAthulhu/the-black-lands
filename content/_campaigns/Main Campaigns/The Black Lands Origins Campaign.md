@@ -1,7 +1,7 @@
 ---
 publish: true
 description: The origins of [[The Party of Heroes]].
-created: 2026-12-18T16:57:10.046Z
+created: 2026-12-18T16:57:10.047Z
 modified: 2026-12-18T16:57:10.047Z
 ---
 

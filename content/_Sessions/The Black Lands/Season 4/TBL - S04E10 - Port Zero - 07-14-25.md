@@ -2,7 +2,7 @@
 publish: true
 title: Port Zero
 created: 2025-07-14
-modified: 2026-12-18T15:47:32.783Z
+modified: 2026-12-23T09:47:12.771Z
 ---
 
 
@@ -10,20 +10,18 @@ modified: 2026-12-18T15:47:32.783Z
 ![[TBL - S02 - Epilogue - 08-25-24#^summary]]
 
 ## Player Characters
-| Name                                                                             | Class                                                                                                                    | Race                                            | Description                                                              | Player |
-| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------- | ------------------------------------------------------------------------ | ------ |
-| [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]] | [[z_assets/CLI/classes/druid.md\|Druid]] ([[z_assets/CLI/classes/druid-circle-of-the-moon.md\|Circle of the Moon]])      | [[z_assets/CLI/races/half-elf.md\|Half-Elf]]    | Half-Elf druid on a search to find her destiny.                          | Mia    |
-| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                             | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] ([[z_assets/CLI/classes/sorcerer-wild-magic.md\|Wild Magic]])             | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]] | Centaur Sorcerer whose courage and strength is only beaten by her heart. | Thea   |
-| [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]]                 | [[z_assets/CLI/classes/rogue.md\|Rogue]] ([[z_assets/CLI/classes/rogue-arcane-trickster.md\|Arcane Trickster]])          | [[z_assets/CLI/races/human.md\|Human]]          | A member of the [[Takers Guild]].                                        | Leo    |
-| [[_Players and PCs/PCs/Ovo.md\|Ovo]]                                             | [[z_assets/CLI/classes/ranger.md\|Ranger]] ([[z_assets/CLI/classes/ranger-fey-wanderer-tce.md\|Fey Wanderer]])           | Owlin                                           | A mystical guardian charged with protecting [[John Faruz]].              | Thorr  |
-| [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]]                           | [[z_assets/CLI/classes/bard.md\|Bard]] ([[z_assets/CLI/classes/bard-college-of-eloquence-tce.md\|College of Eloquence]]) | [[z_assets/CLI/races/halfling.md\|Halfling]]    | A traveling bard and a gambling addict.                                  | TJ     |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
+|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|[[z_assets/CLI/classes/sorcerer-wild-magic\|Wild Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Thea|
+|[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|[[z_assets/CLI/classes/rogue-arcane-trickster\|Arcane Trickster]] [[z_assets/CLI/classes/rogue\|Rogue]]|[[z_assets/CLI/races/human\|Human]]|A member of the [[Takers Guild\|Takers Guild]].|Leo|
+|[[_Players and PCs/PCs/Ovo\|Ovo]]|[[z_assets/CLI/classes/ranger-fey-wanderer-tce\|Fey Wanderer]] [[z_assets/CLI/classes/ranger\|Ranger]]|Owlin|A mystical guardian charged with protecting [[John Faruz\|John Faruz]].|Thorr|
+|[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|[[z_assets/CLI/classes/bard-college-of-eloquence-tce\|College of Eloquence]] [[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/halfling\|Halfling]]|A traveling bard and a gambling addict.|TJ|
 
 ## NPCs
-| Name                                 | Class | Race                                         | Description                                                 | Occupation |
-| ------------------------------------ | ----- | -------------------------------------------- | ----------------------------------------------------------- | ---------- |
-| [[The World/NPCs/Grease.md\|Grease]] |       | [[z_assets/CLI/races/half-orc.md\|Half-Orc]] | [[Gizmo]]'s former assisstant and mechanic of [[The Gizmo]] | Mechanic   |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[The World/NPCs/Grease\|Grease]]||[[z_assets/CLI/races/half-orc\|Half-Orc]]|[[Gizmo\|Gizmo]]'s former assisstant and mechanic of [[The Gizmo\|The Gizmo]]|Mechanic|
 
 ## Locations
 | Name                                        | Description                         |

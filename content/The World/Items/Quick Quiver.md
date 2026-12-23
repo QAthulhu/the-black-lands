@@ -3,7 +3,7 @@ publish: true
 aliases:
   - ""
 description: A bow and arrow created by [[Copernicus]].
-created: 2026-12-18T21:01:38.932Z
+created: 2026-12-18T21:01:38.933Z
 modified: 2026-12-18T21:01:38.933Z
 ---
 

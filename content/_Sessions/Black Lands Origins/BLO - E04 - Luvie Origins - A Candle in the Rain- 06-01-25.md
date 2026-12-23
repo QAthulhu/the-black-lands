@@ -2,7 +2,7 @@
 publish: true
 title: Luvie Origins - A Candle in the Rain
 created: 2025-06-01
-modified: 2026-12-18T15:46:55.782Z
+modified: 2026-12-23T09:47:12.907Z
 ---
 
 
@@ -10,23 +10,19 @@ modified: 2026-12-18T15:46:55.782Z
 ![[BLO - E03 - Luvie Origins - The Last Joy - 05-11-25#Summary]]
 
 ## Player Characters
-| Name                                                     | Class                                                                                                                               | Race                                         | Description                              | Player |
-| -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | ---------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Ashtaron Vire.md\|Ashtaron Vire]] | Sorcadin ()                                                                                                                         | [[z_assets/CLI/races/tiefling.md\|Tiefling]] |                                          | Thorr  |
-| [[_Players and PCs/PCs/Dirge.md\|Dirge]]                 | [[z_assets/CLI/classes/barbarian.md\|Barbarian]] ([[z_assets/CLI/classes/barbarian-path-of-the-zealot-xge.md\|Path of the Zealot]]) | [[z_assets/CLI/races/tiefling.md\|Tiefling]] | A lieutenant of [[The Nine Scars]].
-     | Leo    |
-| [[_Players and PCs/PCs/Kale.md\|Kale]]                   | [[z_assets/CLI/classes/fighter.md\|Fighter]] ([[z_assets/CLI/classes/fighter-samurai-xge.md\|Samurai]])                             | [[z_assets/CLI/races/tiefling.md\|Tiefling]] |                                          | Jet    |
-| [[_Players and PCs/PCs/Lilix Malorum.md\|Lilix Malorum]] | [[z_assets/CLI/classes/cleric.md\|Cleric]] ([[z_assets/CLI/classes/cleric-grave-domain-xge.md\|Grave Domain]])                      | [[z_assets/CLI/races/tiefling.md\|Tiefling]] |                                          | Thea   |
-| [[_Players and PCs/PCs/Thawne.md\|Thawne]]               | [[z_assets/CLI/classes/fighter.md\|Fighter]] (Echo Knight)                                                                          | [[z_assets/CLI/races/tiefling.md\|Tiefling]] | Tiefling general of [[The Nine Scars]].
- | Pando  |
-| [[_Players and PCs/PCs/Zlya Grimer.md\|Zlya Grimer]]     | [[z_assets/CLI/classes/warlock.md\|Warlock]] ([[z_assets/CLI/classes/warlock-the-fiend.md\|The Fiend]])                             | [[z_assets/CLI/races/tiefling.md\|Tiefling]] |                                          | Rio    |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Ashtaron Vire\|Ashtaron Vire]]|Sorcadin|[[z_assets/CLI/races/tiefling\|Tiefling]]||Thorr|
+|[[_Players and PCs/PCs/Dirge\|Dirge]]|[[z_assets/CLI/classes/barbarian-path-of-the-zealot-xge\|Path of the Zealot]] [[z_assets/CLI/classes/barbarian\|Barbarian]]|[[z_assets/CLI/races/tiefling\|Tiefling]]|A lieutenant of [[The Nine Scars\|The Nine Scars]].|Leo|
+|[[_Players and PCs/PCs/Kale\|Kale]]|[[z_assets/CLI/classes/fighter-samurai-xge\|Samurai]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/tiefling\|Tiefling]]||Jet|
+|[[_Players and PCs/PCs/Lilix Malorum\|Lilix Malorum]]|[[z_assets/CLI/classes/cleric-grave-domain-xge\|Grave Domain]] [[z_assets/CLI/classes/cleric\|Cleric]]|[[z_assets/CLI/races/tiefling\|Tiefling]]||Thea|
+|[[_Players and PCs/PCs/Thawne\|Thawne]]|Echo Knight [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/tiefling\|Tiefling]]|Tiefling general of [[The Nine Scars\|The Nine Scars]].|Pando|
+|[[_Players and PCs/PCs/Zlya Grimer\|Zlya Grimer]]|[[z_assets/CLI/classes/warlock-the-fiend\|The Fiend]] [[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/tiefling\|Tiefling]]||Rio|
 
 ## NPCs
-| Name                               | Class                                    | Race                                         | Description                                                    | Occupation |
-| ---------------------------------- | ---------------------------------------- | -------------------------------------------- | -------------------------------------------------------------- | ---------- |
-| [[The World/NPCs/Luvie.md\|Luvie]] | [[z_assets/CLI/classes/rogue.md\|Rogue]] | [[z_assets/CLI/races/tiefling.md\|Tiefling]] | [[Leda Swanec]]'s lover and general of the armies of [[Hell]]. | General    |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[The World/NPCs/Luvie\|Luvie]]|[[z_assets/CLI/classes/rogue\|Rogue]]|[[z_assets/CLI/races/tiefling\|Tiefling]]|[[Leda Swanec\|Leda Swanec]]'s lover and general of the armies of [[Hell\|Hell]].|General|
 
 ## Locations
 | Name                                                                            | Description                                                                           |

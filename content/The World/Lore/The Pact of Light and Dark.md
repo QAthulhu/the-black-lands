@@ -1,7 +1,7 @@
 ---
 publish: true
 title: The Pact of Light and Dark
-created: 2026-12-18T21:01:37.913Z
+created: 2026-12-18T21:01:37.914Z
 modified: 2026-12-18T21:01:37.914Z
 ---
 

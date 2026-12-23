@@ -1,6 +1,6 @@
 ---
 publish: true
-created: 2026-03-04T19:41:41.688Z
+created: 2026-12-04T17:06:59.454Z
 modified: 2026-12-04T17:06:59.454Z
 ---
 
@@ -67,3 +67,4 @@ modified: 2026-12-04T17:06:59.454Z
 |September 27, 2026|Silence of the Yams|1|[[_Sessions/One Shots/Silence of the Yams/SOTY - S01E01 - Air Spud - 09-27-26\|Air Spud]]|
 |October 04, 2026|The Heart of Faerun|14|[[_Sessions/The Heart of Faerun/THOF - S01E14 - AW - 10-04-26\|AW]]|
 |October 11, 2026|The Iron Hunt|1|[[_Sessions/One Shots/The Iron Hunt/TIH - S01E01 - aw - 10-11-26\|aw]]|
+|December 20, 2026|The Greatest Joe Man|1|[[_Sessions/One Shots/The Greatest Joe Man/TGJM - S01E01 - Anointing - 12-20-26\|Anointing]]|

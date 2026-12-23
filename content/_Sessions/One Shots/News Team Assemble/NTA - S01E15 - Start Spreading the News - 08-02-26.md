@@ -2,19 +2,21 @@
 publish: true
 title: Start Spreading the News
 created: 2026-08-02
-modified: 2026-12-18T15:46:56.143Z
+modified: 2026-12-23T09:47:12.839Z
 ---
 
 
 ## Player Characters
-| Name | Class | Race | Description | Player |
-| ---- | ----- | ---- | ----------- | ------ |
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
 
+Dataview: No results to show for table query.
 
 ## NPCs
-| Name | Class | Race | Description | Occupation |
-| ---- | ----- | ---- | ----------- | ---------- |
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
 
+Dataview: No results to show for table query.
 
 ## Locations
 | Name                                    | Description                                               |

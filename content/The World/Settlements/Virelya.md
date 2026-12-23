@@ -1,7 +1,7 @@
 ---
 publish: true
 description: A city once ruled by [[The Dusk Reavers]] but has gained independence.
-created: 2026-06-19T16:00:37.343Z
+created: 2026-12-12T20:21:18.788Z
 modified: 2026-12-12T20:21:18.788Z
 ---
 

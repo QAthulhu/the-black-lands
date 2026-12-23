@@ -1,0 +1,39 @@
+---
+publish: true
+title: The Wanderers' Song
+description: A scripture of Lathander for those driven from their homes.
+created: 2026-12-23T10:18:38.807Z
+modified: 2026-12-23T10:32:23.154Z
+---
+
+
+> [!infobox]
+> # The Wanderers' Song
+> ###### Details
+> Type | Stat |
+> ---|---|
+> Subtype | Song |
+> Creator | [[The World/Factions/Clergy of Lathander.md|Clergy of Lathander]] |
+> Location | [[The World/Settlements/Enchanted Kingdom.md|Enchanted Kingdom]] |
+
+# Overview
+A scripture of the teachings of Lathander, the Morninglord, for those driven from their homes. It is read in the little church of Dusk Creek, where the clergy found shelter.
+
+# Content
+The sun does not ask where you came from. It rises on you all the same.
+
+You were sent out of the city with nothing in your hands. Do not count it a curse. The door that shuts behind you is the road that walks you home.
+
+Where strangers open their doors, the Morninglord has gone ahead of you.
+
+Mend the roof, plant the field, and give thanks for every tall stalk of corn.
+
+Pray for the kings who wronged you, and for the sick ones too. The dawn rises on them all the same.
+
+The sun does not ask where you came from.
+
+# Associated Lore
+| Name                                                               | Type | Description                                       |
+| ------------------------------------------------------------------ | ---- | ------------------------------------------------- |
+| [[The World/Factions/Clergy of Lathander.md\|Clergy of Lathander]] | \-   | The clergy of Lathander in [[Enchanted Kingdom]]. |
+

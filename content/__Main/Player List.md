@@ -1,6 +1,6 @@
 ---
 publish: true
-created: 2026-07-13T17:00:31.181Z
+created: 2026-12-04T17:06:45.664Z
 modified: 2026-12-04T17:06:45.664Z
 ---
 
@@ -33,7 +33,14 @@ modified: 2026-12-04T17:06:45.664Z
 | [[_Players and PCs/PCs/Jace of the Hidden Valley.md\|Jace of the Hidden Valley]]                     | Igi    | [[z_assets/CLI/races/half-elf.md\|Half-Elf]]               | [[z_assets/CLI/classes/monk.md\|Monk]]                     | [[z_assets/CLI/classes/monk-way-of-shadow.md\|Way of Shadow]]                                            | 9     | [[The World/Settlements/Port 8.md\|Port 8]]               | \-     |
 | [[_Players and PCs/PCs/Jack Cole.md\|Jack Cole]]                                                     | Pao    | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]]             | \-                                                                                                       | 3     | [[The World/POI/Velmont Keep.md\|Velmont Keep]]           | \-     |
 | [[_Players and PCs/PCs/Jamila.md\|Jamila]]                                                           | TJ     | [[z_assets/CLI/races/half-orc.md\|Half-Orc]]               | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | \-                                                                                                       | 10    | [[The World/Regions/Pazunia.md\|Pazunia]]                 | \-     |
+| [[_Players and PCs/PCs/Joan.md\|Joan]]                                                               | Mia    | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | [[z_assets/CLI/classes/cleric-light-domain.md\|Light Domain]]                                            | 2     |                                                           | Alive  |
 | [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                                                   | Thorr  | [[human\|Human]]-[[aasimar-mpmm\|Aasimar]]                 | [[z_assets/CLI/classes/wizard.md\|Wizard]]                 | [[z_assets/CLI/classes/wizard-school-of-divination.md\|School of Divination]]                            | 9     | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
+| [[_Players and PCs/PCs/Jonas.md\|Jonas]]                                                             | Jham   | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | [[z_assets/CLI/classes/cleric-light-domain.md\|Light Domain]]                                            | 2     |                                                           | Alive  |
+| [[_Players and PCs/PCs/Jorah.md\|Jorah]]                                                             | Thea   | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | [[z_assets/CLI/classes/cleric-light-domain.md\|Light Domain]]                                            | 2     |                                                           | Alive  |
+| [[_Players and PCs/PCs/Joseph.md\|Joseph]]                                                           | Thorr  | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | [[z_assets/CLI/classes/cleric-light-domain.md\|Light Domain]]                                            | 2     |                                                           | Alive  |
+| [[_Players and PCs/PCs/Josephus.md\|Josephus]]                                                       | Toplis | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | [[z_assets/CLI/classes/cleric-light-domain.md\|Light Domain]]                                            | 2     |                                                           | Alive  |
+| [[_Players and PCs/PCs/Josiah.md\|Josiah]]                                                           | Leo    | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | [[z_assets/CLI/classes/cleric-light-domain.md\|Light Domain]]                                            | 2     |                                                           | Alive  |
+| [[_Players and PCs/PCs/Joss.md\|Joss]]                                                               | Igi    | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | [[z_assets/CLI/classes/cleric-light-domain.md\|Light Domain]]                                            | 2     |                                                           | Alive  |
 | [[_Players and PCs/PCs/Kale.md\|Kale]]                                                               | Jet    | [[z_assets/CLI/races/tiefling.md\|Tiefling]]               | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | [[z_assets/CLI/classes/fighter-samurai-xge.md\|Samurai]]                                                 | 20    | [[The World/Regions/Hell.md\|Hell]]                       | Alive  |
 | [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]]                                     | Leo    | [[z_assets/CLI/races/human.md\|Human]]                     | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | [[z_assets/CLI/classes/rogue-arcane-trickster.md\|Arcane Trickster]]                                     | 10    | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
 | [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                                                 | Rio    | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]             | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | [[z_assets/CLI/classes/cleric-life-domain.md\|Life Domain]]                                              | 10    | [[The World/Settlements/Port 7.md\|Port 7]]               | \-     |
@@ -74,22 +81,26 @@ modified: 2026-12-04T17:06:45.664Z
 | Igi    | [[_Players and PCs/PCs/Copernicus.md\|Copernicus]]                                                   | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]]       | 11    |
 | Igi    | [[_Players and PCs/PCs/Franklyn Woo.md\|Franklyn Woo]]                                               | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | 7     |
 | Igi    | [[_Players and PCs/PCs/Jace of the Hidden Valley.md\|Jace of the Hidden Valley]]                     | [[z_assets/CLI/classes/monk.md\|Monk]]                     | 9     |
+| Igi    | [[_Players and PCs/PCs/Joss.md\|Joss]]                                                               | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 2     |
 | Igi    | [[_Players and PCs/PCs/Rook Sandstone.md\|Rook Sandstone]]                                           | [[z_assets/CLI/classes/paladin.md\|Paladin]]               | 8     |
 | Igi    | [[_Players and PCs/PCs/Vladmir Rykov.md\|Vladmir Rykov]]                                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 5     |
 | Jet    | [[_Players and PCs/PCs/Kale.md\|Kale]]                                                               | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | 20    |
 | Jham   | [[_Players and PCs/PCs/Ariqun.md\|Ariqun]]                                                           | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]]       | 12    |
+| Jham   | [[_Players and PCs/PCs/Jonas.md\|Jonas]]                                                             | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 2     |
 | Jham   | [[_Players and PCs/PCs/Sergey Rykov.md\|Sergey Rykov]]                                               | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 5     |
 | Jham   | [[_Players and PCs/PCs/Xiān Wáng Zuò.md\|Xiān Wáng Zuò]]                                             | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 6     |
 | Jib    | [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]]                                     | [[z_assets/CLI/classes/warlock.md\|Warlock]]               | 9     |
 | Jib    | [[_Players and PCs/PCs/Nanduin.md\|Nanduin]]                                                         | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]]             | 8     |
 | Leo    | [[_Players and PCs/PCs/Dirge.md\|Dirge]]                                                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 20    |
 | Leo    | [[_Players and PCs/PCs/Hjalmar Tordorroch.md\|Hjalmar Tordorroch]]                                   | [[z_assets/CLI/classes/bard.md\|Bard]]                     | 5     |
+| Leo    | [[_Players and PCs/PCs/Josiah.md\|Josiah]]                                                           | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 2     |
 | Leo    | [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]]                                     | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | 10    |
 | Leo    | [[_Players and PCs/PCs/Maya intra Meti.md\|Maya intra Meti]]                                         | [[z_assets/CLI/classes/wizard.md\|Wizard]]                 | 6     |
 | Leo    | [[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain.md\|Seven Solemn Sun Fells The Mountain]] | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 8     |
 | Mia    | [[_Players and PCs/PCs/Alyx Featherpaw.md\|Alyx Featherpaw]]                                         | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | 6     |
 | Mia    | [[_Players and PCs/PCs/Barney Soggybottom.md\|Barney Soggybottom]]                                   | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | 5     |
 | Mia    | [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]]                     | [[z_assets/CLI/classes/druid.md\|Druid]]                   | 9     |
+| Mia    | [[_Players and PCs/PCs/Joan.md\|Joan]]                                                               | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 2     |
 | Mia    | [[_Players and PCs/PCs/Tatiana Rykov.md\|Tatiana Rykov]]                                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           |       |
 | Pando  | [[_Players and PCs/PCs/Cad Cloudpaw.md\|Cad Cloudpaw]]                                               | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | 8     |
 | Pando  | [[_Players and PCs/PCs/Dakresh.md\|Dakresh]]                                                         | [[z_assets/CLI/classes/warlock.md\|Warlock]]               | 6     |
@@ -101,11 +112,13 @@ modified: 2026-12-04T17:06:45.664Z
 | Rio    | [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                                                 | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 10    |
 | Rio    | [[_Players and PCs/PCs/Zlya Grimer.md\|Zlya Grimer]]                                                 | [[z_assets/CLI/classes/warlock.md\|Warlock]]               | 20    |
 | Thea   | [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                                                 | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]]             | 9     |
+| Thea   | [[_Players and PCs/PCs/Jorah.md\|Jorah]]                                                             | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 2     |
 | Thea   | [[_Players and PCs/PCs/Lilix Malorum.md\|Lilix Malorum]]                                             | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 20    |
 | Thea   | [[_Players and PCs/PCs/Nakia.md\|Nakia]]                                                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 10    |
 | Thea   | [[_Players and PCs/PCs/Petal Bramblefoot.md\|Petal Bramblefoot]]                                     | [[fighter\|Fighter]]/[[z_assets/CLI/classes/druid\|Druid]] | 6     |
 | Thorr  | [[_Players and PCs/PCs/Ashtaron Vire.md\|Ashtaron Vire]]                                             | Sorcadin                                                   | 20    |
 | Thorr  | [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                                                   | [[z_assets/CLI/classes/wizard.md\|Wizard]]                 | 9     |
+| Thorr  | [[_Players and PCs/PCs/Joseph.md\|Joseph]]                                                           | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 2     |
 | Thorr  | [[_Players and PCs/PCs/Ovo.md\|Ovo]]                                                                 | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | 10    |
 | Thorr  | [[_Players and PCs/PCs/Selendis Dawnwhisper.md\|Selendis Dawnwhisper]]                               | [[z_assets/CLI/classes/ranger.md\|Ranger]]                 | 10    |
 | Thorr  | [[_Players and PCs/PCs/Stanislav Rykov.md\|Stanislav Rykov]]                                         | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 5     |
@@ -118,6 +131,7 @@ modified: 2026-12-04T17:06:45.664Z
 | Toplis | [[_Players and PCs/PCs/Alistair Vael.md\|Alistair Vael]]                                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 10    |
 | Toplis | [[_Players and PCs/PCs/Grandpa Joe.md\|Grandpa Joe]]                                                 | [[z_assets/CLI/classes/rogue.md\|Rogue]]                   | 6     |
 | Toplis | [[_Players and PCs/PCs/Igvar.md\|Igvar]]                                                             | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | 10    |
+| Toplis | [[_Players and PCs/PCs/Josephus.md\|Josephus]]                                                       | [[z_assets/CLI/classes/cleric.md\|Cleric]]                 | 2     |
 | Toplis | [[_Players and PCs/PCs/Manny the Manotaur.md\|Manny the Manotaur]]                                   | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           | 6     |
 | Toplis | [[_Players and PCs/PCs/Valor Strongheart.md\|Valor Strongheart]]                                     | [[z_assets/CLI/classes/fighter.md\|Fighter]]               | 8     |
 | Toplis | [[_Players and PCs/PCs/Volgin Rykov.md\|Volgin Rykov]]                                               | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]           |       |
@@ -151,7 +165,14 @@ modified: 2026-12-04T17:06:45.664Z
 | [[_Players and PCs/PCs/Jace of the Hidden Valley.md\|Jace of the Hidden Valley]]                     | <ul><li>[[The World/Factions/The Party of Heroes.md\\|The Party of Heroes]]</li></ul>                                                                                                                                                           |
 | [[_Players and PCs/PCs/Jack Cole.md\|Jack Cole]]                                                     | <ul><li>[[The World/Factions/The Masquerade Investigators.md\\|The Masquerade Investigators]]</li></ul>                                                                                                                                         |
 | [[_Players and PCs/PCs/Jamila.md\|Jamila]]                                                           | <ul><li></li></ul>                                                                                                                                                                                                                              |
+| [[_Players and PCs/PCs/Joan.md\|Joan]]                                                               | <ul><li>[[The World/Factions/Clergy of Lathander.md\\|Clergy of Lathander]]</li></ul>                                                                                                                                                           |
 | [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                                                   | <ul><li>[[The World/Factions/The Party of Heroes.md\\|The Party of Heroes]]</li><li>[[The World/Factions/The Scidgiam Clan.md\\|The Scidgiam Clan]]</li></ul>                                                                                   |
+| [[_Players and PCs/PCs/Jonas.md\|Jonas]]                                                             | <ul><li>[[The World/Factions/Clergy of Lathander.md\\|Clergy of Lathander]]</li></ul>                                                                                                                                                           |
+| [[_Players and PCs/PCs/Jorah.md\|Jorah]]                                                             | <ul><li>[[The World/Factions/Clergy of Lathander.md\\|Clergy of Lathander]]</li></ul>                                                                                                                                                           |
+| [[_Players and PCs/PCs/Joseph.md\|Joseph]]                                                           | <ul><li>[[The World/Factions/Clergy of Lathander.md\\|Clergy of Lathander]]</li></ul>                                                                                                                                                           |
+| [[_Players and PCs/PCs/Josephus.md\|Josephus]]                                                       | <ul><li>[[The World/Factions/Clergy of Lathander.md\\|Clergy of Lathander]]</li></ul>                                                                                                                                                           |
+| [[_Players and PCs/PCs/Josiah.md\|Josiah]]                                                           | <ul><li>[[The World/Factions/Clergy of Lathander.md\\|Clergy of Lathander]]</li></ul>                                                                                                                                                           |
+| [[_Players and PCs/PCs/Joss.md\|Joss]]                                                               | <ul><li>[[The World/Factions/Clergy of Lathander.md\\|Clergy of Lathander]]</li></ul>                                                                                                                                                           |
 | [[_Players and PCs/PCs/Kale.md\|Kale]]                                                               | <ul><li>[[The World/Factions/The Nine Scars.md\\|The Nine Scars]]</li></ul>                                                                                                                                                                     |
 | [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]]                                     | <ul><li>[[The World/Factions/The Masquerade Investigators.md\\|The Masquerade Investigators]]</li><li>[[The World/Factions/Takers Guild.md\\|Takers Guild]]</li></ul>                                                                           |
 | [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                                                 | <ul><li>[[The World/Factions/The Party of Heroes.md\\|The Party of Heroes]]</li></ul>                                                                                                                                                           |
@@ -186,7 +207,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Alcibiades of Myr|Alcibiades of Myr]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Alcibiades of Myr/IMG-Alcibiades of Myr-20260630002329945.webp?1782750210293|IMG-Alcibiades of Myr-20260630002329945.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Alcibiades of Myr/IMG-Alcibiades of Myr-20260630002329945.webp?1782750210293|IMG-Alcibiades of Myr-20260630002329945.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -194,7 +215,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Alistair Vael|Alistair Vael]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -202,7 +223,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Alyx Featherpaw|Alyx Featherpaw]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Alyx Featherpaw/IMG-Alyx Featherpaw-20261125021849801.webp?1795544329805|IMG-Alyx Featherpaw-20261125021849801.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Alyx Featherpaw/IMG-Alyx Featherpaw-20261125021849801.webp?1795544329805|IMG-Alyx Featherpaw-20261125021849801.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -210,7 +231,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Ariqun|Ariqun]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Ariqun-20251023231757800.webp?1761232677794|Ariqun-20251023231757800.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Ariqun-20251023231757800.webp?1761232677794|Ariqun-20251023231757800.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -218,7 +239,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Ashtaron Vire|Ashtaron Vire]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -226,7 +247,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Barney Soggybottom|Barney Soggybottom]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Barney Soggybottom-20250616231730052.webp?1750087050035|Barney Soggybottom-20250616231730052.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Barney Soggybottom-20250616231730052.webp?1750087050035|Barney Soggybottom-20250616231730052.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -234,7 +255,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Bartholomeus|Bartholomeus]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -242,7 +263,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Brocc|Brocc]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Brocc/IMG-Brocc-20261125034511804.webp?1795549511805|IMG-Brocc-20261125034511804.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Brocc/IMG-Brocc-20261125034511804.webp?1795549511805|IMG-Brocc-20261125034511804.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -250,7 +271,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Cad Cloudpaw|Cad Cloudpaw]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Cadd Cloudpaw-20240828032434117.webp?1724786674097|Cadd Cloudpaw-20240828032434117.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Cadd Cloudpaw-20240828032434117.webp?1724786674097|Cadd Cloudpaw-20240828032434117.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -258,7 +279,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Copernicus|Copernicus]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Copernicus-20250901205842831.webp?1756731522828|Copernicus-20250901205842831.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Copernicus-20250901205842831.webp?1756731522828|Copernicus-20250901205842831.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -266,7 +287,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Dakresh|Dakresh]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Dakresh-20260520001249139.webp?1779207169120|Dakresh-20260520001249139.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Dakresh-20260520001249139.webp?1779207169120|Dakresh-20260520001249139.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -274,7 +295,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Delilah Honeybunch|Delilah Honeybunch]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -282,7 +303,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Dirge|Dirge]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -290,7 +311,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Duriks|Duriks]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -298,7 +319,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Professor Ebon Shwa|Professor Ebon Shwa]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -306,7 +327,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Exorian|Exorian]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -314,7 +335,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Franklyn Woo|Franklyn Woo]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Franklyn Woo/IMG-Franklyn Woo-20261125021957693.webp?1795544397695|IMG-Franklyn Woo-20261125021957693.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Franklyn Woo/IMG-Franklyn Woo-20261125021957693.webp?1795544397695|IMG-Franklyn Woo-20261125021957693.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -322,7 +343,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Grandpa Joe|Grandpa Joe]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Grandpa Joe/IMG-Grandpa Joe-C.webp?1784473817789|IMG-Grandpa Joe-C.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Grandpa Joe/IMG-Grandpa Joe-C.webp?1784473817789|IMG-Grandpa Joe-C.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -330,7 +351,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Hana of the Hidden Valley|Hana of the Hidden Valley]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Hana of the Hidden Valley-20251024025454496.webp?1761245694486|Hana of the Hidden Valley-20251024025454496.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Hana of the Hidden Valley-20251024025454496.webp?1761245694486|Hana of the Hidden Valley-20251024025454496.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -338,7 +359,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Helga Rykov|Helga Rykov]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Helga Rykov/IMG-Helga Rykov-20261125023819470.webp?1795545499472|IMG-Helga Rykov-20261125023819470.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Helga Rykov/IMG-Helga Rykov-20261125023819470.webp?1795545499472|IMG-Helga Rykov-20261125023819470.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -346,7 +367,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Hjalmar Tordorroch|Hjalmar Tordorroch]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Hjalmar Tordorroch-20250616231623998.webp?1750086983996|Hjalmar Tordorroch-20250616231623998.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Hjalmar Tordorroch-20250616231623998.webp?1750086983996|Hjalmar Tordorroch-20250616231623998.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -354,7 +375,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Igvar|Igvar]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Igvar-20240829205837201.webp?1724936317182|Igvar-20240829205837201.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Igvar-20240829205837201.webp?1724936317182|Igvar-20240829205837201.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -362,7 +383,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Jace of the Hidden Valley|Jace of the Hidden Valley]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Jace of the Hidden Valley-20240828192101469.webp?1724844061456|Jace of the Hidden Valley-20240828192101469.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Jace of the Hidden Valley-20240828192101469.webp?1724844061456|Jace of the Hidden Valley-20240828192101469.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -370,7 +391,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Jack Cole|Jack Cole]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -378,23 +399,79 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Jamila|Jamila]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
 |TJ|[[z_assets/CLI/races/half-orc\|Half-Orc]]|[[z_assets/CLI/classes/barbarian\|Barbarian]]|10|-|
 
+### [[_Players and PCs/PCs/Joan|Joan]]
+
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+
+|Player|Race|Class|Level|Status|
+|---|---|---|---|---|
+|Mia|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/cleric\|Cleric]]|2|Alive|
+
 ### [[_Players and PCs/PCs/John Faruz|John Faruz]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/John Faruz-20240828040105061.webp?1724788865059|John Faruz-20240828040105061.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/John Faruz-20240828040105061.webp?1724788865059|John Faruz-20240828040105061.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
 |Thorr|[[human\|Human]]-[[aasimar-mpmm\|Aasimar]]|[[z_assets/CLI/classes/wizard\|Wizard]]|9|-|
 
+### [[_Players and PCs/PCs/Jonas|Jonas]]
+
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+
+|Player|Race|Class|Level|Status|
+|---|---|---|---|---|
+|Jham|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/cleric\|Cleric]]|2|Alive|
+
+### [[_Players and PCs/PCs/Jorah|Jorah]]
+
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+
+|Player|Race|Class|Level|Status|
+|---|---|---|---|---|
+|Thea|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/cleric\|Cleric]]|2|Alive|
+
+### [[_Players and PCs/PCs/Joseph|Joseph]]
+
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+
+|Player|Race|Class|Level|Status|
+|---|---|---|---|---|
+|Thorr|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/cleric\|Cleric]]|2|Alive|
+
+### [[_Players and PCs/PCs/Josephus|Josephus]]
+
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+
+|Player|Race|Class|Level|Status|
+|---|---|---|---|---|
+|Toplis|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/cleric\|Cleric]]|2|Alive|
+
+### [[_Players and PCs/PCs/Josiah|Josiah]]
+
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+
+|Player|Race|Class|Level|Status|
+|---|---|---|---|---|
+|Leo|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/cleric\|Cleric]]|2|Alive|
+
+### [[_Players and PCs/PCs/Joss|Joss]]
+
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+
+|Player|Race|Class|Level|Status|
+|---|---|---|---|---|
+|Igi|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/cleric\|Cleric]]|2|Alive|
+
 ### [[_Players and PCs/PCs/Kale|Kale]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -402,7 +479,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Kinch na Shannach|Kinch na Shannach]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Kinch na Shannach-20251024030619883.webp?1761246379880|Kinch na Shannach-20251024030619883.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Kinch na Shannach-20251024030619883.webp?1761246379880|Kinch na Shannach-20251024030619883.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -410,7 +487,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Leda Swanec|Leda Swanec]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Leda Swanec/IMG-Leda Swanec-20260630002436477.webp?1782750276734|IMG-Leda Swanec-20260630002436477.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Leda Swanec/IMG-Leda Swanec-20260630002436477.webp?1782750276734|IMG-Leda Swanec-20260630002436477.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -418,7 +495,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Lilix Malorum|Lilix Malorum]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -426,7 +503,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Manny the Manotaur|Manny the Manotaur]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Manny the Manotaur/IMG-Manny the Manotaur-20261125021633016.webp?1795544193018|IMG-Manny the Manotaur-20261125021633016.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Manny the Manotaur/IMG-Manny the Manotaur-20261125021633016.webp?1795544193018|IMG-Manny the Manotaur-20261125021633016.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -434,7 +511,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Maya intra Meti|Maya intra Meti]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Maya intra Meti/IMG-Maya intra Meti-20261125022129236.webp?1795544489237|IMG-Maya intra Meti-20261125022129236.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Maya intra Meti/IMG-Maya intra Meti-20261125022129236.webp?1795544489237|IMG-Maya intra Meti-20261125022129236.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -442,7 +519,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Nakia|Nakia]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -450,7 +527,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Nanduin|Nanduin]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -458,7 +535,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Omisha|Omisha]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Omisha-20240829043457794.webp?1724877297791|Omisha-20240829043457794.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Omisha-20240829043457794.webp?1724877297791|Omisha-20240829043457794.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -466,7 +543,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Ovo|Ovo]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Ovo/Ovo-20251020065735565.webp?1760914655532|Ovo-20251020065735565.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Ovo/Ovo-20251020065735565.webp?1760914655532|Ovo-20251020065735565.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -474,7 +551,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Petal Bramblefoot|Petal Bramblefoot]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Petal Bramblefoot/IMG-Petal Bramblefoot-20261125022252855.webp?1795544572856|IMG-Petal Bramblefoot-20261125022252855.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Petal Bramblefoot/IMG-Petal Bramblefoot-20261125022252855.webp?1795544572856|IMG-Petal Bramblefoot-20261125022252855.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -482,7 +559,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Remy LeBlanc|Remy LeBlanc]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Remy LeBlanc/IMG-Remy LeBlanc-20261125022041920.webp?1795544441921|IMG-Remy LeBlanc-20261125022041920.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Remy LeBlanc/IMG-Remy LeBlanc-20261125022041920.webp?1795544441921|IMG-Remy LeBlanc-20261125022041920.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -490,7 +567,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Robo-Brocc|Robo-Brocc]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Robo-Brocc-20241202122439630.webp?1733113479583|Robo-Brocc-20241202122439630.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Robo-Brocc-20241202122439630.webp?1733113479583|Robo-Brocc-20241202122439630.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -504,7 +581,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Selendis Dawnwhisper|Selendis Dawnwhisper]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -512,7 +589,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Sergey Rykov|Sergey Rykov]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Sergey Rykov/IMG-Sergey Rykov-20261126015933751.webp?1795629573753|IMG-Sergey Rykov-20261126015933751.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Sergey Rykov/IMG-Sergey Rykov-20261126015933751.webp?1795629573753|IMG-Sergey Rykov-20261126015933751.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -526,7 +603,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Stanislav Rykov|Stanislav Rykov]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Stanislav Rykov/IMG-Stanislav Rykov-20261126013634998.webp?1795628194999|IMG-Stanislav Rykov-20261126013634998.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Stanislav Rykov/IMG-Stanislav Rykov-20261126013634998.webp?1795628194999|IMG-Stanislav Rykov-20261126013634998.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -534,7 +611,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Tatiana Rykov|Tatiana Rykov]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Tatiana Rykov/IMG-Tatiana Rykov-20261126021813736.webp?1795630693737|IMG-Tatiana Rykov-20261126021813736.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Tatiana Rykov/IMG-Tatiana Rykov-20261126021813736.webp?1795630693737|IMG-Tatiana Rykov-20261126021813736.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -542,7 +619,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Thawne|Thawne]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -550,7 +627,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Trunko|Trunko]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -558,7 +635,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Valor Strongheart|Valor Strongheart]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Valor Strongheart/04 - Valor Strongheart-mayor.webp?1761237302226|04 - Valor Strongheart-mayor.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Valor Strongheart/04 - Valor Strongheart-mayor.webp?1761237302226|04 - Valor Strongheart-mayor.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -566,7 +643,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Vladmir Rykov|Vladmir Rykov]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Vladmir Rykov/IMG-Vladmir Rykov-20261126015752328.webp?1795629472329|IMG-Vladmir Rykov-20261126015752328.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Vladmir Rykov/IMG-Vladmir Rykov-20261126015752328.webp?1795629472329|IMG-Vladmir Rykov-20261126015752328.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -574,7 +651,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Volgin Rykov|Volgin Rykov]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Volgin Rykov/IMG-Volgin Rykov-20261126012159801.webp?1795627319802|IMG-Volgin Rykov-20261126012159801.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Volgin Rykov/IMG-Volgin Rykov-20261126012159801.webp?1795627319802|IMG-Volgin Rykov-20261126012159801.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -582,7 +659,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Xiān Wáng Zuò|Xiān Wáng Zuò]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Xiān Wáng Zuò/IMG-Xiān Wáng Zuò-20261125021927096.webp?1795544367096|IMG-Xiān Wáng Zuò-20261125021927096.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Xiān Wáng Zuò/IMG-Xiān Wáng Zuò-20261125021927096.webp?1795544367096|IMG-Xiān Wáng Zuò-20261125021927096.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -590,7 +667,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Yuri Skorinov|Yuri Skorinov]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/Yuri Skorinov-20260520002346978.webp?1779207826897|Yuri Skorinov-20260520002346978.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Yuri Skorinov-20260520002346978.webp?1779207826897|Yuri Skorinov-20260520002346978.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -598,7 +675,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Zlya Grimer|Zlya Grimer]]
 
-![[app://4bc1ef2b775ea85f5d03d0b3557c0d1dbbe9/C:/Users/James/Documents/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/placeholder_image.webp?1795630838526|cover hsmall]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|

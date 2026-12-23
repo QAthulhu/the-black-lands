@@ -3,7 +3,7 @@ publish: true
 aliases:
   - ""
 description: A tiara infused with arcane energy created by [[Copernicus]].
-created: 2026-12-18T21:01:38.578Z
+created: 2026-12-18T21:01:38.579Z
 modified: 2026-12-18T21:01:38.579Z
 ---
 

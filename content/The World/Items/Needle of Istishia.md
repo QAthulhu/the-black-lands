@@ -3,7 +3,7 @@ publish: true
 aliases:
   - ""
 description: A compass made of water, enchanted by [[Istishia]] to point to what the holder wants most.
-created: 2026-12-18T21:01:38.708Z
+created: 2026-12-18T21:01:38.712Z
 modified: 2026-12-18T21:01:38.712Z
 ---
 

@@ -2,7 +2,7 @@
 publish: true
 title: Turtles and Tent Talks
 created: 2024-09-23
-modified: 2026-12-18T15:46:57.649Z
+modified: 2026-12-23T09:47:12.828Z
 ---
 
 
@@ -10,26 +10,24 @@ modified: 2026-12-18T15:46:57.649Z
 ![[TBL - S03E04 - And Really Bad Eggs - 09-15-24#^summary]]
 
 ## Player Characters
-| Name                                                                             | Class                                          | Race                                                  | Description                                                                                                     | Player |
-| -------------------------------------------------------------------------------- | ---------------------------------------------- | ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]]                 | [[z_assets/CLI/classes/warlock.md\|Warlock]]   | [[z_assets/CLI/races/changeling-mpmm.md\|Changeling]] | A changeling warlock on the hunt for [[The Lucky Sindicate]]                                                    | Jib    |
-| [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]] | [[z_assets/CLI/classes/druid.md\|Druid]]       | [[z_assets/CLI/races/half-elf.md\|Half-Elf]]          | Half-Elf druid on a search to find her destiny.                                                                 | Mia    |
-| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                             | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]]       | Centaur Sorcerer whose courage and strength is only beaten by her heart.                                        | Thea   |
-| [[_Players and PCs/PCs/Igvar.md\|Igvar]]                                         | [[z_assets/CLI/classes/fighter.md\|Fighter]]   | [[z_assets/CLI/races/goblin-mpmm.md\|Goblin]]         | Short goblin Rune Knight                                                                                        | Toplis |
-| [[_Players and PCs/PCs/Jace of the Hidden Valley.md\|Jace of the Hidden Valley]] | [[z_assets/CLI/classes/monk.md\|Monk]]         | [[z_assets/CLI/races/half-elf.md\|Half-Elf]]          | Way of Shadow monk who will protect cousin at all costs                                                         | Igi    |
-| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                               | [[z_assets/CLI/classes/wizard.md\|Wizard]]     | [[human\|Human]]-[[aasimar-mpmm\|Aasimar]]            | A prodigous wizard with limitless imagination and potential.                                                    | Thorr  |
-| [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                             | [[z_assets/CLI/classes/cleric.md\|Cleric]]     | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]        | Life domain cleric of [[Lliira]] struggling with matters of the heart.                                          | Rio    |
-| [[_Players and PCs/PCs/Omisha.md\|Omisha]]                                       | [[z_assets/CLI/classes/cleric.md\|Cleric]]     | [[z_assets/CLI/races/aasimar-mpmm.md\|Aasimar]]       | A cleric who must learn to control the power bestowed upon her by her divine lineage.                           | DQ     |
-| [[_Players and PCs/PCs/Robo-Brocc.md\|Robo-Brocc]]                               | [[paladin\|Paladin]]-[[sorcerer\|Sorcerer]]    | Construct                                             | A construct created by [[Gizmo]] and given life by [[The Party of Heroes]]. Gave his life to save [[The Made]]. | TJ     |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Alcibiades of Myr\|Alcibiades of Myr]]|[[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|A changeling warlock on the hunt for [[The Lucky Sindicate\|The Lucky Sindicate]]|Jib|
+|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
+|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|[[z_assets/CLI/classes/sorcerer-wild-magic\|Wild Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Thea|
+|[[_Players and PCs/PCs/Igvar\|Igvar]]|[[z_assets/CLI/classes/fighter-rune-knight-tce\|Rune Knight]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Short goblin Rune Knight|Toplis|
+|[[_Players and PCs/PCs/Jace of the Hidden Valley\|Jace of the Hidden Valley]]|[[z_assets/CLI/classes/monk-way-of-shadow\|Way of Shadow]] [[z_assets/CLI/classes/monk\|Monk]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Way of Shadow monk who will protect cousin at all costs|Igi|
+|[[_Players and PCs/PCs/John Faruz\|John Faruz]]|[[z_assets/CLI/classes/wizard-school-of-divination\|School of Divination]] [[z_assets/CLI/classes/wizard\|Wizard]]|[[human\|Human]]-[[aasimar-mpmm\|Aasimar]]|A prodigous wizard with limitless imagination and potential.|Thorr|
+|[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|[[z_assets/CLI/classes/cleric-life-domain\|Life Domain]] [[z_assets/CLI/classes/cleric\|Cleric]]|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|Rio|
+|[[_Players and PCs/PCs/Omisha\|Omisha]]|[[z_assets/CLI/classes/cleric-grave-domain-xge\|Grave Domain]] [[z_assets/CLI/classes/cleric\|Cleric]]|[[z_assets/CLI/races/aasimar-mpmm\|Aasimar]]|A cleric who must learn to control the power bestowed upon her by her divine lineage.|DQ|
+|[[_Players and PCs/PCs/Robo-Brocc\|Robo-Brocc]]|[[paladin\|Paladin]]-[[sorcerer\|Sorcerer]]|Construct|A construct created by [[Gizmo\|Gizmo]] and given life by [[The Party of Heroes\|The Party of Heroes]]. Gave his life to save [[The Made\|The Made]].|TJ|
 
 ## NPCs
-| Name                                                   | Class  | Race  | Description                                                      | Occupation            |
-| ------------------------------------------------------ | ------ | ----- | ---------------------------------------------------------------- | --------------------- |
-| [[The World/NPCs/Bluebeard.md\|Bluebeard]]             | \-     | Human | An intellectual and philosophical pirate                         | Pirate                |
-| [[The World/NPCs/Mother Ludmilla.md\|Mother Ludmilla]] | Cleric | Human | Leader of the [[Daughters of Lethander]] and ruler of [[Port 8]] | Theocrat              |
-| [[The World/NPCs/Sister Frieda.md\|Sister Frieda]]     | Cleric | Human | Member of the [[Daughters of Lethander]]                         | Follower of Lethander |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[The World/NPCs/Bluebeard\|Bluebeard]]||Human|An intellectual and philosophical pirate|Pirate|
+|[[The World/NPCs/Mother Ludmilla\|Mother Ludmilla]]|Cleric|Human|Leader of the [[Daughters of Lethander\|Daughters of Lethander]] and ruler of [[Port 8\|Port 8]]|Theocrat|
+|[[The World/NPCs/Sister Frieda\|Sister Frieda]]|Cleric|Human|Member of the [[Daughters of Lethander\|Daughters of Lethander]]|Follower of Lethander|
 
 ## Locations
 | Name                                                                 | Description                                                                                          |

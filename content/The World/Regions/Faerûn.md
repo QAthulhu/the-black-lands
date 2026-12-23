@@ -1,7 +1,7 @@
 ---
 publish: true
 description: The continent of [[Faerûn]], with strong ties to the fey.
-created: 2024-08-29T21:18:19.618Z
+created: 2026-12-12T19:34:36.782Z
 modified: 2026-12-12T19:34:36.782Z
 ---
 
@@ -31,7 +31,8 @@ Basic overview
 
 |Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
-|[[The World/Settlements/Enchanted Kingdom\|Enchanted Kingdom]]|Kingdom|A beautiful city in [[The Black Lands\|The Black Lands]] known for its eccentric and loving King.|[[The World/NPCs/Dorian Velmont \(impostor\|Dorian Velmont (impostor)]])|Feudal Monarchy|
+|[[The World/Settlements/Enchanted Kingdom\|Enchanted Kingdom]]|Kingdom|A beautiful city in [[Faerûn\|Faerûn]] known for its eccentric and loving King.|-|Feudal Monarchy|
+|[[The World/Settlements/Dawnspire\|Dawnspire]]|City|A city in the [[Easterlands\|Easterlands]] ruled by the [[Clergy of Lathander\|Clergy of Lathander]].|[[The World/Factions/Clergy of Lathander\|Clergy of Lathander]]|Theocratic|
 
 #### [[The World/Regions/The Ring of Hooves|The Ring of Hooves]]
 
@@ -51,6 +52,7 @@ Basic overview
 |Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Astrazaelia\|Astrazaelia]]|City|The home city of [[John Faruz\|John Faruz]] ruled by [[The Scidgiam Clan\|The Scidgiam Clan]]|-|Monarchy|
+|[[The World/Settlements/Dawnspire\|Dawnspire]]|City|A city in the [[Easterlands\|Easterlands]] ruled by the [[Clergy of Lathander\|Clergy of Lathander]].|[[The World/Factions/Clergy of Lathander\|Clergy of Lathander]]|Theocratic|
 
 #### [[The World/Regions/Southlands|Southlands]]
 
@@ -87,11 +89,12 @@ Basic overview
 |Name|Description|
 |---|---|
 |[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
-|[[The World/Factions/Shadowhoof\|Shadowhoof]]|The Temnikov clan, merchants that hold the outermost ring.|
 |[[The World/Factions/Spirithoof\|Spirithoof]]|The Nazarov clan, lorekeepers and farmers in the second ring.|
+|[[The World/Factions/Shadowhoof\|Shadowhoof]]|The Temnikov clan, merchants that hold the outermost ring.|
 |[[The World/Factions/The Brambleborn\|The Brambleborn]]|Underground [[Virelya\|Virelyan]] rebels fighting back against [[The Dusk Reavers\|Dusk Reaver]] occupation.|
 |[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
 |[[The World/Factions/The Masquerade Investigators\|The Masquerade Investigators]]|A group of adventures trying to solve the murder of [[King Henry Velmont\|King Henry Velmont]] during the Masquerade of Mysteries.|
 |[[The World/Factions/The Scidgiam Clan\|The Scidgiam Clan]]|The family that rules [[Astrazaelia\|Astrazaelia]].|
-|[[The World/Factions/Woo Clan\|Woo Clan]]|An information brokerage under the guise of a courier service.|
 |[[The World/Factions/Windhoof\|Windhoof]]|The Skorinov clan, messengers that hold the third ring.|
+|[[The World/Factions/Woo Clan\|Woo Clan]]|An information brokerage under the guise of a courier service.|
+|[[The World/Factions/Clergy of Lathander\|Clergy of Lathander]]|The clergy of Lathander in [[Enchanted Kingdom\|Enchanted Kingdom]].|

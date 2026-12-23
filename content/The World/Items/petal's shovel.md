@@ -3,7 +3,7 @@ publish: true
 aliases:
   - ""
 description: A shovel made from a leviathan's rib.
-created: 2026-12-18T21:01:39.323Z
+created: 2026-12-18T21:01:39.324Z
 modified: 2026-12-18T21:01:39.324Z
 ---
 

@@ -2,7 +2,7 @@
 publish: true
 title: Pass Without Trace
 created: 2025-05-04
-modified: 2026-12-18T15:47:31.665Z
+modified: 2026-12-23T09:47:12.788Z
 ---
 
 
@@ -10,25 +10,23 @@ modified: 2026-12-18T15:47:31.665Z
 ![[TBL - S04E02 - En Garde!- 04-27-25#^summary]]
 
 ## Player Characters
-| Name                                                                             | Class                                          | Race                                            | Description                                                              | Player |
-| -------------------------------------------------------------------------------- | ---------------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------------------ | ------ |
-| [[_Players and PCs/PCs/Duriks.md\|Duriks]]                                       | [[z_assets/CLI/classes/bard.md\|Bard]]         | [[z_assets/CLI/races/dwarf.md\|Dwarf]]          | A dwarven craftsman that inspires others through song.                   | Gab    |
-| [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]] | [[z_assets/CLI/classes/druid.md\|Druid]]       | [[z_assets/CLI/races/half-elf.md\|Half-Elf]]    | Half-Elf druid on a search to find her destiny.                          | Mia    |
-| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                             | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]] | Centaur Sorcerer whose courage and strength is only beaten by her heart. | Thea   |
-| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                               | [[z_assets/CLI/classes/wizard.md\|Wizard]]     | [[human\|Human]]-[[aasimar-mpmm\|Aasimar]]      | A prodigous wizard with limitless imagination and potential.             | Thorr  |
-| [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]]                 | [[z_assets/CLI/classes/rogue.md\|Rogue]]       | [[z_assets/CLI/races/human.md\|Human]]          | A member of the [[Takers Guild]].                                        | Leo    |
-| [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                             | [[z_assets/CLI/classes/cleric.md\|Cleric]]     | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]  | Life domain cleric of [[Lliira]] struggling with matters of the heart.   | Rio    |
-| [[_Players and PCs/PCs/Ovo.md\|Ovo]]                                             | [[z_assets/CLI/classes/ranger.md\|Ranger]]     | Owlin                                           | A mystical guardian charged with protecting [[John Faruz]].              | Thorr  |
-| [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]]                           | [[z_assets/CLI/classes/bard.md\|Bard]]         | [[z_assets/CLI/races/halfling.md\|Halfling]]    | A traveling bard and a gambling addict.                                  | TJ     |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Duriks\|Duriks]]|[[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/dwarf\|Dwarf]]|A dwarven craftsman that inspires others through song.|Gab|
+|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
+|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|[[z_assets/CLI/classes/sorcerer-wild-magic\|Wild Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Thea|
+|[[_Players and PCs/PCs/John Faruz\|John Faruz]]|[[z_assets/CLI/classes/wizard-school-of-divination\|School of Divination]] [[z_assets/CLI/classes/wizard\|Wizard]]|[[human\|Human]]-[[aasimar-mpmm\|Aasimar]]|A prodigous wizard with limitless imagination and potential.|Thorr|
+|[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|[[z_assets/CLI/classes/rogue-arcane-trickster\|Arcane Trickster]] [[z_assets/CLI/classes/rogue\|Rogue]]|[[z_assets/CLI/races/human\|Human]]|A member of the [[Takers Guild\|Takers Guild]].|Leo|
+|[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|[[z_assets/CLI/classes/cleric-life-domain\|Life Domain]] [[z_assets/CLI/classes/cleric\|Cleric]]|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|Rio|
+|[[_Players and PCs/PCs/Ovo\|Ovo]]|[[z_assets/CLI/classes/ranger-fey-wanderer-tce\|Fey Wanderer]] [[z_assets/CLI/classes/ranger\|Ranger]]|Owlin|A mystical guardian charged with protecting [[John Faruz\|John Faruz]].|Thorr|
+|[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|[[z_assets/CLI/classes/bard-college-of-eloquence-tce\|College of Eloquence]] [[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/halfling\|Halfling]]|A traveling bard and a gambling addict.|TJ|
 
 ## NPCs
-| Name                                                     | Class                                                | Race                                   | Description                                            | Occupation |
-| -------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------- | ------------------------------------------------------ | ---------- |
-| [[_Players and PCs/PCs/Alistair Vael.md\|Alistair Vael]] | [[z_assets/CLI/classes/barbarian.md\|Barbarian]]     | [[z_assets/CLI/races/human.md\|Human]] | A fallen paladin on a search for death.                | Adventurer |
-| [[_Players and PCs/PCs/Copernicus.md\|Copernicus]]       | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]] | [[z_assets/CLI/races/gnome.md\|Gnome]] | A traveling author on the search for the Purple Lights | Author     |
-| [[The World/NPCs/Marwenna.md\|Marwenna]]                 |                                                      | Celestial                              | The celestial grandmother of [[John Faruz]].           | Celestial  |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Alistair Vael\|Alistair Vael]]|[[z_assets/CLI/classes/barbarian-path-of-the-zealot-xge\|Path of the Zealot]] [[z_assets/CLI/classes/barbarian\|Barbarian]]|[[z_assets/CLI/races/human\|Human]]|A fallen paladin on a search for death.|Adventurer|
+|[[_Players and PCs/PCs/Copernicus\|Copernicus]]|[[z_assets/CLI/classes/artificer-armorer-tce\|Armorer]] [[z_assets/CLI/classes/artificer-tce\|Artificer]]|[[z_assets/CLI/races/gnome\|Gnome]]|A traveling author on the search for the Purple Lights|Author|
+|[[The World/NPCs/Marwenna\|Marwenna]]||Celestial|The celestial grandmother of [[John Faruz\|John Faruz]].|Celestial|
 
 ## Locations
 | Name                                  | Description                                                    |

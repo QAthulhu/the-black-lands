@@ -2,7 +2,7 @@
 publish: true
 title: Riverbound
 created: 2025-03-16
-modified: 2026-12-18T15:46:56.870Z
+modified: 2026-12-23T09:47:12.843Z
 ---
 
 
@@ -10,23 +10,21 @@ modified: 2026-12-18T15:46:56.870Z
 The party answers a job call from [[Agahnim]] seeking worthy adventurers willing to venture into [[Hell]] for a reward.
 
 ## Player Characters
-| Name                                                                   | Class                                            | Race                                            | Description                                                      | Player |
-| ---------------------------------------------------------------------- | ------------------------------------------------ | ----------------------------------------------- | ---------------------------------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Alistair Vael.md\|Alistair Vael]]               | [[z_assets/CLI/classes/barbarian.md\|Barbarian]] | [[z_assets/CLI/races/human.md\|Human]]          | A fallen paladin on a search for death.                          | Toplis |
-| [[_Players and PCs/PCs/Exorian.md\|Exorian]]                           | Accursed                                         | Leonin                                          | A leonin cursed with eternal fire.                               | Pando  |
-| [[_Players and PCs/PCs/Jamila.md\|Jamila]]                             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]] | [[z_assets/CLI/races/half-orc.md\|Half-Orc]]    | A barbarian priest spreading the word of [[Jesu]].               | TJ     |
-| [[_Players and PCs/PCs/Nakia.md\|Nakia]]                               | [[z_assets/CLI/classes/barbarian.md\|Barbarian]] | [[z_assets/CLI/races/orc-mpmm.md\|Orc]]         | A barbarian priest spreading the word of [[Jesu]].               | Thea   |
-| [[_Players and PCs/PCs/Selendis Dawnwhisper.md\|Selendis Dawnwhisper]] | [[z_assets/CLI/classes/ranger.md\|Ranger]]       | [[z_assets/CLI/races/eladrin-mpmm.md\|Eladrin]] | An eladrin ranger on a search for a cure for a child's sickness. | Thorr  |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Alistair Vael\|Alistair Vael]]|[[z_assets/CLI/classes/barbarian-path-of-the-zealot-xge\|Path of the Zealot]] [[z_assets/CLI/classes/barbarian\|Barbarian]]|[[z_assets/CLI/races/human\|Human]]|A fallen paladin on a search for death.|Toplis|
+|[[_Players and PCs/PCs/Exorian\|Exorian]]|Accursed|Leonin|A leonin cursed with eternal fire.|Pando|
+|[[_Players and PCs/PCs/Jamila\|Jamila]]|[[z_assets/CLI/classes/barbarian\|Barbarian]]|[[z_assets/CLI/races/half-orc\|Half-Orc]]|A barbarian priest spreading the word of [[Jesu\|Jesu]].|TJ|
+|[[_Players and PCs/PCs/Nakia\|Nakia]]|[[z_assets/CLI/classes/barbarian\|Barbarian]]|[[z_assets/CLI/races/orc-mpmm\|Orc]]|A barbarian priest spreading the word of [[Jesu\|Jesu]].|Thea|
+|[[_Players and PCs/PCs/Selendis Dawnwhisper\|Selendis Dawnwhisper]]|[[z_assets/CLI/classes/ranger\|Ranger]]|[[z_assets/CLI/races/eladrin-mpmm\|Eladrin]]|An eladrin ranger on a search for a cure for a child's sickness.|Thorr|
 
 ## NPCs
-| Name                                                       | Class                                                | Race                                   | Description                                                              | Occupation |
-| ---------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------ | ---------- |
-| [[The World/NPCs/Agahnim.md\|Agahnim]]                     | Wizard                                               | Human                                  | A wizard on the search for [[The Sovereign]].                            | Wizard     |
-| [[The World/NPCs/Gizmo Rockstein.md\|Gizmo Rockstein]]     | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]] | [[z_assets/CLI/races/gnome.md\|Gnome]] | A gnome artificer that is more than meets the eye.                       | Artificer  |
-| [[The World/NPCs/Nine Featherfalls.md\|Nine Featherfalls]] | Cleric                                               | Human                                  | The local cleric of [[Port 7]] and tavern owner of [[The Solemn Sphere]] | Innkeeper  |
-| [[The World/NPCs/Varenor.md\|Varenor]]                     | \-                                                   | Devil                                  | A ferryman on the [[River Styx]] in [[Hell]].                            | Psychopomp |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[The World/NPCs/Agahnim\|Agahnim]]|Wizard|Human|A wizard on the search for [[The Sovereign\|The Sovereign]].|Wizard|
+|[[The World/NPCs/Gizmo Rockstein\|Gizmo Rockstein]]|[[z_assets/CLI/classes/artificer-tce\|Artificer]]|[[z_assets/CLI/races/gnome\|Gnome]]|A gnome artificer that is more than meets the eye.|Artificer|
+|[[The World/NPCs/Nine Featherfalls\|Nine Featherfalls]]|Cleric|Human|The local cleric of [[Port 7\|Port 7]] and tavern owner of [[The Solemn Sphere\|The Solemn Sphere]]|Innkeeper|
+|[[The World/NPCs/Varenor\|Varenor]]||Devil|A ferryman on the [[River Styx\|River Styx]] in [[Hell\|Hell]].|Psychopomp|
 
 ## Locations
 | Name                                                                 | Description                                                                                    |

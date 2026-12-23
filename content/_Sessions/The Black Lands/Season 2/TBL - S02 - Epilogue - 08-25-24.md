@@ -2,7 +2,7 @@
 publish: true
 title: Epilogue
 created: 2024-08-25
-modified: 2026-12-18T15:46:56.944Z
+modified: 2026-12-23T09:47:12.763Z
 ---
 
 ## Recap
@@ -17,34 +17,46 @@ The party learned that [[Rook Sandstone]] was the seventh heart
 [[Seven Solemn Sun Fells The Mountain]] sacrificed himself to save [[Robo-Brocc]]  ^5553e0
 
 ## Player Characters
-| Name                                                                                                 | Class                                          | Race                                                      | Description                                                                                                     | Player |
-| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]]                                     | [[z_assets/CLI/classes/warlock.md\|Warlock]]   | [[z_assets/CLI/races/changeling-mpmm.md\|Changeling]]     | A changeling warlock on the hunt for [[The Lucky Sindicate]]                                                    | Jib    |
-| [[_Players and PCs/PCs/Cad Cloudpaw.md\|Cad Cloudpaw]]                                               | [[z_assets/CLI/classes/ranger.md\|Ranger]]     | [[z_assets/CLI/races/harengon-mpmm.md\|Harengon]]         | A ranger from the party of heroes that can travel through planes.                                               | Pando  |
-| [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]]                     | [[z_assets/CLI/classes/druid.md\|Druid]]       | [[z_assets/CLI/races/half-elf.md\|Half-Elf]]              | Half-Elf druid on a search to find her destiny.                                                                 | Mia    |
-| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                                                 | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]]           | Centaur Sorcerer whose courage and strength is only beaten by her heart.                                        | Thea   |
-| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                                                   | [[z_assets/CLI/classes/wizard.md\|Wizard]]     | [[human\|Human]]-[[aasimar-mpmm\|Aasimar]]                | A prodigous wizard with limitless imagination and potential.                                                    | Thorr  |
-| [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                                                 | [[z_assets/CLI/classes/cleric.md\|Cleric]]     | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]            | Life domain cleric of [[Lliira]] struggling with matters of the heart.                                          | Rio    |
-| [[_Players and PCs/PCs/Robo-Brocc.md\|Robo-Brocc]]                                                   | [[paladin\|Paladin]]-[[sorcerer\|Sorcerer]]    | Construct                                                 | A construct created by [[Gizmo]] and given life by [[The Party of Heroes]]. Gave his life to save [[The Made]]. | TJ     |
-| [[_Players and PCs/PCs/Rook Sandstone.md\|Rook Sandstone]]                                           | [[z_assets/CLI/classes/paladin.md\|Paladin]]   | [[z_assets/CLI/races/genasi-earth-mpmm.md\|Earth Genasi]] | Earth Genasi Paladin with a love for mayonnaise.                                                                | Igi    |
-| [[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain.md\|Seven Solemn Sun Fells The Mountain]] | [[z_assets/CLI/classes/cleric.md\|Cleric]]     | [[z_assets/CLI/races/dragonborn.md\|Dragonborn]]          | A dragonborn cleric that saved the world.                                                                       | Leo    |
-| [[_Players and PCs/PCs/Valor Strongheart.md\|Valor Strongheart]]                                     | [[z_assets/CLI/classes/fighter.md\|Fighter]]   | [[z_assets/CLI/races/human.md\|Human]]                    | A retired adventurer and the current mayor of [[Port 7]].                                                       | Toplis |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Alcibiades of Myr\|Alcibiades of Myr]]|[[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|A changeling warlock on the hunt for [[The Lucky Sindicate\|The Lucky Sindicate]]|Jib|
+|[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|[[z_assets/CLI/classes/ranger-horizon-walker-xge\|Horizon Walker]] [[z_assets/CLI/classes/ranger\|Ranger]]|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|A ranger from the party of heroes that can travel through planes.|Pando|
+|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
+|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|[[z_assets/CLI/classes/sorcerer-wild-magic\|Wild Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Thea|
+|[[_Players and PCs/PCs/John Faruz\|John Faruz]]|[[z_assets/CLI/classes/wizard-school-of-divination\|School of Divination]] [[z_assets/CLI/classes/wizard\|Wizard]]|[[human\|Human]]-[[aasimar-mpmm\|Aasimar]]|A prodigous wizard with limitless imagination and potential.|Thorr|
+|[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|[[z_assets/CLI/classes/cleric-life-domain\|Life Domain]] [[z_assets/CLI/classes/cleric\|Cleric]]|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|Rio|
+|[[_Players and PCs/PCs/Robo-Brocc\|Robo-Brocc]]|[[paladin\|Paladin]]-[[sorcerer\|Sorcerer]]|Construct|A construct created by [[Gizmo\|Gizmo]] and given life by [[The Party of Heroes\|The Party of Heroes]]. Gave his life to save [[The Made\|The Made]].|TJ|
+|[[_Players and PCs/PCs/Rook Sandstone\|Rook Sandstone]]|[[z_assets/CLI/classes/paladin\|Paladin]]|[[z_assets/CLI/races/genasi-earth-mpmm\|Earth Genasi]]|Earth Genasi Paladin with a love for mayonnaise.|Igi|
+|[[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain\|Seven Solemn Sun Fells The Mountain]]|[[z_assets/CLI/classes/cleric\|Cleric]]|[[z_assets/CLI/races/dragonborn\|Dragonborn]]|A dragonborn cleric that saved the world.|Leo|
+|[[_Players and PCs/PCs/Valor Strongheart\|Valor Strongheart]]|[[z_assets/CLI/classes/fighter-cavalier-xge\|Cavalier]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/human\|Human]]|A retired adventurer and the current mayor of [[Port 7\|Port 7]].|Toplis|
 
 ## NPCs
-| Name                                                       | Class                                                | Race                                   | Description                                                              |
-| ---------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------- | ------------------------------------------------------------------------ |
-| [[The World/NPCs/Gizmo Rockstein.md\|Gizmo Rockstein]]     | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]] | [[z_assets/CLI/races/gnome.md\|Gnome]] | A gnome artificer that is more than meets the eye.                       |
-| [[The World/NPCs/Greg Hashimoto.md\|Greg Hashimoto]]       | \-                                                   | Human                                  | Captain of the [[Sandstone Sentinels]] in [[Port 7]].                    |
-| [[The World/NPCs/Nine Featherfalls.md\|Nine Featherfalls]] | Cleric                                               | Human                                  | The local cleric of [[Port 7]] and tavern owner of [[The Solemn Sphere]] |
-| [[The World/NPCs/Three Michael.md\|Three Michael]]         | Cleric                                               | Human                                  | The leader of [[The Stormkeepers]]                                       |
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Alcibiades of Myr\|Alcibiades of Myr]]|[[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|A changeling warlock on the hunt for [[The Lucky Sindicate\|The Lucky Sindicate]]|Jib|
+|[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|[[z_assets/CLI/classes/ranger-horizon-walker-xge\|Horizon Walker]] [[z_assets/CLI/classes/ranger\|Ranger]]|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|A ranger from the party of heroes that can travel through planes.|Pando|
+|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
+|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|[[z_assets/CLI/classes/sorcerer-wild-magic\|Wild Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Thea|
+|[[_Players and PCs/PCs/John Faruz\|John Faruz]]|[[z_assets/CLI/classes/wizard-school-of-divination\|School of Divination]] [[z_assets/CLI/classes/wizard\|Wizard]]|[[human\|Human]]-[[aasimar-mpmm\|Aasimar]]|A prodigous wizard with limitless imagination and potential.|Thorr|
+|[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|[[z_assets/CLI/classes/cleric-life-domain\|Life Domain]] [[z_assets/CLI/classes/cleric\|Cleric]]|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|Rio|
+|[[_Players and PCs/PCs/Robo-Brocc\|Robo-Brocc]]|[[paladin\|Paladin]]-[[sorcerer\|Sorcerer]]|Construct|A construct created by [[Gizmo\|Gizmo]] and given life by [[The Party of Heroes\|The Party of Heroes]]. Gave his life to save [[The Made\|The Made]].|TJ|
+|[[_Players and PCs/PCs/Rook Sandstone\|Rook Sandstone]]|[[z_assets/CLI/classes/paladin\|Paladin]]|[[z_assets/CLI/races/genasi-earth-mpmm\|Earth Genasi]]|Earth Genasi Paladin with a love for mayonnaise.|Igi|
+|[[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain\|Seven Solemn Sun Fells The Mountain]]|[[z_assets/CLI/classes/cleric\|Cleric]]|[[z_assets/CLI/races/dragonborn\|Dragonborn]]|A dragonborn cleric that saved the world.|Leo|
+|[[_Players and PCs/PCs/Valor Strongheart\|Valor Strongheart]]|[[z_assets/CLI/classes/fighter-cavalier-xge\|Cavalier]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/human\|Human]]|A retired adventurer and the current mayor of [[Port 7\|Port 7]].|Toplis|
 
+## NPCs
+|File|Class|Race|Description|
+|---|---|---|---|
+|[[The World/NPCs/Gizmo Rockstein\|Gizmo Rockstein]]|[[z_assets/CLI/classes/artificer-tce\|Artificer]]|[[z_assets/CLI/races/gnome\|Gnome]]|A gnome artificer that is more than meets the eye.|
+|[[The World/NPCs/Greg Hashimoto\|Greg Hashimoto]]||Human|Captain of the [[Sandstone Sentinels\|Sandstone Sentinels]] in [[Port 7\|Port 7]].|
+|[[The World/NPCs/Nine Featherfalls\|Nine Featherfalls]]|Cleric|Human|The local cleric of [[Port 7\|Port 7]] and tavern owner of [[The Solemn Sphere\|The Solemn Sphere]]|
+|[[The World/NPCs/Three Michael\|Three Michael]]|Cleric|Human|The leader of [[The Stormkeepers\|The Stormkeepers]]|
 
 ## Factions
-| Name                                                           | Class | Race | Description                                         |
-| -------------------------------------------------------------- | ----- | ---- | --------------------------------------------------- |
-| [[The World/Factions/The Scidgiam Clan.md\|The Scidgiam Clan]] | \-    | \-   | The family that rules [[Astrazaelia]].              |
-| [[The World/Factions/The Stormkeepers.md\|The Stormkeepers]]   | \-    | \-   | Holy order of priests and clerics that worship Kord |
+| Name                                                           | Description                                         |
+| -------------------------------------------------------------- | --------------------------------------------------- |
+| [[The World/Factions/The Scidgiam Clan.md\|The Scidgiam Clan]] | The family that rules [[Astrazaelia]].              |
+| [[The World/Factions/The Stormkeepers.md\|The Stormkeepers]]   | Holy order of priests and clerics that worship Kord |
 
 
 ## Summary

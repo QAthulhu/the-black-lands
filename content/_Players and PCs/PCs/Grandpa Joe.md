@@ -8,7 +8,7 @@ aliases:
 description: |
   A cunning con-artist that will stop at nothing to raise his own status.
 created: 2026-12-18T17:10:23.934Z
-modified: 2026-12-18T17:10:23.934Z
+modified: 2026-12-23T10:26:59.283Z
 ---
 
 > [!infobox]
@@ -28,7 +28,7 @@ modified: 2026-12-18T17:10:23.934Z
 > | Age | Unknown |
 > | Height | 5'9 |
 > | Weight | 170 |
-> | Occupation | ~~Con~~ Business Man |
+> | Occupation | ~~Con~~ Businessman |
 > | Home | [[The World/Settlements/St. Joss.md\|St. Joss]] |
 > | Current Location | [[Waterdeep\|Waterdeep]] |
 > 

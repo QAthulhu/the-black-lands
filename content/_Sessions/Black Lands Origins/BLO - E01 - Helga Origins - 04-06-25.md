@@ -2,20 +2,20 @@
 publish: true
 title: Helga Origins
 created: 2025-04-06
-modified: 2026-12-18T15:46:55.370Z
+modified: 2026-12-23T09:47:12.901Z
 ---
 
 
 ## Player Characters
-| Name                                                 | Class                                                                                                        | Race                                            | Description                                                              | Player |
-| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------- | ------------------------------------------------------------------------ | ------ |
-| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]] | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] ([[z_assets/CLI/classes/sorcerer-wild-magic.md\|Wild Magic]]) | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]] | Centaur Sorcerer whose courage and strength is only beaten by her heart. | Thea   |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|[[z_assets/CLI/classes/sorcerer-wild-magic\|Wild Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Thea|
 
 ## NPCs
-| Name | Class | Race | Description | Occupation |
-| ---- | ----- | ---- | ----------- | ---------- |
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
 
+Dataview: No results to show for table query.
 
 ## Locations
 | Name | Description |

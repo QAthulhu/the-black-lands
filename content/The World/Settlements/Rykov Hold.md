@@ -1,7 +1,7 @@
 ---
 publish: true
 description: A massive wall that surrounds the [[Feywild]], with one iron gate and the Rykov homes outside it.
-created: 2026-11-24T17:40:21.940Z
+created: 2026-12-12T19:34:36.875Z
 modified: 2026-12-12T19:34:36.875Z
 ---
 

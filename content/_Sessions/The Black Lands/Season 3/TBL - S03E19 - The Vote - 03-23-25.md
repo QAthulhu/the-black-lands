@@ -2,7 +2,7 @@
 publish: true
 title: The Vote
 created: 2025-03-23
-modified: 2026-12-18T15:47:31.243Z
+modified: 2026-12-23T09:47:12.819Z
 ---
 
 
@@ -10,33 +10,31 @@ modified: 2026-12-18T15:47:31.243Z
 ![[TBL - S03E18 - The Vault - 03-09-25#^summary]]
 
 ## Player Characters
-| Name                                                                             | Class                                          | Race                                              | Description                                                                     | Player |
-| -------------------------------------------------------------------------------- | ---------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Bartholomeus.md\|Bartholomeus]]                           | [[z_assets/CLI/classes/wizard.md\|Wizard]]     | Unknown                                           | A strange foreign wizard in thick robes that can control the forces of gravity. | Igi    |
-| [[_Players and PCs/PCs/Cad Cloudpaw.md\|Cad Cloudpaw]]                           | [[z_assets/CLI/classes/ranger.md\|Ranger]]     | [[z_assets/CLI/races/harengon-mpmm.md\|Harengon]] | A ranger from the party of heroes that can travel through planes.               | Pando  |
-| [[_Players and PCs/PCs/Duriks.md\|Duriks]]                                       | [[z_assets/CLI/classes/bard.md\|Bard]]         | [[z_assets/CLI/races/dwarf.md\|Dwarf]]            | A dwarven craftsman that inspires others through song.                          | Gab    |
-| [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]] | [[z_assets/CLI/classes/druid.md\|Druid]]       | [[z_assets/CLI/races/half-elf.md\|Half-Elf]]      | Half-Elf druid on a search to find her destiny.                                 | Mia    |
-| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                             | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]]   | Centaur Sorcerer whose courage and strength is only beaten by her heart.        | Thea   |
-| [[_Players and PCs/PCs/Igvar.md\|Igvar]]                                         | [[z_assets/CLI/classes/fighter.md\|Fighter]]   | [[z_assets/CLI/races/goblin-mpmm.md\|Goblin]]     | Short goblin Rune Knight                                                        | Toplis |
-| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                               | [[z_assets/CLI/classes/wizard.md\|Wizard]]     | [[human\|Human]]-[[aasimar-mpmm\|Aasimar]]        | A prodigous wizard with limitless imagination and potential.                    | Thorr  |
-| [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                             | [[z_assets/CLI/classes/cleric.md\|Cleric]]     | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]    | Life domain cleric of [[Lliira]] struggling with matters of the heart.          | Rio    |
-| [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]]                           | [[z_assets/CLI/classes/bard.md\|Bard]]         | [[z_assets/CLI/races/halfling.md\|Halfling]]      | A traveling bard and a gambling addict.                                         | TJ     |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|Graviturgy [[z_assets/CLI/classes/wizard\|Wizard]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
+|[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|[[z_assets/CLI/classes/ranger-horizon-walker-xge\|Horizon Walker]] [[z_assets/CLI/classes/ranger\|Ranger]]|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|A ranger from the party of heroes that can travel through planes.|Pando|
+|[[_Players and PCs/PCs/Duriks\|Duriks]]|[[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/dwarf\|Dwarf]]|A dwarven craftsman that inspires others through song.|Gab|
+|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
+|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|[[z_assets/CLI/classes/sorcerer-wild-magic\|Wild Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Thea|
+|[[_Players and PCs/PCs/Igvar\|Igvar]]|[[z_assets/CLI/classes/fighter-rune-knight-tce\|Rune Knight]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Short goblin Rune Knight|Toplis|
+|[[_Players and PCs/PCs/John Faruz\|John Faruz]]|[[z_assets/CLI/classes/wizard-school-of-divination\|School of Divination]] [[z_assets/CLI/classes/wizard\|Wizard]]|[[human\|Human]]-[[aasimar-mpmm\|Aasimar]]|A prodigous wizard with limitless imagination and potential.|Thorr|
+|[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|[[z_assets/CLI/classes/cleric-life-domain\|Life Domain]] [[z_assets/CLI/classes/cleric\|Cleric]]|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|Rio|
+|[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|[[z_assets/CLI/classes/bard-college-of-eloquence-tce\|College of Eloquence]] [[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/halfling\|Halfling]]|A traveling bard and a gambling addict.|TJ|
 
 ## NPCs
-| Name                                                   | Class                                    | Race                                         | Description                                                               | Occupation                            |
-| ------------------------------------------------------ | ---------------------------------------- | -------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------- |
-| [[The World/NPCs/Cassiopeia.md\|Cassiopeia]]           | \-                                       | Human                                        | A member of [[Lodge of Weavers]] and creditor of [[Remi LeBlanc]]'s debt. | Member of the [[Lodge of Weavers]]    |
-| [[The World/NPCs/Eska.md\|Eska]]                       | \-                                       | Human                                        | Representative of [[The Beggar King]] and sister of [[Eskel]]             | Representative of [[The Beggar King]] |
-| [[The World/NPCs/Eskel.md\|Eskel]]                     | \-                                       | Human                                        | Representative of [[The Beggar King]] and brother of [[Eska]]             | Representative of [[The Beggar King]] |
-| [[The World/NPCs/Gadget.md\|Gadget]]                   | Artificer                                | Gnome                                        | The president of [[The Tinkers]].                                         | President of [[The Tinkers]].         |
-| [[The World/NPCs/Legion.md\|Legion]]                   | \-                                       | Construct                                    | A specialized unit of [[The Made]].                                       | Construct of [[The Made]]             |
-| [[The World/NPCs/Luvie.md\|Luvie]]                     | [[z_assets/CLI/classes/rogue.md\|Rogue]] | [[z_assets/CLI/races/tiefling.md\|Tiefling]] | [[Leda Swanec]]'s lover and general of the armies of [[Hell]].            | General                               |
-| [[The World/NPCs/Mother Ludmilla.md\|Mother Ludmilla]] | Cleric                                   | Human                                        | Leader of the [[Daughters of Lethander]] and ruler of [[Port 8]]          | Theocrat                              |
-| [[The World/NPCs/Roan Rostrum.md\|Roan Rostrum]]       | \-                                       | Human                                        | The head of [[House Rostrum]].                                            | Head of [[House Rostrum]]             |
-| [[The World/NPCs/Sister Frieda.md\|Sister Frieda]]     | Cleric                                   | Human                                        | Member of the [[Daughters of Lethander]]                                  | Follower of Lethander                 |
-| [[The World/NPCs/Ursa.md\|Ursa]]                       | \-                                       | Human                                        | Member of the [[Lodge of Weavers]].                                       | Member of the [[Lodge of Weavers]].   |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[The World/NPCs/Cassiopeia\|Cassiopeia]]||Human|A member of [[Lodge of Weavers\|Lodge of Weavers]] and creditor of [[Remi LeBlanc\|Remi LeBlanc]]'s debt.|Member of the [[Lodge of Weavers\|Lodge of Weavers]]|
+|[[The World/NPCs/Eska\|Eska]]||Human|Representative of [[The Beggar King\|The Beggar King]] and sister of [[Eskel\|Eskel]]|Representative of [[The Beggar King\|The Beggar King]]|
+|[[The World/NPCs/Eskel\|Eskel]]||Human|Representative of [[The Beggar King\|The Beggar King]] and brother of [[Eska\|Eska]]|Representative of [[The Beggar King\|The Beggar King]]|
+|[[The World/NPCs/Gadget\|Gadget]]|Artificer|Gnome|The president of [[The Tinkers\|The Tinkers]].|President of [[The Tinkers\|The Tinkers]].|
+|[[The World/NPCs/Legion\|Legion]]||Construct|A specialized unit of [[The Made\|The Made]].|Construct of [[The Made\|The Made]]|
+|[[The World/NPCs/Luvie\|Luvie]]|[[z_assets/CLI/classes/rogue\|Rogue]]|[[z_assets/CLI/races/tiefling\|Tiefling]]|[[Leda Swanec\|Leda Swanec]]'s lover and general of the armies of [[Hell\|Hell]].|General|
+|[[The World/NPCs/Mother Ludmilla\|Mother Ludmilla]]|Cleric|Human|Leader of the [[Daughters of Lethander\|Daughters of Lethander]] and ruler of [[Port 8\|Port 8]]|Theocrat|
+|[[The World/NPCs/Roan Rostrum\|Roan Rostrum]]||Human|The head of [[House Rostrum\|House Rostrum]].|Head of [[House Rostrum\|House Rostrum]]|
+|[[The World/NPCs/Sister Frieda\|Sister Frieda]]|Cleric|Human|Member of the [[Daughters of Lethander\|Daughters of Lethander]]|Follower of Lethander|
+|[[The World/NPCs/Ursa\|Ursa]]||Human|Member of the [[Lodge of Weavers\|Lodge of Weavers]].|Member of the [[Lodge of Weavers\|Lodge of Weavers]].|
 
 ## Locations
 | Name                                                              | Description                                                                                                                                                |

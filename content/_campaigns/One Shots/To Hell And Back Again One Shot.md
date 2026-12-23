@@ -1,7 +1,7 @@
 ---
 publish: true
 description: "[[Gizmo Rockstein]] hires adventurers to dive into [[Hell]] in search of what he has lost."
-created: 2026-12-18T16:57:10.759Z
+created: 2026-12-18T17:00:40.910Z
 modified: 2026-12-18T17:00:40.910Z
 ---
 

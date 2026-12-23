@@ -1,7 +1,7 @@
 ---
 publish: true
 description: Lucky citizens of [[Enchanted Kingdom]] recieve an invitation the eccentric king's Masquerade.
-created: 2026-12-18T16:57:10.747Z
+created: 2026-12-18T17:00:01.449Z
 modified: 2026-12-18T17:00:01.449Z
 ---
 

@@ -1,6 +1,6 @@
 ---
 publish: true
-created: 2026-12-18T16:08:14.356Z
+created: 2026-12-18T16:08:14.357Z
 modified: 2026-12-18T16:08:14.357Z
 ---
 
@@ -96,3 +96,4 @@ modified: 2026-12-18T16:08:14.357Z
 |News Team Assemble|1|[[_Sessions/One Shots/News Team Assemble/NTA - S01E15 - Start Spreading the News - 08-02-26\|Start Spreading the News]]|August 02, 2026|3|
 |Silence of the Yams|1|[[_Sessions/One Shots/Silence of the Yams/SOTY - S01E01 - Air Spud - 09-27-26\|Air Spud]]|September 27, 2026|3|
 |The Iron Hunt|1|[[_Sessions/One Shots/The Iron Hunt/TIH - S01E01 - aw - 10-11-26\|aw]]|October 11, 2026|5|
+|The Greatest Joe Man|1|[[_Sessions/One Shots/The Greatest Joe Man/TGJM - S01E01 - Anointing - 12-20-26\|Anointing]]|December 20, 2026|2|

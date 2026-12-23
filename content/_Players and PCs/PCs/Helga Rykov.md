@@ -3,7 +3,7 @@ publish: true
 aliases:
   - None
 description: Centaur Sorcerer whose courage and strength is only beaten by her heart.
-created: 2024-08-29T21:18:19.856Z
+created: 2026-12-12T19:12:32.495Z
 modified: 2026-12-12T19:12:32.495Z
 ---
 

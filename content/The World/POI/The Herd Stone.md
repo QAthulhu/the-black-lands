@@ -1,7 +1,7 @@
 ---
 publish: true
 description: Where the four herds gather for the Herdcall, each clan at its own quarter under its own banner.
-created: 2026-11-24T17:19:11.753Z
+created: 2026-12-12T19:14:17.436Z
 modified: 2026-12-12T19:14:17.436Z
 ---
 

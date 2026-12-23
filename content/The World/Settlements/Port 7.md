@@ -1,8 +1,8 @@
 ---
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
-created: 2024-08-29T21:18:19.638Z
-modified: 2026-12-05T14:47:06.308Z
+created: 2026-12-23T10:39:26.126Z
+modified: 2026-12-23T10:39:26.128Z
 ---
 
 > [!infobox|right]
@@ -49,7 +49,7 @@ Since then, Port 7 has developed into a growing center of trade and a refuge for
 ```zoommap
 imageBases:
   - path: z_assets/images/Port 7/IMG-Port 7 Map-20260724031324762.webp
-markers: p.markers.json
+markers: z_assets/Map Markers/p.markers.json
 markerLayers:
   - Default
 minZoom: 0.13
@@ -74,7 +74,7 @@ view:
 ```zoommap
 imageBases:
   - path: z_assets/images/Port 7/IMG-Port 7 Map-2.webp
-markers: port7_2.markers.json
+markers: z_assets/Map Markers/port7_2.markers.json
 markerLayers:
   - Default
 minZoom: 0.13

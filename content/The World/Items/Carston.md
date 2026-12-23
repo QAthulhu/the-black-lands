@@ -3,7 +3,7 @@ publish: true
 aliases:
   - Duriks' Lute
 description: "[[Duriks]]' trusty lute, which carries memories."
-created: 2026-12-18T21:01:38.273Z
+created: 2026-12-18T21:01:38.276Z
 modified: 2026-12-18T21:01:38.276Z
 ---
 

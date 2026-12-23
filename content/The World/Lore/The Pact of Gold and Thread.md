@@ -1,7 +1,7 @@
 ---
 publish: true
 title: The Pact of Gold and Thread
-created: 2026-12-18T21:01:37.904Z
+created: 2026-12-18T21:01:37.905Z
 modified: 2026-12-18T21:01:37.905Z
 ---
 

@@ -3,7 +3,7 @@ publish: true
 aliases:
   - ""
 description: A pair of boots infused with arcane energy created by [[Copernicus]].
-created: 2026-12-18T21:01:39.037Z
+created: 2026-12-18T21:01:39.038Z
 modified: 2026-12-18T21:01:39.038Z
 ---
 

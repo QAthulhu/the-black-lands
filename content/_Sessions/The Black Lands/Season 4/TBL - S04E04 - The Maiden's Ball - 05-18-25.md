@@ -2,7 +2,7 @@
 publish: true
 title: The Maiden's Ball
 created: 2025-05-18
-modified: 2026-12-18T15:47:31.680Z
+modified: 2026-12-23T09:47:12.783Z
 ---
 
 
@@ -10,33 +10,31 @@ modified: 2026-12-18T15:47:31.680Z
 ![[TBL - S04E03 - Pass Without Trace - 05-04-25#^summary]]
 
 ## Player Characters
-| Name                                                                             | Class                                                                                                                    | Race                                            | Description                                                              | Player |
-| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------- | ------------------------------------------------------------------------ | ------ |
-| [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]] | [[z_assets/CLI/classes/druid.md\|Druid]] ([[z_assets/CLI/classes/druid-circle-of-the-moon.md\|Circle of the Moon]])      | [[z_assets/CLI/races/half-elf.md\|Half-Elf]]    | Half-Elf druid on a search to find her destiny.                          | Mia    |
-| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                             | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] ([[z_assets/CLI/classes/sorcerer-wild-magic.md\|Wild Magic]])             | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]] | Centaur Sorcerer whose courage and strength is only beaten by her heart. | Thea   |
-| [[_Players and PCs/PCs/Igvar.md\|Igvar]]                                         | [[z_assets/CLI/classes/fighter.md\|Fighter]] ([[z_assets/CLI/classes/fighter-rune-knight-tce.md\|Rune Knight]])          | [[z_assets/CLI/races/goblin-mpmm.md\|Goblin]]   | Short goblin Rune Knight                                                 | Toplis |
-| [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]]                 | [[z_assets/CLI/classes/rogue.md\|Rogue]] ([[z_assets/CLI/classes/rogue-arcane-trickster.md\|Arcane Trickster]])          | [[z_assets/CLI/races/human.md\|Human]]          | A member of the [[Takers Guild]].                                        | Leo    |
-| [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                             | [[z_assets/CLI/classes/cleric.md\|Cleric]] ([[z_assets/CLI/classes/cleric-life-domain.md\|Life Domain]])                 | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]  | Life domain cleric of [[Lliira]] struggling with matters of the heart.   | Rio    |
-| [[_Players and PCs/PCs/Ovo.md\|Ovo]]                                             | [[z_assets/CLI/classes/ranger.md\|Ranger]] ([[z_assets/CLI/classes/ranger-fey-wanderer-tce.md\|Fey Wanderer]])           | Owlin                                           | A mystical guardian charged with protecting [[John Faruz]].              | Thorr  |
-| [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]]                           | [[z_assets/CLI/classes/bard.md\|Bard]] ([[z_assets/CLI/classes/bard-college-of-eloquence-tce.md\|College of Eloquence]]) | [[z_assets/CLI/races/halfling.md\|Halfling]]    | A traveling bard and a gambling addict.                                  | TJ     |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
+|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|[[z_assets/CLI/classes/sorcerer-wild-magic\|Wild Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Thea|
+|[[_Players and PCs/PCs/Igvar\|Igvar]]|[[z_assets/CLI/classes/fighter-rune-knight-tce\|Rune Knight]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Short goblin Rune Knight|Toplis|
+|[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|[[z_assets/CLI/classes/rogue-arcane-trickster\|Arcane Trickster]] [[z_assets/CLI/classes/rogue\|Rogue]]|[[z_assets/CLI/races/human\|Human]]|A member of the [[Takers Guild\|Takers Guild]].|Leo|
+|[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|[[z_assets/CLI/classes/cleric-life-domain\|Life Domain]] [[z_assets/CLI/classes/cleric\|Cleric]]|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|Rio|
+|[[_Players and PCs/PCs/Ovo\|Ovo]]|[[z_assets/CLI/classes/ranger-fey-wanderer-tce\|Fey Wanderer]] [[z_assets/CLI/classes/ranger\|Ranger]]|Owlin|A mystical guardian charged with protecting [[John Faruz\|John Faruz]].|Thorr|
+|[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|[[z_assets/CLI/classes/bard-college-of-eloquence-tce\|College of Eloquence]] [[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/halfling\|Halfling]]|A traveling bard and a gambling addict.|TJ|
 
 ## NPCs
-| Name                                                             | Class                                        | Race                                         | Description                                                                  | Occupation    |
-| ---------------------------------------------------------------- | -------------------------------------------- | -------------------------------------------- | ---------------------------------------------------------------------------- | ------------- |
-| [[The World/NPCs/Fallibor.md\|Fallibor]]                         | [[z_assets/CLI/classes/rogue.md\|Rogue]]     | [[z_assets/CLI/races/tiefling.md\|Tiefling]] | A devil in an obsidian mask and high-ranking member of the [[Takers Guild]]. | Mercenary     |
-| [[The World/NPCs/King Goodbrand.md\|King Goodbrand]]             |                                              | Human                                        | The king of [[Tenerife]].                                                    | King          |
-| [[The World/NPCs/Grease.md\|Grease]]                             |                                              | [[z_assets/CLI/races/half-orc.md\|Half-Orc]] | [[Gizmo]]'s former assisstant and mechanic of [[The Gizmo]]                  | Mechanic      |
-| [[The World/NPCs/Greg Hashimoto.md\|Greg Hashimoto]]             | \-                                           | Human                                        | Captain of the [[Sandstone Sentinels]] in [[Port 7]].                        | Guard Captain |
-| [[The World/NPCs/Hot Pockets.md\|Hot Pockets]]                   |                                              | Gnome                                        | An enterprising merchant and businessman.                                    | Merchant      |
-| [[The World/NPCs/Igor Rykov.md\|Igor Rykov]]                     | Barbarian                                    | Centaur                                      | Warrior of the [[Ironhoof]] and father of [[Helga Rykov]].                   | Warrior       |
-| [[The World/NPCs/Kiki Rockson.md\|Kiki Rockson]]                 | Artificer                                    | Human                                        | A talented atelier and daughter of [[Gizmo]].                                | Atelier       |
-| [[The World/NPCs/Laezel.md\|Laezel]]                             |                                              | Human                                        | The spymaster of [[Astrazaelia]].                                            | Spymaster     |
-| [[The World/NPCs/Loren Vale.md\|Loren Vale]]                     |                                              | Human                                        | Leda's sidechick.                                                            | Spymaster     |
-| [[The World/NPCs/Meowra.md\|Meowra]]                             | Cleric                                       | Tabaxi                                       | A cleric at a temple in [[Port 7]]                                           | Cleric        |
-| [[The World/NPCs/Sylris Hunt.md\|Sylris Hunt]]                   |                                              |                                              | Spymaster of [[unnamed elf settlement]].                                     | Spymaster     |
-| [[_Players and PCs/PCs/Valor Strongheart.md\|Valor Strongheart]] | [[z_assets/CLI/classes/fighter.md\|Fighter]] | [[z_assets/CLI/races/human.md\|Human]]       | A retired adventurer and the current mayor of [[Port 7]].                    | Mayor         |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[The World/NPCs/Fallibor\|Fallibor]]|[[z_assets/CLI/classes/rogue\|Rogue]]|[[z_assets/CLI/races/tiefling\|Tiefling]]|A devil in an obsidian mask and high-ranking member of the [[Takers Guild\|Takers Guild]].|Mercenary|
+|[[The World/NPCs/King Goodbrand\|King Goodbrand]]||Human|The king of [[Tenerife\|Tenerife]].|King|
+|[[The World/NPCs/Grease\|Grease]]||[[z_assets/CLI/races/half-orc\|Half-Orc]]|[[Gizmo\|Gizmo]]'s former assisstant and mechanic of [[The Gizmo\|The Gizmo]]|Mechanic|
+|[[The World/NPCs/Greg Hashimoto\|Greg Hashimoto]]||Human|Captain of the [[Sandstone Sentinels\|Sandstone Sentinels]] in [[Port 7\|Port 7]].|Guard Captain|
+|[[The World/NPCs/Hot Pockets\|Hot Pockets]]||Gnome|An enterprising merchant and businessman.|Merchant|
+|[[The World/NPCs/Igor Rykov\|Igor Rykov]]|Barbarian|Centaur|Warrior of the [[Ironhoof\|Ironhoof]] and father of [[Helga Rykov\|Helga Rykov]].|Warrior|
+|[[The World/NPCs/Kiki Rockson\|Kiki Rockson]]|Artificer|Human|A talented atelier and daughter of [[Gizmo\|Gizmo]].|Atelier|
+|[[The World/NPCs/Laezel\|Laezel]]||Human|The spymaster of [[Astrazaelia\|Astrazaelia]].|Spymaster|
+|[[The World/NPCs/Loren Vale\|Loren Vale]]||Human|Leda's sidechick.|Spymaster|
+|[[The World/NPCs/Meowra\|Meowra]]|Cleric|Tabaxi|A cleric at a temple in [[Port 7\|Port 7]]|Cleric|
+|[[The World/NPCs/Sylris Hunt\|Sylris Hunt]]|||Spymaster of [[unnamed elf settlement\|unnamed elf settlement]].|Spymaster|
+|[[_Players and PCs/PCs/Valor Strongheart\|Valor Strongheart]]|[[z_assets/CLI/classes/fighter-cavalier-xge\|Cavalier]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/human\|Human]]|A retired adventurer and the current mayor of [[Port 7\|Port 7]].|Mayor|
 
 ## Locations
 | Name                                            | Description                                                                      |
@@ -72,7 +70,7 @@ In Episode 4, [[The Party of Heroes]] take refuge at the [[Golden Tallow Inn]] i
 - While there, they attend a play [[The Ballad of the Moon]] and learn of how [[Selene]] split her soul into two, the [[Solfrid|Princess of]] [[Tenerife]] and the [[Aster|Princess of Lunaria]] in a cycle of reincarnation
 - The princess of Tenerife was kidnapped by [[Brocc]] and [[The Lucky Syndicate]], which leads to tensions between the city and [[The Party of Heroes]]
 - Back at the [[Maiden's Ball]], [[The Party of Heroes]] try to mingle with the visiting nobles to help [[Valor Strongheart|Mayor Valor]] secure alliances and trade deals
-- [[Helga Rykov]] sees that her father [[Igor Rykov]] is visiting to represent [[The Rykov Clan]] and they dance. He tells her that her mother would be proud of her
+- [[Helga Rykov]] sees that her father [[Igor Rykov]] is visiting to represent the [[Ironhoof]] and they dance. He tells her that her mother would be proud of her
 - [[Leda Swanec]] dances with [[Loren Vale]]
 - [[Hana of the Hidden Valley]] dances with [[Sylris Hunt]], the minister of shadows of the intelligence guild
 - [[Sylris Hunt]] reveals she is a spymaster from [[The Hidden Valley]] and that Hana is in danger

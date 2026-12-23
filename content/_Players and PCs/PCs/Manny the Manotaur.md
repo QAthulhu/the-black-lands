@@ -4,7 +4,7 @@ aliases:
   - 
 description: |
   An outcast of the [[Windhoof]], he seeks to bring home a trophy to earn his place.
-created: 2026-05-19T16:23:56.955Z
+created: 2026-12-12T18:55:58.225Z
 modified: 2026-12-12T18:55:58.225Z
 ---
 

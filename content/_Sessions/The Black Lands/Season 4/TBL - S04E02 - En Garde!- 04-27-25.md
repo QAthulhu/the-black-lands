@@ -2,7 +2,7 @@
 publish: true
 title: En Garde!
 created: 2025-04-27
-modified: 2026-12-18T15:47:31.575Z
+modified: 2026-12-23T09:47:12.775Z
 ---
 
 
@@ -13,29 +13,27 @@ modified: 2026-12-18T15:47:31.575Z
 ![[TBL - S04E01 - We Meet Again - 04-20-25#^summary]]
 
 ## Player Characters
-| Name                                                                             | Class                                          | Race                                                  | Description                                                                     | Player |
-| -------------------------------------------------------------------------------- | ---------------------------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]]                 | [[z_assets/CLI/classes/warlock.md\|Warlock]]   | [[z_assets/CLI/races/changeling-mpmm.md\|Changeling]] | A changeling warlock on the hunt for [[The Lucky Sindicate]]                    | Jib    |
-| [[_Players and PCs/PCs/Bartholomeus.md\|Bartholomeus]]                           | [[z_assets/CLI/classes/wizard.md\|Wizard]]     | Unknown                                               | A strange foreign wizard in thick robes that can control the forces of gravity. | Igi    |
-| [[_Players and PCs/PCs/Cad Cloudpaw.md\|Cad Cloudpaw]]                           | [[z_assets/CLI/classes/ranger.md\|Ranger]]     | [[z_assets/CLI/races/harengon-mpmm.md\|Harengon]]     | A ranger from the party of heroes that can travel through planes.               | Pando  |
-| [[_Players and PCs/PCs/Duriks.md\|Duriks]]                                       | [[z_assets/CLI/classes/bard.md\|Bard]]         | [[z_assets/CLI/races/dwarf.md\|Dwarf]]                | A dwarven craftsman that inspires others through song.                          | Gab    |
-| [[_Players and PCs/PCs/Hana of the Hidden Valley.md\|Hana of the Hidden Valley]] | [[z_assets/CLI/classes/druid.md\|Druid]]       | [[z_assets/CLI/races/half-elf.md\|Half-Elf]]          | Half-Elf druid on a search to find her destiny.                                 | Mia    |
-| [[_Players and PCs/PCs/Helga Rykov.md\|Helga Rykov]]                             | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]]       | Centaur Sorcerer whose courage and strength is only beaten by her heart.        | Thea   |
-| [[_Players and PCs/PCs/Igvar.md\|Igvar]]                                         | [[z_assets/CLI/classes/fighter.md\|Fighter]]   | [[z_assets/CLI/races/goblin-mpmm.md\|Goblin]]         | Short goblin Rune Knight                                                        | Toplis |
-| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]                               | [[z_assets/CLI/classes/wizard.md\|Wizard]]     | [[human\|Human]]-[[aasimar-mpmm\|Aasimar]]            | A prodigous wizard with limitless imagination and potential.                    | Thorr  |
-| [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]                             | [[z_assets/CLI/classes/cleric.md\|Cleric]]     | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]        | Life domain cleric of [[Lliira]] struggling with matters of the heart.          | Rio    |
-| [[_Players and PCs/PCs/Remy LeBlanc.md\|Remy LeBlanc]]                           | [[z_assets/CLI/classes/bard.md\|Bard]]         | [[z_assets/CLI/races/halfling.md\|Halfling]]          | A traveling bard and a gambling addict.                                         | TJ     |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Alcibiades of Myr\|Alcibiades of Myr]]|[[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|A changeling warlock on the hunt for [[The Lucky Sindicate\|The Lucky Sindicate]]|Jib|
+|[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|Graviturgy [[z_assets/CLI/classes/wizard\|Wizard]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
+|[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|[[z_assets/CLI/classes/ranger-horizon-walker-xge\|Horizon Walker]] [[z_assets/CLI/classes/ranger\|Ranger]]|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|A ranger from the party of heroes that can travel through planes.|Pando|
+|[[_Players and PCs/PCs/Duriks\|Duriks]]|[[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/dwarf\|Dwarf]]|A dwarven craftsman that inspires others through song.|Gab|
+|[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
+|[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|[[z_assets/CLI/classes/sorcerer-wild-magic\|Wild Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Thea|
+|[[_Players and PCs/PCs/Igvar\|Igvar]]|[[z_assets/CLI/classes/fighter-rune-knight-tce\|Rune Knight]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Short goblin Rune Knight|Toplis|
+|[[_Players and PCs/PCs/John Faruz\|John Faruz]]|[[z_assets/CLI/classes/wizard-school-of-divination\|School of Divination]] [[z_assets/CLI/classes/wizard\|Wizard]]|[[human\|Human]]-[[aasimar-mpmm\|Aasimar]]|A prodigous wizard with limitless imagination and potential.|Thorr|
+|[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|[[z_assets/CLI/classes/cleric-life-domain\|Life Domain]] [[z_assets/CLI/classes/cleric\|Cleric]]|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|Rio|
+|[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|[[z_assets/CLI/classes/bard-college-of-eloquence-tce\|College of Eloquence]] [[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/halfling\|Halfling]]|A traveling bard and a gambling addict.|TJ|
 
 ## NPCs
-| Name                                     | Class                                            | Race                                         | Description                                                                                | Occupation                   |
-| ---------------------------------------- | ------------------------------------------------ | -------------------------------------------- | ------------------------------------------------------------------------------------------ | ---------------------------- |
-| [[_Players and PCs/PCs/Brocc.md\|Brocc]] | [[z_assets/CLI/classes/barbarian.md\|Barbarian]] | [[z_assets/CLI/races/gnome.md\|Gnome]]       | A small but mighty barbarian who left his wife and friends to join [[The Lucky Sindicate]] | Adventurer                   |
-| [[The World/NPCs/Charon.md\|Charon]]     |                                                  |                                              | The ferryman of [[Hell]].                                                                  | Ferryman                     |
-| [[The World/NPCs/Fallibor.md\|Fallibor]] | [[z_assets/CLI/classes/rogue.md\|Rogue]]         | [[z_assets/CLI/races/tiefling.md\|Tiefling]] | A devil in an obsidian mask and high-ranking member of the [[Takers Guild]].               | Mercenary                    |
-| [[The World/NPCs/Malen.md\|Malen]]       |                                                  | [[z_assets/CLI/races/tiefling.md\|Tiefling]] | A general in [[Kagutsuchi]]'s army                                                         | General                      |
-| [[The World/NPCs/Oscar.md\|Oscar]]       | \-                                               | Devil                                        | Devil in a red mask that tried to steal [[The Resurrection Stone]]                         | [[Gizmo\|Gizmo's]] assistant |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Brocc\|Brocc]]|[[z_assets/CLI/classes/barbarian\|Barbarian]]|[[z_assets/CLI/races/gnome\|Gnome]]|A small but mighty barbarian who left his wife and friends to join [[The Lucky Sindicate\|The Lucky Sindicate]]|Adventurer|
+|[[The World/NPCs/Charon\|Charon]]|||The ferryman of [[Hell\|Hell]].|Ferryman|
+|[[The World/NPCs/Fallibor\|Fallibor]]|[[z_assets/CLI/classes/rogue\|Rogue]]|[[z_assets/CLI/races/tiefling\|Tiefling]]|A devil in an obsidian mask and high-ranking member of the [[Takers Guild\|Takers Guild]].|Mercenary|
+|[[The World/NPCs/Malen\|Malen]]||[[z_assets/CLI/races/tiefling\|Tiefling]]|A general in [[Kagutsuchi\|Kagutsuchi]]'s army|General|
+|[[The World/NPCs/Oscar\|Oscar]]||Devil|Devil in a red mask that tried to steal [[The Resurrection Stone\|The Resurrection Stone]]|[[Gizmo\|Gizmo's]] assistant|
 
 ## Locations
 | Name                                  | Description                                                    |

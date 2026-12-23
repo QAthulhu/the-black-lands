@@ -2,7 +2,7 @@
 publish: true
 title: A Series of Unfortunate Events
 created: 2025-02-23
-modified: 2026-12-18T15:46:58.984Z
+modified: 2026-12-23T09:47:12.801Z
 ---
 
 
@@ -10,24 +10,22 @@ modified: 2026-12-18T15:46:58.984Z
 ![[TBL - S03E15 - Threads of Fate, Chains of Gold - 02-16-25#^summary]]
 
 ## Player Characters
-| Name                                                             | Class                                        | Race                                                  | Description                                                            | Player |
-| ---------------------------------------------------------------- | -------------------------------------------- | ----------------------------------------------------- | ---------------------------------------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]] | [[z_assets/CLI/classes/warlock.md\|Warlock]] | [[z_assets/CLI/races/changeling-mpmm.md\|Changeling]] | A changeling warlock on the hunt for [[The Lucky Sindicate]]           | Jib    |
-| [[_Players and PCs/PCs/Duriks.md\|Duriks]]                       | [[z_assets/CLI/classes/bard.md\|Bard]]       | [[z_assets/CLI/races/dwarf.md\|Dwarf]]                | A dwarven craftsman that inspires others through song.                 | Gab    |
-| [[_Players and PCs/PCs/Igvar.md\|Igvar]]                         | [[z_assets/CLI/classes/fighter.md\|Fighter]] | [[z_assets/CLI/races/goblin-mpmm.md\|Goblin]]         | Short goblin Rune Knight                                               | Toplis |
-| [[_Players and PCs/PCs/John Faruz.md\|John Faruz]]               | [[z_assets/CLI/classes/wizard.md\|Wizard]]   | [[human\|Human]]-[[aasimar-mpmm\|Aasimar]]            | A prodigous wizard with limitless imagination and potential.           | Thorr  |
-| [[_Players and PCs/PCs/Leda Swanec.md\|Leda Swanec]]             | [[z_assets/CLI/classes/cleric.md\|Cleric]]   | [[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]        | Life domain cleric of [[Lliira]] struggling with matters of the heart. | Rio    |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Alcibiades of Myr\|Alcibiades of Myr]]|[[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|A changeling warlock on the hunt for [[The Lucky Sindicate\|The Lucky Sindicate]]|Jib|
+|[[_Players and PCs/PCs/Duriks\|Duriks]]|[[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/dwarf\|Dwarf]]|A dwarven craftsman that inspires others through song.|Gab|
+|[[_Players and PCs/PCs/Igvar\|Igvar]]|[[z_assets/CLI/classes/fighter-rune-knight-tce\|Rune Knight]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Short goblin Rune Knight|Toplis|
+|[[_Players and PCs/PCs/John Faruz\|John Faruz]]|[[z_assets/CLI/classes/wizard-school-of-divination\|School of Divination]] [[z_assets/CLI/classes/wizard\|Wizard]]|[[human\|Human]]-[[aasimar-mpmm\|Aasimar]]|A prodigous wizard with limitless imagination and potential.|Thorr|
+|[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|[[z_assets/CLI/classes/cleric-life-domain\|Life Domain]] [[z_assets/CLI/classes/cleric\|Cleric]]|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|Rio|
 
 ## NPCs
-| Name                                                             | Class                                    | Race                                   | Description                                     | Occupation                          |
-| ---------------------------------------------------------------- | ---------------------------------------- | -------------------------------------- | ----------------------------------------------- | ----------------------------------- |
-| [[The World/NPCs/Eloise Varok.md\|Eloise Varok]]                 | \-                                       | Vampire                                | A young noble from [[Stenfeld]].                | Noble                               |
-| [[The World/NPCs/Hitchclove.md\|Hitchclove]]                     | \-                                       | Human                                  | A high ranking member of the [[Takers Guild]].  | Member of the [[Takers Guild]]      |
-| [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]] | [[z_assets/CLI/classes/rogue.md\|Rogue]] | [[z_assets/CLI/races/human.md\|Human]] | A member of the [[Takers Guild]].               | Thief                               |
-| [[The World/NPCs/Ursa.md\|Ursa]]                                 | \-                                       | Human                                  | Member of the [[Lodge of Weavers]].             | Member of the [[Lodge of Weavers]]. |
-| [[The World/NPCs/Vetch.md\|Vetch]]                               | Bard                                     | Dwarf                                  | A bard hired to perform at [[The Centenarian]]. | Performer                           |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[The World/NPCs/Eloise Varok\|Eloise Varok]]||Vampire|A young noble from [[Stenfeld\|Stenfeld]].|Noble|
+|[[The World/NPCs/Hitchclove\|Hitchclove]]||Human|A high ranking member of the [[Takers Guild\|Takers Guild]].|Member of the [[Takers Guild\|Takers Guild]]|
+|[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|[[z_assets/CLI/classes/rogue-arcane-trickster\|Arcane Trickster]] [[z_assets/CLI/classes/rogue\|Rogue]]|[[z_assets/CLI/races/human\|Human]]|A member of the [[Takers Guild\|Takers Guild]].|Thief|
+|[[The World/NPCs/Ursa\|Ursa]]||Human|Member of the [[Lodge of Weavers\|Lodge of Weavers]].|Member of the [[Lodge of Weavers\|Lodge of Weavers]].|
+|[[The World/NPCs/Vetch\|Vetch]]|Bard|Dwarf|A bard hired to perform at [[The Centenarian\|The Centenarian]].|Performer|
 
 ## Locations
 | Name                                                    | Description                                                                                                                                                           |

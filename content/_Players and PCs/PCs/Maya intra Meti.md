@@ -4,7 +4,7 @@ aliases:
   - 
 description: |
   A Scribe Wizard in search of purpose and knowledge.
-created: 2026-05-19T16:05:48.747Z
+created: 2026-12-12T18:55:23.021Z
 modified: 2026-12-12T18:55:23.021Z
 ---
 

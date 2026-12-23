@@ -2,23 +2,21 @@
 publish: true
 title: Igvar Origins
 created: 2025-04-17
-modified: 2026-12-18T15:46:55.761Z
+modified: 2026-12-23T09:47:12.904Z
 ---
 
 
 ## Player Characters
-| Name                                     | Class                                        | Race                                          | Description              | Player |
-| ---------------------------------------- | -------------------------------------------- | --------------------------------------------- | ------------------------ | ------ |
-| [[_Players and PCs/PCs/Igvar.md\|Igvar]] | [[z_assets/CLI/classes/fighter.md\|Fighter]] | [[z_assets/CLI/races/goblin-mpmm.md\|Goblin]] | Short goblin Rune Knight | Toplis |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Igvar\|Igvar]]|[[z_assets/CLI/classes/fighter-rune-knight-tce\|Rune Knight]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Short goblin Rune Knight|Toplis|
 
 ## NPCs
-| Name                                               | Class       | Race        | Description                                                                  | Occupation  |
-| -------------------------------------------------- | ----------- | ----------- | ---------------------------------------------------------------------------- | ----------- |
-| [[The World/NPCs/Gorbosh.md\|Gorbosh]]             | \-          | Goblin      | The boss of [[The Stone Foot Clan]]                                          | Goblin Boss |
-| [[The World/NPCs/Igor Rykov.md\|Igor Rykov]]       | Barbarian   | Centaur     | Warrior of the [[Ironhoof]] and father of [[Helga Rykov]].                   | Warrior     |
-| [[The World/NPCs/Mikkelangrimo.md\|Mikkelangrimo]] | Rune Knight | Stone Giant | An ancient Stone Giant that trained [[Igvar]] in the ways of the Rune Knight | Rune Carver |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[The World/NPCs/Gorbosh\|Gorbosh]]||Goblin|The boss of [[The Stone Foot Clan\|The Stone Foot Clan]]|Goblin Boss|
+|[[The World/NPCs/Igor Rykov\|Igor Rykov]]|Barbarian|Centaur|Warrior of the [[Ironhoof\|Ironhoof]] and father of [[Helga Rykov\|Helga Rykov]].|Warrior|
+|[[The World/NPCs/Mikkelangrimo\|Mikkelangrimo]]|Rune Knight|Stone Giant|An ancient Stone Giant that trained [[Igvar\|Igvar]] in the ways of the Rune Knight|Rune Carver|
 
 ## Locations
 | Name                                                | Description                                                                |

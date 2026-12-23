@@ -2,22 +2,22 @@
 publish: true
 title: Air Spud
 created: 2026-09-27
-modified: 2026-12-18T15:46:56.217Z
+modified: 2026-12-23T09:47:12.841Z
 ---
 
 
 
 ## Player Characters
-| Name | Class | Race | Description | Player |
-| ---- | ----- | ---- | ----------- | ------ |
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
 
+Dataview: No results to show for table query.
 
 ## NPCs
-| Name                                                             | Class                                            | Race                                            | Description                                                        | Occupation |
-| ---------------------------------------------------------------- | ------------------------------------------------ | ----------------------------------------------- | ------------------------------------------------------------------ | ---------- |
-| [[The World/NPCs/Rusko Skorinov.md\|Rusko Skorinov]]             | [[z_assets/CLI/classes/barbarian.md\|Barbarian]] | [[z_assets/CLI/races/centaur-mpmm.md\|Centaur]] | A veteran warrior of the [[Windhoof]] residing in [[Little Mash]]. | Warrior    |
-| [[_Players and PCs/PCs/Valor Strongheart.md\|Valor Strongheart]] | [[z_assets/CLI/classes/fighter.md\|Fighter]]     | [[z_assets/CLI/races/human.md\|Human]]          | A retired adventurer and the current mayor of [[Port 7]].          | Mayor      |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[The World/NPCs/Rusko Skorinov\|Rusko Skorinov]]|[[z_assets/CLI/classes/barbarian-path-of-the-ancestral-guardian-xge\|Path of the Ancestral Guardian]] [[z_assets/CLI/classes/barbarian\|Barbarian]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|A veteran warrior of the [[Windhoof\|Windhoof]] residing in [[Little Mash\|Little Mash]].|Warrior|
+|[[_Players and PCs/PCs/Valor Strongheart\|Valor Strongheart]]|[[z_assets/CLI/classes/fighter-cavalier-xge\|Cavalier]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/human\|Human]]|A retired adventurer and the current mayor of [[Port 7\|Port 7]].|Mayor|
 
 ## Locations
 | Name                                                  | Description                                      |

@@ -2,7 +2,7 @@
 publish: true
 title: The Masquerade Unveiled
 created: 2025-02-02
-modified: 2026-12-18T16:10:14.362Z
+modified: 2026-12-23T09:47:12.854Z
 ---
 
 
@@ -10,41 +10,38 @@ modified: 2026-12-18T16:10:14.362Z
 ![[TMOM - E01 - The Masquerade - 01-27-25#^summary]]
 
 ## Player Characters
-| Name                                                                 | Class                                                | Race                                                  | Description                                                                                                | Player |
-| -------------------------------------------------------------------- | ---------------------------------------------------- | ----------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ------ |
-| [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]]     | [[z_assets/CLI/classes/warlock.md\|Warlock]]         | [[z_assets/CLI/races/changeling-mpmm.md\|Changeling]] | A changeling warlock on the hunt for [[The Lucky Sindicate]]                                               | Jib    |
-| [[_Players and PCs/PCs/Alyx Featherpaw.md\|Alyx Featherpaw]]         | [[z_assets/CLI/classes/rogue.md\|Rogue]]             | [[z_assets/CLI/races/tabaxi-mpmm.md\|Tabaxi]]         | A tabaxi thief on the search for her parents.                                                              | Mia    |
-| [[_Players and PCs/PCs/Delilah Honeybunch.md\|Delilah Honeybunch]]   | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]] | Pixie                                                 | A greedy pixie that got caught trying to sneak into the Masquerade of Mysteries with a counterfeit ticket. | Rio    |
-| [[_Players and PCs/PCs/Duriks.md\|Duriks]]                           | [[z_assets/CLI/classes/bard.md\|Bard]]               | [[z_assets/CLI/races/dwarf.md\|Dwarf]]                | A dwarven craftsman that inspires others through song.                                                     | Gab    |
-| [[_Players and PCs/PCs/Professor Ebon Shwa.md\|Professor Ebon Shwa]] | Scholar                                              | [[z_assets/CLI/races/halfling.md\|Halfling]]          | A Professor hoping to go on sabbatical                                                                     | Pando  |
-| [[_Players and PCs/PCs/Grandpa Joe.md\|Grandpa Joe]]                 | [[z_assets/CLI/classes/rogue.md\|Rogue]]             | [[z_assets/CLI/races/human.md\|Human]]                | A cunning con-artist that will stop at nothing to raise his own status.
-                                   | Toplis |
-| [[_Players and PCs/PCs/Kinch na Shannach.md\|Kinch na Shannach]]     | [[z_assets/CLI/classes/rogue.md\|Rogue]]             | [[z_assets/CLI/races/human.md\|Human]]                | A member of the [[Takers Guild]].                                                                          | Leo    |
-| [[_Players and PCs/PCs/Trunko.md\|Trunko]]                           | [[z_assets/CLI/classes/monk.md\|Monk]]               | Loxodon                                               | A monk                                                                                                     | Thorr  |
-
+|File|Class|Race|Description|Player|
+|---|---|---|---|---|
+|[[_Players and PCs/PCs/Alcibiades of Myr\|Alcibiades of Myr]]|[[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|A changeling warlock on the hunt for [[The Lucky Sindicate\|The Lucky Sindicate]]|Jib|
+|[[_Players and PCs/PCs/Alyx Featherpaw\|Alyx Featherpaw]]|[[z_assets/CLI/classes/rogue-swashbuckler-xge\|Swashbuckler]] [[z_assets/CLI/classes/rogue\|Rogue]]|[[z_assets/CLI/races/tabaxi-mpmm\|Tabaxi]]|A tabaxi thief on the search for her parents.|Mia|
+|[[_Players and PCs/PCs/Delilah Honeybunch\|Delilah Honeybunch]]|[[z_assets/CLI/classes/artificer-tce\|Artificer]]|Pixie|A greedy pixie that got caught trying to sneak into the Masquerade of Mysteries with a counterfeit ticket.|Rio|
+|[[_Players and PCs/PCs/Duriks\|Duriks]]|[[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/dwarf\|Dwarf]]|A dwarven craftsman that inspires others through song.|Gab|
+|[[_Players and PCs/PCs/Professor Ebon Shwa\|Professor Ebon Shwa]]|Scholar|[[z_assets/CLI/races/halfling\|Halfling]]|A Professor hoping to go on sabbatical|Pando|
+|[[_Players and PCs/PCs/Grandpa Joe\|Grandpa Joe]]|[[z_assets/CLI/classes/rogue-mastermind-xge\|Mastermind]] [[z_assets/CLI/classes/rogue\|Rogue]]|[[z_assets/CLI/races/human\|Human]]|A cunning con-artist that will stop at nothing to raise his own status.|Toplis|
+|[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|[[z_assets/CLI/classes/rogue-arcane-trickster\|Arcane Trickster]] [[z_assets/CLI/classes/rogue\|Rogue]]|[[z_assets/CLI/races/human\|Human]]|A member of the [[Takers Guild\|Takers Guild]].|Leo|
+|[[_Players and PCs/PCs/Trunko\|Trunko]]|[[z_assets/CLI/classes/monk\|Monk]]|Loxodon|A monk|Thorr|
 
 ## NPCs
-| Name                                                                                 | Class    | Race         | Description                                                                                                                            | Occupation                               |
-| ------------------------------------------------------------------------------------ | -------- | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
-| [[The World/NPCs/Alric Thorne.md\|Alric Thorne]]                                     | \-       | Human        | Nobleman and suitor of [[Serenya Velmont]].                                                                                            | Noble                                    |
-| [[The World/NPCs/Dorian Velmont (impostor).md\|Dorian Velmont (impostor)]]           | \-       | Human        | Impostor working with [[Hell 43]] to take over the [[Enchanted Kingdom]].                                                              | King                                     |
-| [[The World/NPCs/Elyndra Velmont.md\|Elyndra Velmont]]                               | \-       | Human        | The dowager queen of the [[Enchanted Kingdom]] because she has no male heir and [[Dorian Velmont (impostor)]] has ascended the throne. | Dowager Queen                            |
-| [[The World/NPCs/Gerard Hale.md\|Gerard Hale]]                                       | \-       | Human        | The butler in [[Velmont Keep]] and loyal servant to [[King Henry Velmont]]                                                             | Butler in [[Velmont Keep]]               |
-| [[The World/NPCs/Henry Velmont.md\|Henry Velmont]]                                   | \-       | Human        | The king of the [[Enchanted Kingdom]] known for his love of mysteries and games.                                                       | King of the [[Enchanted Kingdom]]        |
-| [[The World/NPCs/Horns.md\|Horns]]                                                   | Rogue    | Tiefling     | A member of the Thieves Guild                                                                                                          | Thief                                    |
-| [[The World/NPCs/Kael Darrion.md\|Kael Darrion]]                                     | \-       | Human        | The Captain of the Guard of [[Velmont Keep]] and secret lover of [[Princess Serenya Velmont]]                                          | Captain of the Guard in [[Velmont Keep]] |
-| [[The World/NPCs/Lyra Ashenford.md\|Lyra Ashenford]]                                 | Sorcerer | Human        | A performer and illegitimate child of [[King Henry Velmont]] and [[Mirenna Ashenford]]                                                 | Performer                                |
-| [[The World/NPCs/Meek.md\|Meek]]                                                     | Rogue    | Human        | A member of the [[Thieves Guild]].                                                                                                     | Thief                                    |
-| [[The World/NPCs/Mirenna Ashenford.md\|Mirenna Ashenford]]                           | Sorcerer | Human        | Troupe Handler of the performer [[Lyra Ashford]] and former lover of [[King Henry Velmont]]                                            | Troupe Handler                           |
-| [[The World/NPCs/Orlin Caid.md\|Orlin Caid]]                                         | \-       | Human        | A eunuch and the advisor to [[King Henry Velmont]]                                                                                     | Advisor to [[King Henry Velmont]]        |
-| [[The World/NPCs/Serenya Velmont.md\|Serenya Velmont]]                               | \-       | Human        | The beautiful princess of the [[Enchanted Kingdom]]                                                                                    | Princess of the [[Enchanted Kingdom]]    |
-| [[The World/NPCs/Elyndra Velmont (Doppelganger).md\|Elyndra Velmont (Doppelganger)]] | \-       | Doppelganger | A doppelganger impersonating the queen of the [[Enchanted Kingdom]].                                                                   | Doppelganger                             |
-
+|File|Class|Race|Description|Occupation|
+|---|---|---|---|---|
+|[[The World/NPCs/Alric Thorne\|Alric Thorne]]||Human|Nobleman and suitor of [[Serenya Velmont\|Serenya Velmont]].|Noble|
+|[[The World/NPCs/Dorian Velmont \(impostor\|Dorian Velmont (impostor)]])||Human|Impostor working with [[Hell 43\|Hell 43]] to take over the [[Enchanted Kingdom\|Enchanted Kingdom]].|King|
+|[[The World/NPCs/Elyndra Velmont\|Elyndra Velmont]]||Human|The dowager queen of the [[Enchanted Kingdom\|Enchanted Kingdom]] because she has no male heir and [[Dorian Velmont \(impostor\|Dorian Velmont (impostor)]]) has ascended the throne.|Dowager Queen|
+|[[The World/NPCs/Gerard Hale\|Gerard Hale]]||Human|The butler in [[Velmont Keep\|Velmont Keep]] and loyal servant to [[King Henry Velmont\|King Henry Velmont]]|Butler|
+|[[The World/NPCs/Henry Velmont\|Henry Velmont]]||Human|The king of the [[Enchanted Kingdom\|Enchanted Kingdom]] known for his love of mysteries and games.|King|
+|[[The World/NPCs/Horns\|Horns]]|Rogue|Tiefling|A member of the Thieves Guild|Thief|
+|[[The World/NPCs/Kael Darrion\|Kael Darrion]]||Human|The Captain of the Guard of [[Velmont Keep\|Velmont Keep]] and secret lover of [[Princess Serenya Velmont\|Princess Serenya Velmont]]|Guard Captain|
+|[[The World/NPCs/Lyra Ashenford\|Lyra Ashenford]]|Sorcerer|Human|A performer and illegitimate child of [[King Henry Velmont\|King Henry Velmont]] and [[Mirenna Ashenford\|Mirenna Ashenford]]|Performer|
+|[[The World/NPCs/Meek\|Meek]]|Rogue|Human|A member of the [[Thieves Guild\|Thieves Guild]].|Thief|
+|[[The World/NPCs/Mirenna Ashenford\|Mirenna Ashenford]]|Sorcerer|Human|Troupe Handler of the performer [[Lyra Ashford\|Lyra Ashford]] and former lover of [[King Henry Velmont\|King Henry Velmont]]|Troupe Handler|
+|[[The World/NPCs/Orlin Caid\|Orlin Caid]]||Human|A eunuch and the advisor to [[King Henry Velmont\|King Henry Velmont]]|Advisor|
+|[[The World/NPCs/Serenya Velmont\|Serenya Velmont]]||Human|The beautiful princess of the [[Enchanted Kingdom\|Enchanted Kingdom]]|Princess|
+|[[The World/NPCs/Elyndra Velmont \(Doppelganger\|Elyndra Velmont (Doppelganger)]])||Doppelganger|A doppelganger impersonating the queen of the [[Enchanted Kingdom\|Enchanted Kingdom]].|Doppelganger|
 
 ## Locations
 | Name                                                              | Description                                                                       |
 | ----------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| [[The World/Settlements/Enchanted Kingdom.md\|Enchanted Kingdom]] | A beautiful city in [[The Black Lands]] known for its eccentric and loving King.  |
+| [[The World/Settlements/Enchanted Kingdom.md\|Enchanted Kingdom]] | A beautiful city in [[Faerûn]] known for its eccentric and loving King.           |
 | [[The World/POI/Velmont Keep.md\|Velmont Keep]]                   | The seat of power in the [[Enchanted Kingdom]] and home of King [[Henry Velmont]] |
 
 
