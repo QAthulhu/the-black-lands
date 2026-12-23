@@ -4,13 +4,13 @@ aliases:
   - None
 description: A tiefling artificer with a passion for guns and exotic attire.
 created: 2025-10-23T19:03:31.369Z
-modified: 2026-12-23T12:02:18.384Z
+modified: 2026-12-23T12:30:41.555Z
 ---
 
 
 > [!infobox]
 > # Ariqun
-> ![[z_assets/images/Ariqun-20251023231757800.webp|Ariqun-20251023231757800.webp]]
+> ![[z_assets/images/Ariqun/Ariqun-20251023231757800.webp|Ariqun-20251023231757800.webp]]
 > 
 > ### Overview
 > **Player:** Jham  
@@ -53,6 +53,7 @@ A brief description
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
 
 
-# Images
->![[z_assets/images/Ariqun-20251023232553108.webp|400]]
->Ariqun's [[artificer-artillerist-tce#Eldritch Cannon (Level 3)|Eldritch Cannon]]
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Ariqun/Ariqun-20251023231757800.webp]]
+> ![[z_assets/images/Ariqun/Ariqun-20251023232553108.webp|Ariqun's \[\[artificer-artillerist-tce#Eldritch Cannon (Level 3)|Eldritch Cannon\]\]]]

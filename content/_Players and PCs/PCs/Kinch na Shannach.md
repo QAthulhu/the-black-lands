@@ -5,12 +5,12 @@ aliases:
   - Half-inch Kinch
 description: A member of the [[Takers Guild]].
 created: 2026-12-18T17:10:24.666Z
-modified: 2026-12-23T12:02:18.448Z
+modified: 2026-12-23T12:27:04.718Z
 ---
 
 > [!infobox]
 > # Kinch na Shannach
-> ![[z_assets/images/Kinch na Shannach-20251024030619883.webp|Kinch na Shannach-20251024030619883.webp]]
+> ![[z_assets/images/Kinch na Shannach/Kinch na Shannach-20251024030619883.webp|Kinch na Shannach-20251024030619883.webp]]
 > 
 > ### Overview
 > **Player:** Leo  
@@ -73,6 +73,9 @@ A brief description
 | [[The World/Factions/The Masquerade Investigators.md\|The Masquerade Investigators]] | A group of adventures trying to solve the murder of [[King Henry Velmont]] during the Masquerade of Mysteries. |
 
 
-# Images
->![[z_assets/images/Kinch na Shannach-shirtless.webp|400]]
->Kinch without his clothes
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Kinch na Shannach/Kinch na Shannach-20251024030619883.webp]]
+> ![[z_assets/images/Kinch na Shannach/Kinch na Shannach-shirtless.webp]]
+
+

@@ -231,7 +231,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Ariqun|Ariqun]]
 
-![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Ariqun-20251023231757800.webp?1761232677794|Ariqun-20251023231757800.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Ariqun/Ariqun-20251023231757800.webp?1761232677794|Ariqun-20251023231757800.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
@@ -479,7 +479,7 @@ modified: 2026-12-04T17:06:45.664Z
 
 ### [[_Players and PCs/PCs/Kinch na Shannach|Kinch na Shannach]]
 
-![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Kinch na Shannach-20251024030619883.webp?1761246379880|Kinch na Shannach-20251024030619883.webp]]
+![[app://3d3366fb5014fbd63d04bf7e3ef7b7b3a6b5/Users/jtoplis/Documents/DnD/Obsidian/The Black Lands/z_assets/images/Kinch na Shannach/Kinch na Shannach-20251024030619883.webp?1761246379880|Kinch na Shannach-20251024030619883.webp]]
 
 |Player|Race|Class|Level|Status|
 |---|---|---|---|---|
