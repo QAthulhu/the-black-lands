@@ -4,7 +4,7 @@ aliases:
   - 
 description: Half-Elf druid on a search to find her destiny.
 created: 2026-12-18T17:10:23.942Z
-modified: 2026-12-24T08:12:09.313Z
+modified: 2026-12-24T18:00:46.567Z
 ---
 
 > [!infobox]
@@ -59,9 +59,11 @@ A brief description
 	- [[Krieg]] says the mark on her arm has the scent of [[Ashaatar the Scattered]]
 
 # Factions
-| Name                                                               | Description                             |
-| ------------------------------------------------------------------ | --------------------------------------- |
-| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
+
 
 
 # Gallery

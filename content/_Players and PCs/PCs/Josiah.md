@@ -4,7 +4,7 @@ aliases:
   - 
 description: A cleric of Lathander.
 created: 2026-12-23T09:26:12.750Z
-modified: 2026-12-23T09:26:12.750Z
+modified: 2026-12-24T18:00:47.268Z
 ---
 
 
@@ -54,7 +54,9 @@ Josiah is a level 2 human Light Domain cleric of Lathander, the Morninglord, wit
 - [[TGJM - S01E01 - Anointing - 12-20-26]]
 
 # Factions
-| Name                                                               | Description                                       |
-| ------------------------------------------------------------------ | ------------------------------------------------- |
-| [[The World/Factions/Clergy of Lathander.md\|Clergy of Lathander]] | The clergy of Lathander in [[Enchanted Kingdom]]. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/Clergy of Lathander\|Clergy of Lathander]]|The clergy of Lathander in [[Enchanted Kingdom\|Enchanted Kingdom]].|
+
 

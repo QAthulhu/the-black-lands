@@ -2,7 +2,7 @@
 publish: true
 description: A strange foreign wizard in thick robes that can control the forces of gravity.
 created: 2026-12-18T17:10:23.205Z
-modified: 2026-12-23T12:02:18.392Z
+modified: 2026-12-24T18:00:46.903Z
 ---
 
 > [!infobox]
@@ -36,7 +36,10 @@ A brief description
 	- After returning his mask, gave [[Mr Blue]] a new name and has bound him to his servitude as an imp named [[Lazarus]]
 
 # Factions
-| Name                                                               | Description                                                       |
-| ------------------------------------------------------------------ | ----------------------------------------------------------------- |
-| [[The World/Factions/The Grey Vicars.md\|The Grey Vicars]]         | A mysterious order dedicated to preventing dimensional travelers. |
-| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands.                           |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Grey Vicars\|The Grey Vicars]]|A mysterious order dedicated to preventing dimensional travelers.|
+|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
+
+

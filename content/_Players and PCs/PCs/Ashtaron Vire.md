@@ -3,7 +3,7 @@ publish: true
 aliases:
   - 
 created: 2026-06-19T15:41:30.999Z
-modified: 2026-12-23T12:02:18.387Z
+modified: 2026-12-24T18:00:46.752Z
 ---
 
 
@@ -47,6 +47,9 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                                     | Description                                                     |
-| -------------------------------------------------------- | --------------------------------------------------------------- |
-| [[The World/Factions/The Nine Scars.md\|The Nine Scars]] | The nine lieutenants of [[forgotten-realms-loviatar\|Loviatar]] |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Nine Scars\|The Nine Scars]]|The nine lieutenants of [[forgotten-realms-loviatar\|Loviatar]]|
+
+

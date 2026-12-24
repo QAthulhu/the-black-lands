@@ -4,7 +4,7 @@ aliases:
   - None
 description: Centaur Sorcerer whose courage and strength is only beaten by her heart.
 created: 2026-12-12T19:12:32.495Z
-modified: 2026-12-12T19:12:32.495Z
+modified: 2026-12-24T18:00:46.531Z
 ---
 
 > [!infobox]
@@ -61,10 +61,16 @@ A mighty centaur barbarian that discovered hidden powers of innate magic. On the
 - [[TBL - S03E19 - The Vote - 03-23-25]]
 	- [[Leda Swanec]] confides in her and tells her of her encounter with [[Luvie]]
 # Factions
-| Name                                                               | Description                                                                |
-| ------------------------------------------------------------------ | -------------------------------------------------------------------------- |
-| [[The World/Factions/Ironhoof.md\|Ironhoof]]                       | The Rykov clan, warriors that guard the [[Feywild]] in the innermost ring. |
-| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands.                                    |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
+|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
+# Lore
+
+|Lore|Type|Description|
+|---|---|---|
+|[[The World/Lore/Heart of Faerun\|Heart of Faerun]]|Magic|-|
 
 # Gallery
 > [!gallery|3]

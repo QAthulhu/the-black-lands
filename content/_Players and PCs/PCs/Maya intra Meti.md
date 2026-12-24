@@ -5,7 +5,7 @@ aliases:
 description: |
   A Scribe Wizard in search of purpose and knowledge.
 created: 2026-12-12T18:55:23.021Z
-modified: 2026-12-12T18:55:23.021Z
+modified: 2026-12-24T18:00:46.401Z
 ---
 
 
@@ -58,9 +58,8 @@ Now she makes a living out of mercenary work.
 - [[THOF - S01E01 - AW - 05-17-26]]
 	- Joins [[The Tidemother's Table Crew]]
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
 
 
 # Gallery

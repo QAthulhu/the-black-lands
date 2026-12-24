@@ -4,7 +4,7 @@ aliases:
   - None
 description: A mystical guardian charged with protecting [[John Faruz]].
 created: 2026-06-30T16:54:55.446Z
-modified: 2026-12-24T08:00:32.914Z
+modified: 2026-12-24T18:00:46.441Z
 ---
 
 > [!infobox]
@@ -54,9 +54,11 @@ A brief description
 		- Reveals himself to [[The Party of Heroes]] as the Guardian of [[John Faruz]] after his disappearance 
 
 # Factions
-| Name                                                               | Description                             |
-| ------------------------------------------------------------------ | --------------------------------------- |
-| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
+
 
 
 # Gallery

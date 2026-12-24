@@ -4,7 +4,7 @@ aliases:
   - Al
 description: A changeling warlock on the hunt for [[The Lucky Sindicate]]
 created: 2026-12-18T17:10:22.833Z
-modified: 2026-12-23T12:02:18.376Z
+modified: 2026-12-24T18:00:46.651Z
 ---
 
 > [!infobox]
@@ -67,8 +67,11 @@ Changeling warlock.
 		- Gains two scars on his palms in the shape of coins
 
 # Factions
-| Name                                                                                 | Description                                                                                                                                                                                      |
-| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [[The World/Factions/The Harpers.md\|The Harpers]]                                   | The Harpers are a semi-secret organization dedicated to preserving historical lore, maintaining the balance between nature and civilization, and defending the innocent from the forces of evil. |
-| [[The World/Factions/The Masquerade Investigators.md\|The Masquerade Investigators]] | A group of adventures trying to solve the murder of [[King Henry Velmont]] during the Masquerade of Mysteries.                                                                                   |
-| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]]                   | The party of heroes of The Black Lands.                                                                                                                                                          |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Harpers\|The Harpers]]|The Harpers are a semi-secret organization dedicated to preserving historical lore, maintaining the balance between nature and civilization, and defending the innocent from the forces of evil.|
+|[[The World/Factions/The Masquerade Investigators\|The Masquerade Investigators]]|A group of adventures trying to solve the murder of [[King Henry Velmont\|King Henry Velmont]] during the Masquerade of Mysteries.|
+|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
+
+

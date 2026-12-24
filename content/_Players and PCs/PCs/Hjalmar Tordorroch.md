@@ -2,7 +2,7 @@
 publish: true
 description: A writer and musician working as chief storyteller and head curator of the [[Hall of Heroes]]
 created: 2026-12-18T17:10:24.220Z
-modified: 2026-12-24T08:12:09.322Z
+modified: 2026-12-24T18:00:46.955Z
 ---
 
 
@@ -31,9 +31,11 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                                                 | Description                              |
-| -------------------------------------------------------------------- | ---------------------------------------- |
-| [[The World/Factions/Mithril Stronghearts.md\|Mithril Stronghearts]] | The official grudgby team of [[Port 7]]. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/Mithril Stronghearts\|Mithril Stronghearts]]|The official grudgby team of [[Port 7\|Port 7]].|
+
 
 
 # Gallery

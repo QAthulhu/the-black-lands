@@ -5,7 +5,7 @@ aliases:
 description: |
   An outcast of the [[Windhoof]], he seeks to bring home a trophy to earn his place.
 created: 2026-12-12T18:55:58.225Z
-modified: 2026-12-12T18:55:58.225Z
+modified: 2026-12-24T18:00:46.797Z
 ---
 
 
@@ -50,9 +50,8 @@ A brief description
 - [[THOF - S01E01 - AW - 05-17-26]]
 	- Joins [[The Tidemother's Table Crew]]
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
 
 
 # Gallery

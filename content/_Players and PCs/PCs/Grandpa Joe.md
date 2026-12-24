@@ -9,7 +9,7 @@ aliases:
 description: |
   A cunning con-artist that will stop at nothing to raise his own status.
 created: 2026-12-18T17:10:23.934Z
-modified: 2026-12-24T10:11:56.945Z
+modified: 2026-12-24T18:00:46.979Z
 ---
 
 > [!infobox]
@@ -70,10 +70,12 @@ A brief description
 	- Discovers the photo of the younger [[Henry Velmont]] with [[Mirenna Ashenford]] and a child [[Lyra Ashenford]] in the diary
 
 # Factions
-| Name                                                                                 | Description                                                                                                    |
-| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
-| [[The World/Factions/The Dusk Reavers.md\|The Dusk Reavers]]                         | The largest mercenary group in The Black Lands that worships demons led by [[Maliketh]].                       |
-| [[The World/Factions/The Masquerade Investigators.md\|The Masquerade Investigators]] | A group of adventures trying to solve the murder of [[King Henry Velmont]] during the Masquerade of Mysteries. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
+|[[The World/Factions/The Masquerade Investigators\|The Masquerade Investigators]]|A group of adventures trying to solve the murder of [[King Henry Velmont\|King Henry Velmont]] during the Masquerade of Mysteries.|
+
 
 
 # Gallery

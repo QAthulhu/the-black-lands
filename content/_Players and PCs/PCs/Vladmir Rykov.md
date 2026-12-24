@@ -4,7 +4,7 @@ aliases:
   - 
 description: A bodyguard with severe anger issues.
 created: 2026-11-25T17:58:37.467Z
-modified: 2026-12-24T08:02:23.261Z
+modified: 2026-12-24T18:00:47.117Z
 ---
 
 > [!infobox]
@@ -47,9 +47,11 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                         | Description                                                                |
-| -------------------------------------------- | -------------------------------------------------------------------------- |
-| [[The World/Factions/Ironhoof.md\|Ironhoof]] | The Rykov clan, warriors that guard the [[Feywild]] in the innermost ring. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
+
 
 
 # Gallery

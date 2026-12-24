@@ -2,7 +2,7 @@
 publish: true
 description: A sorcerer with a burned face struggling with debts to a local gang.
 created: 2026-12-18T17:10:24.321Z
-modified: 2026-12-23T12:02:18.428Z
+modified: 2026-12-24T18:00:47.031Z
 ---
 
 
@@ -31,6 +31,9 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                                                                 | Description                                                                                                    |
-| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
-| [[The World/Factions/The Masquerade Investigators.md\|The Masquerade Investigators]] | A group of adventures trying to solve the murder of [[King Henry Velmont]] during the Masquerade of Mysteries. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Masquerade Investigators\|The Masquerade Investigators]]|A group of adventures trying to solve the murder of [[King Henry Velmont\|King Henry Velmont]] during the Masquerade of Mysteries.|
+
+

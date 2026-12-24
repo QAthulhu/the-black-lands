@@ -2,7 +2,7 @@
 publish: true
 description: A dwarven craftsman that inspires others through song.
 created: 2026-12-18T17:10:23.877Z
-modified: 2026-12-23T12:02:18.409Z
+modified: 2026-12-24T18:00:46.514Z
 ---
 
 > [!infobox]
@@ -31,7 +31,14 @@ A brief description
 	- Joined [[The Party of Heroes]] to repay his debt to [[Hitchclove]] and the [[Takers Guild]]
 
 # Factions
-| Name                                                                                 | Description                                                                                                    |
-| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
-| [[The World/Factions/The Masquerade Investigators.md\|The Masquerade Investigators]] | A group of adventures trying to solve the murder of [[King Henry Velmont]] during the Masquerade of Mysteries. |
-| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]]                   | The party of heroes of The Black Lands.                                                                        |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Masquerade Investigators\|The Masquerade Investigators]]|A group of adventures trying to solve the murder of [[King Henry Velmont\|King Henry Velmont]] during the Masquerade of Mysteries.|
+|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
+
+# Lore
+
+|Lore|Type|Description|
+|---|---|---|
+|[[The World/Lore/A Song of Bard and Friend\|A Song of Bard and Friend]]|Song|-|

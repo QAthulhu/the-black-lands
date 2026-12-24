@@ -2,7 +2,7 @@
 publish: true
 description: A traveling author on the search for the Purple Lights
 created: 2025-09-01T13:00:41.123Z
-modified: 2026-12-24T08:12:09.314Z
+modified: 2026-12-24T18:00:46.611Z
 ---
 
 
@@ -32,9 +32,11 @@ A brief description
 	- Gave [[Helga Rykov]], [[Remy LeBlanc]], and [[Igvar]] magical relics
 
 # Factions
-| Name                                                               | Description                             |
-| ------------------------------------------------------------------ | --------------------------------------- |
-| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
+
 
 
 # Gallery

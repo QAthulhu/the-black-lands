@@ -4,7 +4,7 @@ aliases:
   - Dada
 description: Life domain cleric of [[Lliira]] struggling with matters of the heart.
 created: 2026-06-30T16:53:33.186Z
-modified: 2026-12-24T08:00:16.881Z
+modified: 2026-12-24T18:00:47.137Z
 ---
 
 > [!infobox]
@@ -70,9 +70,11 @@ A brief description
 		- Has a dream of [[Luvie|Luvie]] in the [[Nest of Elation]] when she first confessed her love to her. But in the dream, Luvie does not say she loves her back and instead stabs Leda in the heart
 		- Sends a Sending to her sister [[Swanec older sister]]
 # Factions
-| Name                                                               | Description                             |
-| ------------------------------------------------------------------ | --------------------------------------- |
-| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
+
 
 
 # Gallery

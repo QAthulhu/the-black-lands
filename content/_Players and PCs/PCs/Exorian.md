@@ -2,7 +2,7 @@
 publish: true
 description: A leonin cursed with eternal fire.
 created: 2025-03-19T18:27:37.735Z
-modified: 2026-12-23T12:02:18.411Z
+modified: 2026-12-24T18:00:46.863Z
 ---
 
 > [!infobox]
@@ -29,6 +29,6 @@ A brief description
 # Involvement 
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
+

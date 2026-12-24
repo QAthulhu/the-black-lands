@@ -5,7 +5,7 @@ aliases:
 description: |
   A member of the [[Windhoof Clan]] on a mission across [[Faerûn]].
 created: 2026-12-12T18:55:29.441Z
-modified: 2026-12-24T08:12:09.312Z
+modified: 2026-12-24T18:00:46.488Z
 ---
 
 
@@ -53,9 +53,11 @@ A brief description
 	- Joins [[The Tidemother's Table Crew]]
 
 # Factions
-| Name                                         | Description                                             |
-| -------------------------------------------- | ------------------------------------------------------- |
-| [[The World/Factions/Windhoof.md\|Windhoof]] | The Skorinov clan, messengers that hold the third ring. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/Windhoof\|Windhoof]]|The Skorinov clan, messengers that hold the third ring.|
+
 
 
 # Gallery
