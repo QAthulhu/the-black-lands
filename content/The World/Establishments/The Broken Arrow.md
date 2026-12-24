@@ -2,7 +2,7 @@
 publish: true
 description: An old, closed-down tavern in [[Raven's Rest]].
 created: 2026-02-03T14:20:10.874Z
-modified: 2026-12-23T12:01:12.852Z
+modified: 2026-12-24T18:00:44.353Z
 ---
 
 
@@ -17,3 +17,5 @@ Basic overview
 	- [[The Party of Heroes]] kills the guards and interrogates [[Eloise Varok]] before killing her and taking her signet ring
 # Services
 - Services offered
+
+

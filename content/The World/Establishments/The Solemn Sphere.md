@@ -2,7 +2,7 @@
 publish: true
 description: A simple tavern and inn run by [[Nine Featherfalls]].
 created: 2026-11-24T16:45:56.724Z
-modified: 2026-12-23T12:01:12.870Z
+modified: 2026-12-24T18:00:44.383Z
 ---
 
 # Overview
@@ -20,3 +20,5 @@ A simple tavern and inn owned and run by [[Nine Featherfalls]]
 # Services
 - Food and drink
 - Lodging
+
+
