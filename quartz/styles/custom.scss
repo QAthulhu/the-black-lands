@@ -270,6 +270,99 @@ footer {
   }
 }
 
+:root[saved-theme="light"] .search-container {
+  // Search box, results and preview use the page colours
+  .search-space > input.search-bar {
+    background-color: $bg !important;
+    color: $text !important;
+    border: 1px solid $sand !important;
+  }
+
+  .search-layout {
+    background-color: $bg !important;
+    border: 1px solid $sand !important;
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 0 14px 50px rgba($text, 0.12), 0 10px 30px rgba($text, 0.16);
+  }
+
+  .results-container .result-card {
+    background-color: $bg !important;
+    border: 0 !important;
+    border-bottom: 1px solid $sand !important;
+    border-radius: 0 !important;
+    color: $text !important;
+
+    &:hover,
+    &.focus,
+    &:focus {
+      background-color: $row !important;
+    }
+
+    h3 {
+      color: $red !important;
+
+      &::after {
+        background: linear-gradient(90deg, $orange, rgba($orange, 0)) !important;
+      }
+    }
+
+    p {
+      color: $text !important;
+    }
+  }
+
+  .highlight {
+    background-color: rgba($orange, 0.4) !important;
+    color: inherit !important;
+  }
+
+  .tag-suggestions {
+    background-color: $bg !important;
+    border-color: $sand !important;
+
+    .tag-suggestion-item {
+      color: $text !important;
+
+      &:hover,
+      &.active {
+        background-color: $row !important;
+        color: $red !important;
+      }
+    }
+  }
+
+  // The preview is not inside .center, so it gets the same page styling here
+  .preview-container {
+    background-color: $bg !important;
+
+    h1 {
+      @include heading-underline($red);
+    }
+
+    h2 {
+      @include heading-underline($orange);
+    }
+
+    :is(h1, h2)::after {
+      display: none !important;
+    }
+
+    a.internal {
+      color: $red !important;
+      background-color: transparent !important;
+    }
+
+    td {
+      background-color: $row !important;
+    }
+
+    tbody tr:nth-child(even) td {
+      background-color: $row-alt !important;
+    }
+  }
+}
+
 // Left sidebar on desktop: the table of contents always shows in full (it only scrolls
 // when it would take more than 60% of the sidebar), and the backlinks take all the space left.
 @media all and (min-width: 801px) {
