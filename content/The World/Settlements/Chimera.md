@@ -2,7 +2,7 @@
 publish: true
 description: A city in the deserts of [[The Black Lands]]
 created: 2026-12-12T19:34:36.826Z
-modified: 2026-12-24T09:26:19.437Z
+modified: 2026-12-24T18:09:31.798Z
 ---
 
 
@@ -38,11 +38,8 @@ Basic overview
 | ---- | ----------- | ---------- | ---- |
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
+

@@ -2,7 +2,7 @@
 publish: true
 description: A ruined city ransacked by [[The Dread Priest]]
 created: 2026-12-12T19:34:36.857Z
-modified: 2026-12-24T09:26:19.509Z
+modified: 2026-12-24T18:09:31.814Z
 ---
 
 
@@ -33,9 +33,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+

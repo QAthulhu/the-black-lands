@@ -2,7 +2,7 @@
 publish: true
 description: A village in [[Blackpool]].
 created: 2026-12-12T19:34:36.855Z
-modified: 2026-12-24T09:26:19.505Z
+modified: 2026-12-24T18:09:32.272Z
 ---
 
 
@@ -59,9 +59,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+

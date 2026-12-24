@@ -2,7 +2,7 @@
 publish: true
 description: A once-bustling tradeport now forced to hire mercenaries after the disappearance of [[Istishia]], goddess of the sea.
 created: 2026-12-12T19:34:36.866Z
-modified: 2026-12-24T09:26:19.525Z
+modified: 2026-12-24T18:09:31.758Z
 ---
 
 
@@ -57,10 +57,12 @@ Basic overview
 |[[_Players and PCs/PCs/Yuri Skorinov\|Yuri Skorinov]]|A member of the [[Windhoof Clan\|Windhoof Clan]] on a mission across [[Faerûn\|Faerûn]].|Adventurer|[[The World/Settlements/Herds of the Heart\|Herds of the Heart]]|[[The World/Settlements/Port Meridian\|Port Meridian]]|
 
 # Points of Interest
-| Name                                                                           | Description                                                                                | Type                         |
-| ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ---------------------------- |
-| [[The World/Establishments/The Captain and Kettle.md\|The Captain and Kettle]] | The finest restaurant in [[Port Meridian]], run by [[Nana Kettle]] and [[Captain Marrow]]. | <ul><li>Restaurant</li></ul> |
-| [[The World/Establishments/Tidemother's Table.md\|Tidemother's Table]]         | A small struggling restaurant in [[Port Meridian]].                                        | <ul><li>Restaurant</li></ul> |
+
+|Name|Description|Type|
+|---|---|---|
+|[[The World/Establishments/The Captain and Kettle\|The Captain and Kettle]]|The finest restaurant in [[Port Meridian\|Port Meridian]], run by [[Nana Kettle\|Nana Kettle]] and [[Captain Marrow\|Captain Marrow]].|- Restaurant|
+|[[The World/Establishments/Tidemother's Table\|Tidemother's Table]]|A small struggling restaurant in [[Port Meridian\|Port Meridian]].|- Restaurant|
 
 
-# Factions
+
+

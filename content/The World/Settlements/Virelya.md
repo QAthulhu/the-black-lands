@@ -2,7 +2,7 @@
 publish: true
 description: A city once ruled by [[The Dusk Reavers]] but has gained independence.
 created: 2026-12-12T20:21:18.788Z
-modified: 2026-12-12T20:21:18.788Z
+modified: 2026-12-24T18:09:31.771Z
 ---
 
 
@@ -58,13 +58,16 @@ Basic overview
 |[[The World/NPCs/Jack Woo\|Jack Woo]]|The [[Dai Lo\|Dai Lo]] of the [[Woo Clan\|Woo Clan]]|[[The World/Lore/Dai Lo\|Dai Lo]]|[[The World/Regions/Faerûn\|Faerûn]]|[[The World/Settlements/Virelya\|Virelya]]|
 
 # Points of Interest
-| Name                                                  | Description                                               | Type   |
-| ----------------------------------------------------- | --------------------------------------------------------- | ------ |
-| [[The World/POI/Woo Clan Prison.md\|Woo Clan Prison]] | An underground facility for the [[Woo Clan]]'s prisoners. | Prison |
 
+|Name|Description|Type|
+|---|---|---|
+|[[The World/POI/Woo Clan Prison\|Woo Clan Prison]]|An underground facility for the [[Woo Clan\|Woo Clan]]'s prisoners.|Prison|
 
 # Factions
+
 |Name|Description|
 |---|---|
-|[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
 |[[The World/Factions/The Brambleborn\|The Brambleborn]]|Underground [[Virelya\|Virelyan]] rebels fighting back against [[The Dusk Reavers\|Dusk Reaver]] occupation.|
+|[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
+
+

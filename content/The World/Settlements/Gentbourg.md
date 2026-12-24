@@ -2,7 +2,7 @@
 publish: true
 description: A kingdom on the north eastern side of [[The Northern Hold]]
 created: 2026-12-12T19:34:36.845Z
-modified: 2026-12-24T09:26:19.487Z
+modified: 2026-12-24T18:09:31.807Z
 ---
 
 
@@ -33,9 +33,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+

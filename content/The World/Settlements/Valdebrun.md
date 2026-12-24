@@ -2,7 +2,7 @@
 publish: true
 description: A duchy of the Kingdom of [[Valrois]]
 created: 2026-12-12T19:34:36.895Z
-modified: 2026-12-24T09:26:19.580Z
+modified: 2026-12-24T18:09:31.782Z
 ---
 
 
@@ -33,9 +33,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+

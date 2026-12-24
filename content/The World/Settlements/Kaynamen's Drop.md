@@ -2,7 +2,7 @@
 publish: true
 description: The undercity of [[Mischief]] where poorer communities live.
 created: 2026-12-12T19:34:36.848Z
-modified: 2026-12-24T09:26:19.490Z
+modified: 2026-12-24T18:09:31.830Z
 ---
 
 
@@ -58,9 +58,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+

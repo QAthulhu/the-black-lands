@@ -2,7 +2,7 @@
 publish: true
 description: A moving city controlled by [[Tyche]].
 created: 2026-12-12T19:34:36.852Z
-modified: 2026-12-24T09:26:19.502Z
+modified: 2026-12-24T18:09:32.324Z
 ---
 
 
@@ -31,7 +31,7 @@ modified: 2026-12-24T09:26:19.502Z
 >     at asyncEvalInContext (plugin:dataview:19038:32)
 >     at DataviewJSRenderer.render (plugin:dataview:19064:19)
 >     at DataviewJSRenderer.onload (plugin:dataview:18606:14)
->     at DataviewJSRenderer.load (app://obsidian.md/app.js:243:12100)
+>     at DataviewJSRenderer.load (app://obsidian.md/app.js:250:14377)
 >     at DataviewApi.executeJs (plugin:dataview:19607:18)
 
 # Overview
@@ -56,26 +56,30 @@ Basic overview
 |Name|Description|Occupation|Home|Current Location|
 |---|---|---|---|---|
 |[[The World/NPCs/Ajax\|Ajax]]|Ruler of [[Diamond City\|Diamond City]] and manager of the [[Diamond Tower\|Diamond Tower]] casino.|Mayor|[[The World/Settlements/Diamond City\|Diamond City]]|[[The World/Settlements/Diamond City\|Diamond City]]|
-|[[The World/NPCs/Auron tiefling\|Auron tiefling]]|Host of [[The Devil's in the Details\|The Devil's in the Details]].|Talk Show Host|[[The World/Settlements/Mischief\|Mischief]]|[[The World/Settlements/Mischief\|Mischief]]|
 |[[The World/NPCs/Axel Rockson\|Axel Rockson]]|The Rusy Hag of [[Kaynamen's Drop\|Kaynamen's Drop]]|Artificer|[[The World/Settlements/Kaynamen's Drop\|Kaynamen's Drop]]|[[The World/Settlements/Kaynamen's Drop\|Kaynamen's Drop]]|
+|[[The World/NPCs/Auron tiefling\|Auron tiefling]]|Host of [[The Devil's in the Details\|The Devil's in the Details]].|Talk Show Host|[[The World/Settlements/Mischief\|Mischief]]|[[The World/Settlements/Mischief\|Mischief]]|
 |[[The World/NPCs/Laredo\|Laredo]]|A member of [[The Lucky Syndicate\|The Lucky Syndicate]].|Mercenary|[[The World/Settlements/Mischief\|Mischief]]|[[The World/Settlements/Mischief\|Mischief]]|
 |[[The World/NPCs/Rowlatt\|Rowlatt]]|A quick and nimble member of the [[House of Hearts\|House of Hearts]].|Jack of the [[House of Hearts\|House of Hearts]]|[[The World/Settlements/Mischief\|Mischief]]|[[The World/Settlements/Mischief\|Mischief]]|
-|[[The World/NPCs/Stalwart\|Stalwart]]|A butler working for [[Igvar\|Igvar]] during his time in [[Mischief\|Mischief]].|Butler|[[The World/Settlements/Diamond City\|Diamond City]]|[[The World/Settlements/Diamond City\|Diamond City]]|
 |[[The World/NPCs/Sojiro\|Sojiro]]|A member of [[The Lucky Syndicate\|The Lucky Syndicate]] with a personal code.|Mercenary|[[The World/Settlements/Mischief\|Mischief]]|[[The World/Settlements/Mischief\|Mischief]]|
+|[[The World/NPCs/Stalwart\|Stalwart]]|A butler working for [[Igvar\|Igvar]] during his time in [[Mischief\|Mischief]].|Butler|[[The World/Settlements/Diamond City\|Diamond City]]|[[The World/Settlements/Diamond City\|Diamond City]]|
 #### Visitors
 |Name|Description|Occupation|Home|Current Location|
 |---|---|---|---|---|
 |[[The World/NPCs/Aster\|Aster]]|The princess of [[Lunaria\|Lunaria]] and one-half of the moon goddess [[Selene\|Selene]]|Princess|[[Lunaria\|Lunaria]]|[[The World/Settlements/Mischief\|Mischief]]|
 
 # Points of Interest
-| Name                                        | Description                                                                               | Type   |
-| ------------------------------------------- | ----------------------------------------------------------------------------------------- | ------ |
-| [[The World/POI/Highgarden.md\|Highgarden]] | [[Tyche]]'s inner sanctum accessible only to the highest ranking members of [[Mischief]]. | Palace |
 
+|Name|Description|Type|
+|---|---|---|
+|[[The World/POI/Diamond Tower\|Diamond Tower]]|A large tower, hotel, casino, and central office of [[Ajax\|Ajax]] in [[Diamond City\|Diamond City]].|Tower|
+|[[The World/POI/Highgarden\|Highgarden]]|[[Tyche\|Tyche]]'s inner sanctum accessible only to the highest ranking members of [[Mischief\|Mischief]].|Palace|
 
 # Factions
+
 |Name|Description|
 |---|---|
 |[[The World/Factions/Heroes of 47\|Heroes of 47]]|One of the factions playing the games in [[Mischief\|Mischief]].|
 |[[The World/Factions/House of Hearts\|House of Hearts]]|A ruling faction in [[Mischief\|Mischief]] favored by [[Tyche\|Tyche]] himself.|
 |[[The World/Factions/The Lucky Syndicate\|The Lucky Syndicate]]|One of the teams residing in [[Mischief\|Mischief]] trying to win their games.|
+
+

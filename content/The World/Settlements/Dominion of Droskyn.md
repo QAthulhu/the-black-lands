@@ -2,7 +2,7 @@
 publish: true
 description: The dominion of [[The Gods of Destruction|God of Destruction]] and Vampire Lord [[Dong Yue]]
 created: 2026-12-12T19:34:36.834Z
-modified: 2026-12-24T09:26:19.455Z
+modified: 2026-12-24T18:09:31.765Z
 ---
 
 
@@ -51,9 +51,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+

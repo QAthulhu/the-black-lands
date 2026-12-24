@@ -2,7 +2,7 @@
 publish: true
 description: A large, independent city ruled by the [[Council Dusk]] and in a geopolitical rivalry with [[Port 8]].
 created: 2026-12-12T19:34:36.892Z
-modified: 2026-12-24T09:26:19.569Z
+modified: 2026-12-24T18:09:32.059Z
 ---
 
 > [!infobox]
@@ -55,51 +55,27 @@ Amid the growing prosperity, however, inequality festered. A man of humble origi
 | [[The World/Settlements/Lower Shades.md\|Lower Shades]]           | An underground maze of narrow alleys and crumbling buildings, where illicit deals, black market trades, and underworld activity thrive beneath the cover of darkness. | [[The World/Settlements/The Shades.md\|The Shades]] | [[The World/Settlements/The Shades.md\|The Shades]] |
 
 # Points of Interest
-| Name                                                      | Description                                                                                                                                                | Type   |
-| --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
-| [[The World/POI/The Pinnacle.md\|The Pinnacle]]           | A colossal tower at the heart of [[The Shades]], governed by the enigmatic [[Lodge of Weavers]] and serving as the meeting place for the [[Council Dusk]]. | Tower  |
-| [[The World/POI/The Shades Sewers.md\|The Shades Sewers]] | A maze of constantly changing tunnels beneath [[The Shades]]                                                                                               | Sewers |
 
-# People
-#### Citizens
-|Name|Description|Occupation|Home|Current Location|
-|---|---|---|---|---|
-|[[The World/NPCs/Arvo\|Arvo]]|A former [[The Medicant Knights\|Medicant Knight]] that spends his days drinking at [[The First Drop\|The First Drop]]|Former member of [[The Medicant Knights\|The Medicant Knights]].|[[The World/Settlements/Crossed Mistletoe\|Crossed Mistletoe]]|[[The World/Settlements/Crossed Mistletoe\|Crossed Mistletoe]]|
-|[[The World/NPCs/Belle\|Belle]]|A blacksmith in [[Ace's Foundry\|Ace's Foundry]]|Blacksmith|[[The World/Settlements/Ace's Foundry\|Ace's Foundry]]|[[The World/Settlements/Ace's Foundry\|Ace's Foundry]]|
-|[[The World/NPCs/Bald Gnome\|Bald Gnome]]|A bald gnome with a great, big, bushy beard and round spectacles.|Representative of the [[The Tinkers\|The Tinkers]]|[[The World/Settlements/Ace's Foundry\|Ace's Foundry]]|[[The World/Settlements/Ace's Foundry\|Ace's Foundry]]|
-|[[The World/NPCs/Cassiopeia\|Cassiopeia]]|A member of [[Lodge of Weavers\|Lodge of Weavers]] and creditor of [[Remi LeBlanc\|Remi LeBlanc]]'s debt.|Member of the [[Lodge of Weavers\|Lodge of Weavers]]|[[The World/POI/The Pinnacle\|The Pinnacle]]|[[The World/POI/The Pinnacle\|The Pinnacle]]|
-|[[The World/NPCs/Ellend Venture\|Ellend Venture]]|Son of [[Ezekiel Venture\|Ezekiel Venture]] and heir to [[House Venture\|House Venture]].|Heir to [[House Venture\|House Venture]]|[[The World/POI/House Venture Palace\|House Venture Palace]]|[[The World/POI/House Venture Palace\|House Venture Palace]]|
-|[[The World/NPCs/Eska\|Eska]]|Representative of [[The Beggar King\|The Beggar King]] and sister of [[Eskel\|Eskel]]|Representative of [[The Beggar King\|The Beggar King]]|[[The World/Settlements/Crossed Mistletoe\|Crossed Mistletoe]]|[[The World/Settlements/Lower Shades\|Lower Shades]]|
-|[[The World/NPCs/Eskel\|Eskel]]|Representative of [[The Beggar King\|The Beggar King]] and brother of [[Eska\|Eska]]|Representative of [[The Beggar King\|The Beggar King]]|[[The World/Settlements/Crossed Mistletoe\|Crossed Mistletoe]]|[[The World/Settlements/Crossed Mistletoe\|Crossed Mistletoe]]|
-|[[The World/NPCs/Ezekiel Venture\|Ezekiel Venture]]|The head of [[House Venture\|House Venture]].|Head of [[House Venture\|House Venture]]|[[The World/POI/House Venture Palace\|House Venture Palace]]|[[The World/POI/House Venture Palace\|House Venture Palace]]|
-|[[The World/NPCs/Eva\|Eva]]|A household construct by [[The Tinkers\|The Tinkers]] and the first to gain sentience.|Household construct.|[[The World/Settlements/The Hive\|The Hive]]|[[The World/Settlements/The Hive\|The Hive]]|
-|[[The World/NPCs/Gadget\|Gadget]]|The president of [[The Tinkers\|The Tinkers]].|President of [[The Tinkers\|The Tinkers]].|[[The World/Settlements/Ace's Foundry\|Ace's Foundry]]|[[The World/POI/Main Forge\|Main Forge]]|
-|[[The World/NPCs/Fafnir\|Fafnir]]|An ancient red dragon that has made his hoard in the [[House Venture Vault\|House Venture Vault]].|Red Dragon|[[The World/POI/House Venture Vault\|House Venture Vault]]|[[The World/POI/House Venture Vault\|House Venture Vault]]|
-|[[The World/NPCs/Gasquett Silverworth\|Gasquett Silverworth]]|Member of [[The Tinkers\|The Tinkers]].|Blacksmith|[[The World/Settlements/Ace's Foundry\|Ace's Foundry]]|[[The World/Settlements/Bridgertown\|Bridgertown]]|
-|[[The World/NPCs/Havlock\|Havlock]]|A war mongering official of [[The Tinkers\|The Tinkers]]|Council member of [[The Tinkers\|The Tinkers]]|[[The World/Settlements/Ace's Foundry\|Ace's Foundry]]|[[The World/Settlements/The Hive\|The Hive]]|
-|[[The World/NPCs/Hitchclove\|Hitchclove]]|A high ranking member of the [[Takers Guild\|Takers Guild]].|Member of the [[Takers Guild\|Takers Guild]]|[[The World/Settlements/Lower Shades\|Lower Shades]]|[[The World/Establishments/The World's End\|The World's End]]|
-|[[The World/NPCs/Legion\|Legion]]|A specialized unit of [[The Made\|The Made]].|Construct of [[The Made\|The Made]]|[[The World/Settlements/The Hive\|The Hive]]|[[The World/POI/The All-Mind\|The All-Mind]]|
-|[[The World/NPCs/Lukas Sturgil\|Lukas Sturgil]]|Son of [[Simpson Sturgil\|Simpson Sturgil]] and the heir to [[House Sturgil\|House Sturgil]].|Heir to [[House Sturgil\|House Sturgil]]|[[The World/Settlements/Raven's Rest\|Raven's Rest]]|[[The World/POI/House Venture Palace\|House Venture Palace]]|
-|[[The World/NPCs/Oscar\|Oscar]]|Devil in a red mask that tried to steal [[The Resurrection Stone\|The Resurrection Stone]]|[[Gizmo\|Gizmo's]] assistant|[[The World/Settlements/Lower Shades\|Lower Shades]]|Unknown|
-|[[The World/NPCs/Rigel Ahavok\|Rigel Ahavok]]|A version of [[Helga Raikov\|Helga Raikov]] from an alternate future where [[The Party of Heroes\|The Party of Heroes]] died fighting [[Ursa\|Ursa]].|Matriarch of the [[Lodge of Weavers\|Lodge of Weavers]]|[[The World/POI/The Pinnacle\|The Pinnacle]]|Unknown|
-|[[The World/NPCs/Roan Rostrum\|Roan Rostrum]]|The head of [[House Rostrum\|House Rostrum]].|Head of [[House Rostrum\|House Rostrum]]|[[The World/Settlements/Raven's Rest\|Raven's Rest]]|[[The World/Settlements/Raven's Rest\|Raven's Rest]]|
-|[[The World/NPCs/Roland\|Roland]]|An apprentice smith working in the [[Main Forge\|Main Forge]].|Apprentice smith|[[The World/Settlements/Ace's Foundry\|Ace's Foundry]]|[[The World/POI/Main Forge\|Main Forge]]|
-|[[The World/NPCs/Simpson Sturgil\|Simpson Sturgil]]|The head of [[House Sturgil\|House Sturgil]].|Head of [[House Sturgil\|House Sturgil]]|[[The World/Settlements/Raven's Rest\|Raven's Rest]]|[[The World/POI/House Venture Palace\|House Venture Palace]]|
-|[[The World/NPCs/The Rat King\|The Rat King]]|An old ratfolk that has lived in [[The Shades Sewers\|The Shades Sewers]] for centuries|The Rat King|[[The World/POI/The Shades Sewers\|The Shades Sewers]]|[[The World/POI/The Shades Sewers\|The Shades Sewers]]|
-|[[The World/NPCs/Ursa\|Ursa]]|Member of the [[Lodge of Weavers\|Lodge of Weavers]].|Member of the [[Lodge of Weavers\|Lodge of Weavers]].|[[The World/POI/The Pinnacle\|The Pinnacle]]|[[The World/POI/The Pinnacle\|The Pinnacle]]|
-#### Visitors
-|Name|Description|Occupation|Home|Current Location|
-|---|---|---|---|---|
-|[[_Players and PCs/PCs/Robo-Brocc\|Robo-Brocc]]|A construct created by [[Gizmo\|Gizmo]] and given life by [[The Party of Heroes\|The Party of Heroes]]. Gave his life to save [[The Made\|The Made]].|Adventurer|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|[[The World/POI/The All-Mind\|The All-Mind]]|
-|[[The World/NPCs/Eloise Varok\|Eloise Varok]]|A young noble from [[Stenfeld\|Stenfeld]].|Noble|[[The World/Settlements/Stenfeld\|Stenfeld]]|[[The World/Settlements/Raven's Rest\|Raven's Rest]]|
-|[[The World/NPCs/Lazarus\|Lazarus]]|The former [[Mr Blue\|Mr Blue]], now an imp bound by servitude to [[Bartholomeus\|Bartholomeus]].|Imp|[[The World/Regions/Hell\|Hell]]|[[The World/POI/The Pinnacle\|The Pinnacle]]|
-|[[The World/NPCs/Luvie\|Luvie]]|[[Leda Swanec\|Leda Swanec]]'s lover and general of the armies of [[Hell\|Hell]].|General|[[The World/Regions/Hell\|Hell]]|[[The World/Settlements/Crossed Mistletoe\|Crossed Mistletoe]]|
-|[[The World/NPCs/Mr Blue\|Mr Blue]]|A large devil in a black jacket and blue tengu mask|Representative of [[Hell 43\|Hell 43]]|[[The World/Regions/Hell\|Hell]]|[[The World/POI/The Shades Sewers\|The Shades Sewers]]|
-|[[The World/NPCs/Sister Frieda\|Sister Frieda]]|Member of the [[Daughters of Lethander\|Daughters of Lethander]]|Follower of Lethander|[[The World/Settlements/Port 8\|Port 8]]|[[The World/Settlements/The Shades\|The Shades]]|
-|[[The World/NPCs/The Prisoner\|The Prisoner]]|A devil trapped in the [[Lower Shades\|Lower Shades]]||[[The World/Regions/Hell\|Hell]]|[[The World/Settlements/Lower Shades\|Lower Shades]]|
-
+|Name|Description|Type|
+|---|---|---|
+|[[The World/POI/Ancient Mistletoe\|Ancient Mistletoe]]|An ancient mistletoe tree growing in the central plaza of [[Crossed Mistletoe\|Crossed Mistletoe]].|Tree|
+|[[The World/POI/Eternal Ember\|Eternal Ember]]|An ever-burning mystical blue flame used by [[The Tinkers\|The Tinkers]] to create [[The Made\|The Made]].|Flame|
+|[[The World/POI/Eternal Furnace\|Eternal Furnace]]|The central forge of [[The Tinkers\|The Tinkers]] that housed the [[Eternal Ember\|Eternal Ember]] until it was torn down and replaced by [[The All-Mind\|The All-Mind]] when [[The Made\|The Made]] rose up.|Forge|
+|[[The World/Establishments/House of Em's\|House of Em's]]|A modest tavern in [[Crossed Mistletoe\|Crossed Mistletoe]].|- Tavern|
+|[[The World/POI/House Venture Palace\|House Venture Palace]]|The palace of [[House Venture\|House Venture]] located in [[Raven's Rest\|Raven's Rest]].|Palace|
+|[[The World/POI/House Venture Vault\|House Venture Vault]]|A massive vault located within the [[House Venture Palace\|House Venture Palace]] said to contain [[The Pact of Gold and Thread\|The Pact of Gold and Thread]].|Vault|
+|[[The World/POI/Main Forge\|Main Forge]]|A massive forge at the center of [[Ace's Foundry\|Ace's Foundry]] billowing out blue smoke from its chimney|Forge|
+|[[The World/POI/Shard of the Eternal Ember\|Shard of the Eternal Ember]]|A massive blue fire that is slowly going out, fragmented from the [[Eternal Ember\|Eternal Ember]].|Flame|
+|[[The World/POI/The All-Mind\|The All-Mind]]|A massive sphere surrounded by tubes and wires in [[The Hive\|The Hive]], serving as the nexus of [[The Made\|The Made]]’s collective consciousness built from the former [[Eternal Furnace\|Eternal Furnace]].|Building|
+|[[The World/Establishments/The Broken Arrow\|The Broken Arrow]]|An old, closed-down tavern in [[Raven's Rest\|Raven's Rest]].|Tavern|
+|[[The World/Establishments/The Centenarian\|The Centenarian]]|A grand hotel located in [[Raven's Rest\|Raven's Rest]].|Hotel|
+|[[The World/Establishments/The First Drop\|The First Drop]]|A tavern in [[Crossed Mistletoe\|Crossed Mistletoe]].|- Tavern|
+|[[The World/POI/The Pinnacle\|The Pinnacle]]|A colossal tower at the heart of [[The Shades\|The Shades]], governed by the enigmatic [[Lodge of Weavers\|Lodge of Weavers]] and serving as the meeting place for the [[Council Dusk\|Council Dusk]].|Tower|
+|[[The World/POI/The Shades Sewers\|The Shades Sewers]]|A maze of constantly changing tunnels beneath [[The Shades\|The Shades]]|Sewers|
+|[[The World/Establishments/The World's End\|The World's End]]|A traveling tavern found in the [[Lower Shades\|Lower Shades]]|- Tavern|
 
 # Factions
+
 |Name|Description|
 |---|---|
 |[[The World/Factions/Council Dusk\|Council Dusk]]|The ruling body of [[The Shades\|The Shades]] composed of the leaders of the six major factions.|
@@ -108,8 +84,10 @@ Amid the growing prosperity, however, inequality festered. A man of humble origi
 |[[The World/Factions/The Beggar King\|The Beggar King]]|One of the ruling factions of [[The Shades\|The Shades]]. Represents the poor and marginalized.|
 |[[The World/Factions/The Made\|The Made]]|A former ruling faction of [[The Shades\|The Shades]], now defunct.|
 |[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
-|[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
 |[[The World/Factions/The Stalwarts\|The Stalwarts]]|One of the ruling factions of [[The Shades\|The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion.|
+|[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
+
+
 
 # Gallery
 > [!gallery|3]

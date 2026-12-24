@@ -2,7 +2,7 @@
 publish: true
 description: A small farming village specialized in potatoes.
 created: 2026-12-02T15:08:38.163Z
-modified: 2026-12-24T09:26:19.497Z
+modified: 2026-12-24T18:09:32.302Z
 ---
 
 
@@ -45,12 +45,11 @@ Basic overview
 |[[The World/NPCs/Rusko Skorinov\|Rusko Skorinov]]|A veteran warrior of the [[Windhoof\|Windhoof]] residing in [[Little Mash\|Little Mash]].|Warrior|[[The World/Settlements/Herds of the Heart\|Herds of the Heart]]|[[The World/Settlements/Little Mash\|Little Mash]]|
 
 # Points of Interest
-| Name                                                                 | Description                                 | Type                     |
-| -------------------------------------------------------------------- | ------------------------------------------- | ------------------------ |
-| [[The World/Establishments/Tater Tots Tavern.md\|Tater Tots Tavern]] | The one and only tavern in [[Little Mash]]. | <ul><li>Tavern</li></ul> |
 
-| Name | Description | Type |
-| ---- | ----------- | ---- |
+|Name|Description|Type|
+|---|---|---|
+|[[The World/Establishments/Tater Tots Tavern\|Tater Tots Tavern]]|The one and only tavern in [[Little Mash\|Little Mash]].|- Tavern|
 
 
-# Factions
+
+

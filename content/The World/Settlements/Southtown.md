@@ -2,7 +2,7 @@
 publish: true
 description: A city of entertainment and central hub for media and music in [[Mischief]].
 created: 2026-12-12T19:34:36.878Z
-modified: 2026-12-24T09:26:19.540Z
+modified: 2026-12-24T18:09:32.321Z
 ---
 
 
@@ -56,9 +56,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+

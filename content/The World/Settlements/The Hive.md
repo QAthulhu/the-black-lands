@@ -2,7 +2,7 @@
 publish: true
 description: The district of order and mechanical precision of [[The Shades]] and ruled by [[The Made]].
 created: 2026-12-12T19:34:36.889Z
-modified: 2026-12-24T09:26:19.556Z
+modified: 2026-12-24T18:09:32.305Z
 ---
 
 
@@ -40,13 +40,17 @@ The Hive is a stark, symmetrical district where functionality reigns supreme, wi
 |[[The World/NPCs/Havlock\|Havlock]]|A war mongering official of [[The Tinkers\|The Tinkers]]|Council member of [[The Tinkers\|The Tinkers]]|[[The World/Settlements/Ace's Foundry\|Ace's Foundry]]|
 
 # Points of Interest
-| Name                                                  | Description                                                                                                                                                                | Type     |
-| ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| [[The World/POI/The All-Mind.md\|The All-Mind]]       | A massive sphere surrounded by tubes and wires in [[The Hive]], serving as the nexus of [[The Made]]’s collective consciousness built from the former [[Eternal Furnace]]. | Building |
-| [[The World/POI/Eternal Furnace.md\|Eternal Furnace]] | The central forge of [[The Tinkers]] that housed the [[Eternal Ember]] until it was torn down and replaced by [[The All-Mind]] when [[The Made]] rose up.                  | Forge    |
 
+|Name|Description|Type|
+|---|---|---|
+|[[The World/POI/Eternal Ember\|Eternal Ember]]|An ever-burning mystical blue flame used by [[The Tinkers\|The Tinkers]] to create [[The Made\|The Made]].|Flame|
+|[[The World/POI/Eternal Furnace\|Eternal Furnace]]|The central forge of [[The Tinkers\|The Tinkers]] that housed the [[Eternal Ember\|Eternal Ember]] until it was torn down and replaced by [[The All-Mind\|The All-Mind]] when [[The Made\|The Made]] rose up.|Forge|
+|[[The World/POI/The All-Mind\|The All-Mind]]|A massive sphere surrounded by tubes and wires in [[The Hive\|The Hive]], serving as the nexus of [[The Made\|The Made]]’s collective consciousness built from the former [[Eternal Furnace\|Eternal Furnace]].|Building|
 
 # Factions
-| Name                                         | Description                                             |
-| -------------------------------------------- | ------------------------------------------------------- |
-| [[The World/Factions/The Made.md\|The Made]] | A former ruling faction of [[The Shades]], now defunct. |
+
+|Name|Description|
+|---|---|
+|[[The World/Factions/The Made\|The Made]]|A former ruling faction of [[The Shades\|The Shades]], now defunct.|
+
+

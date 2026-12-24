@@ -2,7 +2,7 @@
 publish: true
 description: A fortress-city within [[Redwatch March]] and strategic military location in the duchy of [[Auvell]].
 created: 2026-12-12T19:34:36.871Z
-modified: 2026-12-24T09:26:19.532Z
+modified: 2026-12-24T18:09:31.794Z
 ---
 
 
@@ -36,9 +36,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+

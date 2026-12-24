@@ -2,7 +2,7 @@
 publish: true
 description: A county within the country of [[Droskin]]
 created: 2026-12-12T19:34:36.884Z
-modified: 2026-12-24T09:26:19.546Z
+modified: 2026-12-24T18:09:31.975Z
 ---
 
 
@@ -35,9 +35,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+

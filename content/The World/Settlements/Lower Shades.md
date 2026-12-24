@@ -2,7 +2,7 @@
 publish: true
 description: An underground maze of narrow alleys and crumbling buildings, where illicit deals, black market trades, and underworld activity thrive beneath the cover of darkness.
 created: 2026-12-12T19:34:36.851Z
-modified: 2026-12-24T09:26:19.499Z
+modified: 2026-12-24T18:09:31.755Z
 ---
 
 > [!infobox]
@@ -41,12 +41,15 @@ There are many routes to get to the Lower Shades, most of which are equal parts 
 |[[The World/NPCs/Eska\|Eska]]|Representative of [[The Beggar King\|The Beggar King]] and sister of [[Eskel\|Eskel]]|Representative of [[The Beggar King\|The Beggar King]]|[[The World/Settlements/Crossed Mistletoe\|Crossed Mistletoe]]|[[The World/Settlements/Lower Shades\|Lower Shades]]|
 |[[The World/NPCs/The Prisoner\|The Prisoner]]|A devil trapped in the [[Lower Shades\|Lower Shades]]||[[The World/Regions/Hell\|Hell]]|[[The World/Settlements/Lower Shades\|Lower Shades]]|
 # Points of Interest
-| Name                                                             | Description                                      | Type                     |
-| ---------------------------------------------------------------- | ------------------------------------------------ | ------------------------ |
-| [[The World/Establishments/The World's End.md\|The World's End]] | A traveling tavern found in the [[Lower Shades]] | <ul><li>Tavern</li></ul> |
 
+|Name|Description|Type|
+|---|---|---|
+|[[The World/Establishments/The World's End\|The World's End]]|A traveling tavern found in the [[Lower Shades\|Lower Shades]]|- Tavern|
 
 # Factions
-| Name                                       | Description                                                                                                                                  |
-| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[The World/Factions/Hell 43.md\|Hell 43]] | One of the ruling factions of [[The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets. |
+
+|Name|Description|
+|---|---|
+|[[The World/Factions/Hell 43\|Hell 43]]|One of the ruling factions of [[The Shades\|The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets.|
+
+

@@ -2,7 +2,7 @@
 publish: true
 description: A duchy within the kingdom of [[Ravosia]] known for its knights and steel.
 created: 2026-12-12T19:34:36.817Z
-modified: 2026-12-24T09:26:19.421Z
+modified: 2026-12-24T18:09:31.811Z
 ---
 
 
@@ -51,10 +51,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name                                                        | Description                              | Type   |
-| ----------------------------------------------------------- | ---------------------------------------- | ------ |
-| [[The World/Settlements/Redwatch March.md\|Redwatch March]] | A county within the duchy of [[Auvell]]. | County |
 
 
-# Factions
+
+
+

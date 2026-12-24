@@ -2,7 +2,7 @@
 publish: true
 description: A small town south of [[Port 7]].
 created: 2026-12-12T19:34:36.893Z
-modified: 2026-12-24T09:26:19.576Z
+modified: 2026-12-24T18:09:32.260Z
 ---
 
 
@@ -54,9 +54,11 @@ Basic overview
 
 
 # Points of Interest
-| Name                                                                 | Description                               | Type                  |
-| -------------------------------------------------------------------- | ----------------------------------------- | --------------------- |
-| [[The World/Establishments/Golden Tallow Inn.md\|Golden Tallow Inn]] | An inn and tavern in the town of [[Tuan]] | <ul><li>Inn</li></ul> |
+
+|Name|Description|Type|
+|---|---|---|
+|[[The World/Establishments/Golden Tallow Inn\|Golden Tallow Inn]]|An inn and tavern in the town of [[Tuan\|Tuan]]|- Inn|
 
 
-# Factions
+
+

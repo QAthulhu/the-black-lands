@@ -2,7 +2,7 @@
 publish: true
 description: The district of the downtrodden of [[The Shades]] and ruled by [[The Beggar King]].
 created: 2026-12-12T19:34:36.832Z
-modified: 2026-12-24T09:26:19.448Z
+modified: 2026-12-24T18:09:32.318Z
 ---
 
 
@@ -42,14 +42,17 @@ Crossed Mistletoe is a dense and lively district filled with narrow streets and 
 |[[The World/NPCs/Luvie\|Luvie]]|[[Leda Swanec\|Leda Swanec]]'s lover and general of the armies of [[Hell\|Hell]].|General|[[The World/Regions/Hell\|Hell]]|
 
 # Points of Interest
-| Name                                                           | Description                                                                      | Type                     |
-| -------------------------------------------------------------- | -------------------------------------------------------------------------------- | ------------------------ |
-| [[The World/POI/Ancient Mistletoe.md\|Ancient Mistletoe]]      | An ancient mistletoe tree growing in the central plaza of [[Crossed Mistletoe]]. | Tree                     |
-| [[The World/Establishments/House of Em's.md\|House of Em's]]   | A modest tavern in [[Crossed Mistletoe]].                                        | <ul><li>Tavern</li></ul> |
-| [[The World/Establishments/The First Drop.md\|The First Drop]] | A tavern in [[Crossed Mistletoe]].                                               | <ul><li>Tavern</li></ul> |
 
+|Name|Description|Type|
+|---|---|---|
+|[[The World/POI/Ancient Mistletoe\|Ancient Mistletoe]]|An ancient mistletoe tree growing in the central plaza of [[Crossed Mistletoe\|Crossed Mistletoe]].|Tree|
+|[[The World/Establishments/House of Em's\|House of Em's]]|A modest tavern in [[Crossed Mistletoe\|Crossed Mistletoe]].|- Tavern|
+|[[The World/Establishments/The First Drop\|The First Drop]]|A tavern in [[Crossed Mistletoe\|Crossed Mistletoe]].|- Tavern|
 
 # Factions
-| Name                                                       | Description                                                                         |
-| ---------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [[The World/Factions/The Beggar King.md\|The Beggar King]] | One of the ruling factions of [[The Shades]]. Represents the poor and marginalized. |
+
+|Name|Description|
+|---|---|
+|[[The World/Factions/The Beggar King\|The Beggar King]]|One of the ruling factions of [[The Shades\|The Shades]]. Represents the poor and marginalized.|
+
+

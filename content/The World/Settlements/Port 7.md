@@ -2,7 +2,7 @@
 publish: true
 description: A small town in The Black Lands where [[The Party of Heroes]] are headquartered.
 created: 2026-12-23T10:39:26.126Z
-modified: 2026-12-23T10:39:26.128Z
+modified: 2026-12-24T18:09:31.762Z
 ---
 
 > [!infobox|right]
@@ -104,14 +104,14 @@ view:
 |[[The World/NPCs/Coach Meatgrip\|Coach Meatgrip]]|Retired grudgby player and coach for the [[Mithril Stronghearts\|Mithril Stronghearts]].|Dwarf|Grudgby Coach|
 |[[The World/NPCs/Fabio\|Fabio]]|The majestic Fabio.|Horse|Horse|
 |[[The World/NPCs/Gizmo Rockstein\|Gizmo Rockstein]]|A gnome artificer that is more than meets the eye.|[[z_assets/CLI/races/gnome\|Gnome]]|Artificer|
-|[[The World/NPCs/Grease\|Grease]]|[[Gizmo\|Gizmo]]'s former assisstant and mechanic of [[The Gizmo\|The Gizmo]]|[[z_assets/CLI/races/half-orc\|Half-Orc]]|Mechanic|
 |[[The World/NPCs/Greg Hashimoto\|Greg Hashimoto]]|Captain of the [[Sandstone Sentinels\|Sandstone Sentinels]] in [[Port 7\|Port 7]].|Human|Guard Captain|
+|[[The World/NPCs/Grease\|Grease]]|[[Gizmo\|Gizmo]]'s former assisstant and mechanic of [[The Gizmo\|The Gizmo]]|[[z_assets/CLI/races/half-orc\|Half-Orc]]|Mechanic|
 |[[The World/NPCs/Hot Pockets\|Hot Pockets]]|An enterprising merchant and businessman.|Gnome|Merchant|
 |[[The World/NPCs/Jason\|Jason]]|A bright young boy.|Human|Ship Hand|
 |[[The World/NPCs/Kiki the Mokonoko\|Kiki the Mokonoko]]|An orange mokonoko with a parrot head and affinity to fire. It is proud and bold, always leading when walking.|Mokonoko|Mount|
 |[[The World/NPCs/Lunchbox Dreggs\|Lunchbox Dreggs]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]] and assistant florist.|Goliath|Assistant Florist|
-|[[The World/NPCs/Meowra\|Meowra]]|A cleric at a temple in [[Port 7\|Port 7]]|Tabaxi|Cleric|
 |[[The World/NPCs/Max Steel\|Max Steel]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]], now head of security for [[Valor's Vault\|Valor's Vault]].|Half-Orc|Bouncer|
+|[[The World/NPCs/Meowra\|Meowra]]|A cleric at a temple in [[Port 7\|Port 7]]|Tabaxi|Cleric|
 |[[The World/NPCs/Nine Featherfalls\|Nine Featherfalls]]|The local cleric of [[Port 7\|Port 7]] and tavern owner of [[The Solemn Sphere\|The Solemn Sphere]]|Human|Innkeeper|
 |[[The World/NPCs/Percival Quibblesworth\|Percival Quibblesworth]]|The Vice Mayor of [[Port 7\|Port 7]].|Human|Vice Mayor|
 |[[The World/NPCs/Robutt\|Robutt]]|A robot created by [[Gizmo Rockson\|Gizmo Rockson]].|Robot|Servant|
@@ -124,35 +124,43 @@ view:
 |[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|A ranger from the party of heroes that can travel through planes.|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|Adventurer|
 |[[_Players and PCs/PCs/Copernicus\|Copernicus]]|A traveling author on the search for the Purple Lights|[[z_assets/CLI/races/gnome\|Gnome]]|Author|
 |[[_Players and PCs/PCs/Duriks\|Duriks]]|A dwarven craftsman that inspires others through song.|[[z_assets/CLI/races/dwarf\|Dwarf]]|Craftsman|
-|[[_Players and PCs/PCs/Franklyn Woo\|Franklyn Woo]]|A courier of the [[Woo Clan\|Woo Clan]] with a penchant for breaking shins.|[[z_assets/CLI/races/human\|Human]]|Mailman|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|Half-Elf druid on a search to find her destiny.|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Adventurer|
+|[[_Players and PCs/PCs/Franklyn Woo\|Franklyn Woo]]|A courier of the [[Woo Clan\|Woo Clan]] with a penchant for breaking shins.|[[z_assets/CLI/races/human\|Human]]|Mailman|
 |[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Adventurer|
 |[[_Players and PCs/PCs/Igvar\|Igvar]]|Short goblin Rune Knight|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Adventurer|
 |[[_Players and PCs/PCs/John Faruz\|John Faruz]]|A prodigous wizard with limitless imagination and potential.|[[human\|Human]]-[[aasimar-mpmm\|Aasimar]]|Adventurer|
 |[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|A member of the [[Takers Guild\|Takers Guild]].|[[z_assets/CLI/races/human\|Human]]|Thief|
 |[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Adventurer|
 |[[_Players and PCs/PCs/Ovo\|Ovo]]|A mystical guardian charged with protecting [[John Faruz\|John Faruz]].|Owlin|Guardian|
+|[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|A traveling bard and a gambling addict.|[[z_assets/CLI/races/halfling\|Halfling]]|Adventurer|
 |[[_Players and PCs/PCs/Rook Sandstone\|Rook Sandstone]]|Earth Genasi Paladin with a love for mayonnaise.|[[z_assets/CLI/races/genasi-earth-mpmm\|Earth Genasi]]|Adventurer|
 |[[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain\|Seven Solemn Sun Fells The Mountain]]|A dragonborn cleric that saved the world.|[[z_assets/CLI/races/dragonborn\|Dragonborn]]|Adventurer|
-|[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|A traveling bard and a gambling addict.|[[z_assets/CLI/races/halfling\|Halfling]]|Adventurer|
 |[[The World/NPCs/Agahnim\|Agahnim]]|A wizard on the search for [[The Sovereign\|The Sovereign]].|Human|Wizard|
 |[[The World/NPCs/Igor Rykov\|Igor Rykov]]|Warrior of the [[Ironhoof\|Ironhoof]] and father of [[Helga Rykov\|Helga Rykov]].|Centaur|Warrior|
 |[[The World/NPCs/Sylris Hunt\|Sylris Hunt]]|Spymaster of [[unnamed elf settlement\|unnamed elf settlement]].||Spymaster|
 
 # Points of Interest
-| Name                                                                 | Description                                                                                | Type   |
-| -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ------ |
-| [[The World/POI/Gizmo's House.md\|Gizmo's House]]                    | [[Gizmo]]'s house in [[Port 7]].                                                           | House  |
-| [[The World/POI/Hall of Heroes.md\|Hall of Heroes]]                  | A museum detailaling the adventures of [[The Party of Heroes]] at the plaza of [[Port 7]]. | Museum |
-| [[The World/POI/Port 7 Grudgby Field.md\|Port 7 Grudgby Field]]      | A regulation grudgby field where the [[Mithril Stronghearts]] train.                       | Field  |
-| [[The World/POI/Seven's Grave.md\|Seven's Grave]]                    | The grave of the hero, [[Seven Solemn Sun Fells The Mountain]]                             | Grave  |
-| [[The World/Establishments/The Solemn Sphere.md\|The Solemn Sphere]] | A simple tavern and inn run by [[Nine Featherfalls]].                                      | Inn    |
-| [[The World/Establishments/Valor's Vault.md\|Valor's Vault]]         | A casino in [[Port 7]].                                                                    | Casino |
 
+|Name|Description|Type|
+|---|---|---|
+|[[The World/POI/Gizmo's House\|Gizmo's House]]|[[Gizmo\|Gizmo]]'s house in [[Port 7\|Port 7]].|House|
+|[[The World/POI/Gizmo's Lab\|Gizmo's Lab]]|A multi-level underground laboratory hidden beneath [[Gizmo's House\|Gizmo's House]].|Laboratory|
+|[[The World/POI/Hall of Heroes\|Hall of Heroes]]|A museum detailaling the adventures of [[The Party of Heroes\|The Party of Heroes]] at the plaza of [[Port 7\|Port 7]].|Museum|
+|[[The World/POI/Port 7 Grudgby Field\|Port 7 Grudgby Field]]|A regulation grudgby field where the [[Mithril Stronghearts\|Mithril Stronghearts]] train.|Field|
+|[[The World/POI/Seven's Grave\|Seven's Grave]]|The grave of the hero, [[Seven Solemn Sun Fells The Mountain\|Seven Solemn Sun Fells The Mountain]]|Grave|
+|[[The World/Establishments/The Solemn Sphere\|The Solemn Sphere]]|A simple tavern and inn run by [[Nine Featherfalls\|Nine Featherfalls]].|Inn|
+|[[The World/Establishments/Valor's Vault\|Valor's Vault]]|A casino in [[Port 7\|Port 7]].|Casino|
 
 # Factions
-| Name                                                                 | Description                              |
-| -------------------------------------------------------------------- | ---------------------------------------- |
-| [[The World/Factions/Mithril Stronghearts.md\|Mithril Stronghearts]] | The official grudgby team of [[Port 7]]. |
-| [[The World/Factions/Sandstone Sentinels.md\|Sandstone Sentinels]]   | The town guard of [[Port 7]].            |
-| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]]   | The party of heroes of The Black Lands.  |
+
+|Name|Description|
+|---|---|
+|[[The World/Factions/Mithril Stronghearts\|Mithril Stronghearts]]|The official grudgby team of [[Port 7\|Port 7]].|
+|[[The World/Factions/Sandstone Sentinels\|Sandstone Sentinels]]|The town guard of [[Port 7\|Port 7]].|
+|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
+
+# Lore
+
+|Lore|Type|Description|
+|---|---|---|
+|[[The World/Lore/Maiden's Ball\|Maiden's Ball]]|Culture|-|

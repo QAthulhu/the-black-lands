@@ -2,7 +2,7 @@
 publish: true
 description: A county within the duchy of [[Auvell]].
 created: 2026-12-12T19:34:36.872Z
-modified: 2026-12-24T09:26:19.535Z
+modified: 2026-12-24T18:09:31.804Z
 ---
 
 
@@ -50,10 +50,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name                                                      | Description                                                                                           | Type |
-| --------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ---- |
-| [[The World/Settlements/Redwatch Keep.md\|Redwatch Keep]] | A fortress-city within [[Redwatch March]] and strategic military location in the duchy of [[Auvell]]. | City |
 
 
-# Factions
+
+
+

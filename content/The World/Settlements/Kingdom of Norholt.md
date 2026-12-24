@@ -2,7 +2,7 @@
 publish: true
 description: A savage kingdom that has occupied the island of [[Gont]].
 created: 2026-12-12T19:34:36.849Z
-modified: 2026-12-24T09:26:19.493Z
+modified: 2026-12-24T18:09:31.788Z
 ---
 
 
@@ -56,9 +56,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+

@@ -2,7 +2,7 @@
 publish: true
 description: The capital of the [[Dominion of Droskin]] and seat of power of [[Dong Yue]].
 created: 2026-12-12T19:34:36.836Z
-modified: 2026-12-24T09:26:19.461Z
+modified: 2026-12-24T18:09:31.775Z
 ---
 
 
@@ -44,9 +44,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+

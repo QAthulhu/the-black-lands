@@ -2,7 +2,7 @@
 publish: true
 description: A large county of once fertile farmlands, now ravaged by unholy plagues and undeath.
 created: 2026-12-12T19:34:36.890Z
-modified: 2026-12-24T09:26:19.560Z
+modified: 2026-12-24T18:09:32.309Z
 ---
 
 
@@ -34,10 +34,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name                                                    | Description                                                                                 | Type    |
-| ------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------- |
-| [[The World/Settlements/Black Hollow.md\|Black Hollow]] | A small village on the far outskirts of [[The Hollowfields]] now reduced to rubble and ash. | Village |
 
 
-# Factions
+
+
+

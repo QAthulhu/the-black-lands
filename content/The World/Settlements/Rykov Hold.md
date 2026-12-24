@@ -2,7 +2,7 @@
 publish: true
 description: A massive wall that surrounds the [[Feywild]], with one iron gate and the Rykov homes outside it.
 created: 2026-12-12T19:34:36.875Z
-modified: 2026-12-12T19:34:36.875Z
+modified: 2026-12-24T18:09:31.851Z
 ---
 
 
@@ -41,17 +41,17 @@ Home of the Rykovs of the [[Ironhoof]]. A wall miles long that faces the forest,
 |[[_Players and PCs/PCs/Tatiana Rykov\|Tatiana Rykov]]|A young bodyguard and close friend of [[Helga Rykov\|Helga Rykov]].|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
 |[[_Players and PCs/PCs/Vladmir Rykov\|Vladmir Rykov]]|A bodyguard with severe anger issues.|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
 |[[_Players and PCs/PCs/Volgin Rykov\|Volgin Rykov]]|Veteran warrior of the [[Ironhoof\|Ironhoof]] getting ready for retirement.|Warrior|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
-|[[The World/NPCs/Igor Rykov\|Igor Rykov]]|Warrior of the [[Ironhoof\|Ironhoof]] and father of [[Helga Rykov\|Helga Rykov]].|Warrior|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Port 7\|Port 7]]|
 |[[The World/NPCs/Irina Rykov\|Irina Rykov]]|Herdmother of the [[Ironhoof\|Ironhoof]] and mother of [[Helga Rykov\|Helga Rykov]]|Herdmother|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
+|[[The World/NPCs/Igor Rykov\|Igor Rykov]]|Warrior of the [[Ironhoof\|Ironhoof]] and father of [[Helga Rykov\|Helga Rykov]].|Warrior|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Port 7\|Port 7]]|
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
 # Factions
+
 |Name|Description|
 |---|---|
 |[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
+
+

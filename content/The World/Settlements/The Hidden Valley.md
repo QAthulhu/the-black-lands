@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-12T19:34:36.888Z
-modified: 2026-12-24T09:26:19.553Z
+modified: 2026-12-24T18:09:32.001Z
 ---
 
 > [!infobox]
@@ -34,9 +34,8 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+

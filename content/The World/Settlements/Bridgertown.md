@@ -2,7 +2,7 @@
 publish: true
 description: A small, bustling town of trade and commerce located on a bridge on the [[Noon River]]
 created: 2026-12-12T19:34:36.822Z
-modified: 2026-12-24T09:26:19.435Z
+modified: 2026-12-24T18:09:32.293Z
 ---
 
 
@@ -37,9 +37,8 @@ Basic overview
 |[[The World/NPCs/Gasquett Silverworth\|Gasquett Silverworth]]|Member of [[The Tinkers\|The Tinkers]].|Blacksmith|[[The World/Settlements/Ace's Foundry\|Ace's Foundry]]|
 |[[The World/NPCs/Sister Adelhyde\|Sister Adelhyde]]|A member of the [[Daughters of Lethander\|Daughters of Lethander]].|Member of the [[Daughters of Lethander\|Daughters of Lethander]]|[[The World/Settlements/Port 8\|Port 8]]|
 
-# Points of Interest
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
+
+
+
