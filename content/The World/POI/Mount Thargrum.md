@@ -2,7 +2,7 @@
 publish: true
 description: A mountain in that is rich in ore and inhabited by [[The Stone Foot Clan]]
 created: 2025-04-18T08:53:33.984Z
-modified: 2026-12-24T07:19:41.219Z
+modified: 2026-12-24T18:00:45.043Z
 ---
 
 
@@ -19,3 +19,5 @@ modified: 2026-12-24T07:19:41.219Z
 A mountain in that is rich in ore and inhabited by [[The Stone Foot Clan]]
 # Involvement
 - Outline of events involving this character
+
+

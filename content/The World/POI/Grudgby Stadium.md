@@ -2,7 +2,7 @@
 publish: true
 description: The main grudgby stadium in [[The Black Lands]].
 created: 2025-06-16T16:57:57.892Z
-modified: 2026-12-24T07:19:41.199Z
+modified: 2026-12-24T18:00:45.086Z
 ---
 
 
@@ -19,3 +19,5 @@ modified: 2026-12-24T07:19:41.199Z
 The main grudgby stadium in [[The Black Lands]].
 # Involvement
 - Outline of events involving this character
+
+

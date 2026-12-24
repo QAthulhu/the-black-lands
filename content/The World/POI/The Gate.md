@@ -2,7 +2,7 @@
 publish: true
 description: A massive natural arch that forms the entryway to [[The Sunken Valley]].
 created: 2026-07-11T16:44:07.956Z
-modified: 2026-12-24T07:19:41.254Z
+modified: 2026-12-24T18:00:45.101Z
 ---
 
 
@@ -19,3 +19,5 @@ modified: 2026-12-24T07:19:41.254Z
 A massive natural arch that forms the entryway to [[The Sunken Valley]].
 # Involvement
 - Outline of events involving this character
+
+

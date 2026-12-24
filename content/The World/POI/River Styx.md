@@ -2,7 +2,7 @@
 publish: true
 description: A river of blood that cuts through [[Hell]] and claims the soul of any living being that enters its waters.
 created: 2025-03-19T18:00:04.398Z
-modified: 2026-12-24T07:19:41.233Z
+modified: 2026-12-24T18:00:45.053Z
 ---
 
 
@@ -19,3 +19,5 @@ modified: 2026-12-24T07:19:41.233Z
 A river of blood that cuts through [[Hell]] and claims the soul of any living being that enters its waters.
 # Involvement
 - Outline of events involving this character
+
+

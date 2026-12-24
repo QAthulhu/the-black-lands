@@ -2,7 +2,7 @@
 publish: true
 description: A colossal tower at the heart of [[The Shades]], governed by the enigmatic [[Lodge of Weavers]] and serving as the meeting place for the [[Council Dusk]].
 created: 2024-11-25T06:44:57.834Z
-modified: 2026-12-24T07:19:41.259Z
+modified: 2026-12-24T18:00:45.062Z
 ---
 
 
@@ -27,3 +27,5 @@ The Pinnacle is more than a seat of governance; it is a testament to the ambitio
 #### Symbolism
 
 For the citizens of [[The Shades]], the Pinnacle represents both hope and fear. To some, it is a symbol of order and progress; to others, it is a reminder of the city's inequalities and the scheming of those in power. As the center of decision-making, the Pinnacle reflects the delicate balance that keeps [[The Shades]] from descending into chaos.
+
+

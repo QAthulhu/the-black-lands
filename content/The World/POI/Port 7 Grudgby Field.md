@@ -2,7 +2,7 @@
 publish: true
 description: A regulation grudgby field where the [[Mithril Stronghearts]] train.
 created: 2025-06-16T16:57:23.918Z
-modified: 2026-12-24T07:19:41.230Z
+modified: 2026-12-24T18:00:45.055Z
 ---
 
 
@@ -19,3 +19,5 @@ modified: 2026-12-24T07:19:41.230Z
 A regulation grudgby field where the [[Mithril Stronghearts]] train.
 # Involvement
 - Outline of events involving this character
+
+
