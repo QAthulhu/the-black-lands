@@ -1,6 +1,7 @@
 ---
 publish: true
 aliases:
+  - Lil' Joe
   - Count Josephus of Cheftown
   - Inspector Josephon of Virelya
   - Consul Josiah
@@ -8,7 +9,7 @@ aliases:
 description: |
   A cunning con-artist that will stop at nothing to raise his own status.
 created: 2026-12-18T17:10:23.934Z
-modified: 2026-12-23T10:26:59.283Z
+modified: 2026-12-24T10:11:56.945Z
 ---
 
 > [!infobox]
@@ -45,6 +46,8 @@ modified: 2026-12-23T10:26:59.283Z
 > - [[The World/Factions/The Dusk Reavers|The Dusk Reavers]]
 > 
 > ### 🪞 Aliases
+> - Lil' Joe
+>
 > - Count Josephus of Cheftown
 >
 > - Inspector Josephon of Virelya
