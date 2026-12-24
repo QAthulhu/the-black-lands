@@ -2,7 +2,7 @@
 publish: true
 description: The elite grudgby team of [[Port 6]].
 created: 2025-06-16T16:11:26.510Z
-modified: 2026-12-24T08:12:09.305Z
+modified: 2026-12-24T18:00:45.783Z
 ---
 
 > [!infobox]
@@ -34,6 +34,8 @@ Full description
 | Name                                        | Description                                                              |
 | ------------------------------------------- | ------------------------------------------------------------------------ |
 | [[The World/Settlements/Port 6.md\|Port 6]] | A formerly prosperous city that has become a haven of criminal activity. |
+
+
 
 
 # Gallery

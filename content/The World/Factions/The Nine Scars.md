@@ -2,7 +2,7 @@
 publish: true
 description: The nine lieutenants of [[forgotten-realms-loviatar|Loviatar]]
 created: 2026-06-19T15:44:20.749Z
-modified: 2026-12-24T07:12:12.463Z
+modified: 2026-12-24T18:00:45.728Z
 ---
 
 > [!infobox]
@@ -39,3 +39,6 @@ Full description
 | Name                                | Description                                                    |
 | ----------------------------------- | -------------------------------------------------------------- |
 | [[The World/Regions/Hell.md\|Hell]] | The Nine Hells, an outer plane where devils and demons reside. |
+
+
+

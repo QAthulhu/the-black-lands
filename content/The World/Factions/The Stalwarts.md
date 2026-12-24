@@ -2,7 +2,7 @@
 publish: true
 description: One of the ruling factions of [[The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion.
 created: 2026-03-04T19:52:49.631Z
-modified: 2026-12-24T07:12:12.489Z
+modified: 2026-12-24T18:00:46.140Z
 ---
 
 > [!infobox]
@@ -65,3 +65,6 @@ Ruled by three major families:
 | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
 | [[The World/Settlements/Raven's Rest.md\|Raven's Rest]] | The district of the elite of [[The Shades]], where wealth and military power intertwine to enforce dominance. |
 | [[The World/Settlements/The Shades.md\|The Shades]]     | A large, independent city ruled by the [[Council Dusk]] and in a geopolitical rivalry with [[Port 8]].        |
+
+
+

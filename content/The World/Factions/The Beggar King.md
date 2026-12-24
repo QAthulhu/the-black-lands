@@ -2,7 +2,7 @@
 publish: true
 description: One of the ruling factions of [[The Shades]]. Represents the poor and marginalized.
 created: 2026-02-03T14:19:56.879Z
-modified: 2026-12-24T07:12:12.383Z
+modified: 2026-12-24T18:00:45.588Z
 ---
 
 > [!infobox]
@@ -47,3 +47,6 @@ They are by far the largest faction in [[The Shades]] with the most members.
 | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
 | [[The World/Settlements/Crossed Mistletoe.md\|Crossed Mistletoe]] | The district of the downtrodden of [[The Shades]] and ruled by [[The Beggar King]].                    |
 | [[The World/Settlements/The Shades.md\|The Shades]]               | A large, independent city ruled by the [[Council Dusk]] and in a geopolitical rivalry with [[Port 8]]. |
+
+
+

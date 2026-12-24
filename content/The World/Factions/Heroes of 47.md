@@ -2,7 +2,7 @@
 publish: true
 description: One of the factions playing the games in [[Mischief]].
 created: 2026-04-05T16:35:41.748Z
-modified: 2026-12-24T07:12:12.290Z
+modified: 2026-12-24T18:00:45.573Z
 ---
 
 > [!infobox]
@@ -31,3 +31,6 @@ Full description
 | Name                                            | Description                            |
 | ----------------------------------------------- | -------------------------------------- |
 | [[The World/Settlements/Mischief.md\|Mischief]] | A moving city controlled by [[Tyche]]. |
+
+
+

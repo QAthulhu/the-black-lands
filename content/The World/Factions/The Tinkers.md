@@ -2,7 +2,7 @@
 publish: true
 description: One of the ruling factions of [[The Shades]], driving innovation and technological advancement.
 created: 2025-02-05T19:42:26.440Z
-modified: 2026-12-24T07:12:12.507Z
+modified: 2026-12-24T18:00:45.470Z
 ---
 
 
@@ -33,3 +33,6 @@ Their territory, [[Ace's Foundry]] used to be made up of factories and a mine, b
 | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
 | [[The World/Settlements/Ace's Foundry.md\|Ace's Foundry]] | The district of industry of [[The Shades]] and ruled by [[The Tinkers]].                               |
 | [[The World/Settlements/The Shades.md\|The Shades]]       | A large, independent city ruled by the [[Council Dusk]] and in a geopolitical rivalry with [[Port 8]]. |
+
+
+

@@ -2,7 +2,7 @@
 publish: true
 description: The crew of [[The Gizmo]].
 created: 2025-09-18T19:17:33.063Z
-modified: 2026-12-24T07:12:12.399Z
+modified: 2026-12-24T18:00:46.149Z
 ---
 
 > [!infobox]
@@ -29,3 +29,6 @@ Full description
 | Name                                                      | Description                                                          |
 | --------------------------------------------------------- | -------------------------------------------------------------------- |
 | [[The World/Regions/The Black Lands.md\|The Black Lands]] | A land ruled by [[The Gods of Destruction]] and [[The Betrayer God]] |
+
+
+

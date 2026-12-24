@@ -2,7 +2,7 @@
 publish: true
 description: The Harpers are a semi-secret organization dedicated to preserving historical lore, maintaining the balance between nature and civilization, and defending the innocent from the forces of evil.
 created: 2025-01-28T17:54:44.759Z
-modified: 2026-12-24T08:12:09.307Z
+modified: 2026-12-24T18:00:46.024Z
 ---
 
 > [!infobox]
@@ -16,6 +16,8 @@ Full description
 | ---------------------------------------------------------------- | ----------------------------------------------------------------- |
 | [[_Players and PCs/PCs/Alcibiades of Myr.md\|Alcibiades of Myr]] | A changeling warlock on the hunt for [[The Lucky Sindicate]]      |
 | [[_Players and PCs/PCs/Nanduin.md\|Nanduin]]                     | A spy for [[The Harpers]] with a smile that goes from ear to ear. |
+
+
 
 
 # Gallery

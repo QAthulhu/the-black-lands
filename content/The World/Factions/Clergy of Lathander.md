@@ -2,7 +2,7 @@
 publish: true
 description: The clergy of Lathander in [[Enchanted Kingdom]].
 created: 2026-12-23T09:00:32.734Z
-modified: 2026-12-23T10:31:33.832Z
+modified: 2026-12-24T18:00:46.106Z
 ---
 
 > [!infobox]
@@ -36,9 +36,10 @@ The clergy of Lathander, the Morninglord, led by [[Thaddeus|Father Thaddeus]]. I
 | [[The World/Settlements/Enchanted Kingdom.md\|Enchanted Kingdom]] | A beautiful city in [[Faerûn]] known for its eccentric and loving King. |
 
 
-# Associated Lore
-| Name                                                                         | Description                                                                       | Type |
-| ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ---- |
-| [[The World/Lore/The Book of the Long Night.md\|The Book of the Long Night]] | A scripture of Lathander for those who keep faith while darkness covers the land. | Book |
-| [[The World/Lore/The Wanderers' Song.md\|The Wanderers' Song]]               | A scripture of Lathander for those driven from their homes.                       | Song |
-| [[The World/Lore/The Book of the Lean Years.md\|The Book of the Lean Years]] | A scripture of Lathander for hungry times, when the stores are carried off.       | Book |
+# Lore
+
+|Lore|Type|Description|
+|---|---|---|
+|[[The World/Lore/The Book of the Lean Years\|The Book of the Lean Years]]|Book|A scripture of Lathander for hungry times, when the stores are carried off.|
+|[[The World/Lore/The Book of the Long Night\|The Book of the Long Night]]|Book|A scripture of Lathander for those who keep faith while darkness covers the land.|
+|[[The World/Lore/The Wanderers' Song\|The Wanderers' Song]]|Song|A scripture of Lathander for those driven from their homes.|

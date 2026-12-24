@@ -2,7 +2,7 @@
 publish: true
 description: An information brokerage under the guise of a courier service.
 created: 2026-11-24T15:27:17.936Z
-modified: 2026-12-24T08:02:23.225Z
+modified: 2026-12-24T18:00:45.698Z
 ---
 
 > [!infobox]
@@ -34,6 +34,12 @@ Full description
 | Name                                    | Description                                               |
 | --------------------------------------- | --------------------------------------------------------- |
 | [[The World/Regions/Faerûn.md\|Faerûn]] | The continent of [[Faerûn]], with strong ties to the fey. |
+
+# Lore
+
+|Lore|Type|Description|
+|---|---|---|
+|[[The World/Lore/Dai Lo\|Dai Lo]]|Culture|-|
 
 # Gallery
 > [!gallery|3]

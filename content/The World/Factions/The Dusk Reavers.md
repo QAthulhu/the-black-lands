@@ -2,7 +2,7 @@
 publish: true
 description: The largest mercenary group in The Black Lands that worships demons led by [[Maliketh]].
 created: 2026-06-28T11:32:28.468Z
-modified: 2026-12-24T07:12:12.391Z
+modified: 2026-12-24T18:00:45.613Z
 ---
 
 > [!infobox]
@@ -36,6 +36,8 @@ Large mercenary group that wreaks havoc in The Black Lands. They make deals with
 | --------------------------------------------------------- | ---------------------------------------------------------------------- |
 | [[The World/Regions/The Black Lands.md\|The Black Lands]] | A land ruled by [[The Gods of Destruction]] and [[The Betrayer God]]   |
 | [[The World/Settlements/Virelya.md\|Virelya]]             | A city once ruled by [[The Dusk Reavers]] but has gained independence. |
+
+
 
 
 # Gallery

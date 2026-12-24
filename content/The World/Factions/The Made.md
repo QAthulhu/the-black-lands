@@ -2,7 +2,7 @@
 publish: true
 description: A former ruling faction of [[The Shades]], now defunct.
 created: 2026-03-04T19:52:49.603Z
-modified: 2026-12-24T07:12:12.442Z
+modified: 2026-12-24T18:00:45.407Z
 ---
 
 
@@ -40,3 +40,6 @@ The Made appear to operate as a unified hivemind, but this is an illusion of the
 | Name                                            | Description                                                                                 |
 | ----------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | [[The World/Settlements/The Hive.md\|The Hive]] | The district of order and mechanical precision of [[The Shades]] and ruled by [[The Made]]. |
+
+
+

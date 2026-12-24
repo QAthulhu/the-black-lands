@@ -2,7 +2,7 @@
 publish: true
 description: The party of heroes of The Black Lands.
 created: 2026-06-25T17:37:58.328Z
-modified: 2026-12-24T07:12:12.473Z
+modified: 2026-12-24T18:00:45.881Z
 ---
 
 # Overview
@@ -57,3 +57,6 @@ The party of heroes that are trying to save The Black Lands from the Traitor God
 | [[The World/Settlements/Port 7.md\|Port 7]]               | A small town in The Black Lands where [[The Party of Heroes]] are headquartered.                       |
 | [[The World/Regions/The Black Lands.md\|The Black Lands]] | A land ruled by [[The Gods of Destruction]] and [[The Betrayer God]]                                   |
 | [[The World/Settlements/The Shades.md\|The Shades]]       | A large, independent city ruled by the [[Council Dusk]] and in a geopolitical rivalry with [[Port 8]]. |
+
+
+
