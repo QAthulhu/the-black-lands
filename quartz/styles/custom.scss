@@ -270,6 +270,28 @@ footer {
   }
 }
 
+// Left sidebar on desktop: the table of contents always shows in full (it only scrolls
+// when it would take more than 60% of the sidebar), and the backlinks take all the space left.
+@media all and (min-width: 801px) {
+  .sidebar.left > .toc {
+    flex: 0 0 auto !important;
+    max-height: 60% !important;
+  }
+
+  .sidebar.left > .backlinks {
+    flex: 1 1 0 !important;
+    min-height: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+
+    > ul.overflow {
+      flex: 1 1 auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+    }
+  }
+}
+
 // =============================================================================
 // 7. MAP MARKER LABELS
 //    Normal on-screen size. The script in the note keeps them constant.
