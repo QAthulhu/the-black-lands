@@ -2,7 +2,7 @@
 publish: true
 description: An independent city in [[The Black Lands]] that worships the moon.
 created: 2026-12-12T19:34:36.886Z
-modified: 2026-12-24T09:26:19.550Z
+modified: 2026-12-24T18:09:31.778Z
 ---
 
 
@@ -39,17 +39,6 @@ Basic overview
 | Name | Type | Description | Location | Liege |
 | ---- | ---- | ----------- | -------- | ----- |
 
-## Settlements
-| Name | Type | Description | Location | Liege |
-| ---- | ---- | ----------- | -------- | ----- |
-
-## Counties
-| Name | Type | Description | Location | Liege |
-| ---- | ---- | ----------- | -------- | ----- |
-
-## Duchies
-| Name | Type | Description | Location | Liege |
-| ---- | ---- | ----------- | -------- | ----- |
 
 # People
 #### Citizens
@@ -61,11 +50,13 @@ Basic overview
 #### Visitors
 
 
-# Points of Interest
-| Name                                                                 | Description | Type    |
-| -------------------------------------------------------------------- | ----------- | ------- |
-| [[The World/Lore/Moon Festival.md\|Moon Festival]]                   | \-          | culture |
-| [[The World/Lore/The Ballad of the Moon.md\|The Ballad of the Moon]] | \-          | Story   |
 
 
-# Factions
+
+
+# Lore
+
+|Lore|Type|Description|
+|---|---|---|
+|[[The World/Lore/Moon Festival\|Moon Festival]]|Culture|-|
+|[[The World/Lore/The Ballad of the Moon\|The Ballad of the Moon]]|Story|-|
