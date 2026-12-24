@@ -4,7 +4,7 @@ aliases:
   - ""
 description: A tiara infused with arcane energy created by [[Copernicus]].
 created: 2026-12-18T21:01:38.579Z
-modified: 2026-12-18T21:01:38.579Z
+modified: 2026-12-24T18:16:32.241Z
 ---
 
 
@@ -36,3 +36,5 @@ When the wearer fails a Constitution saving throw to maintain concentration on a
 ### Ascension (Level 9+ Artificer). 
 
 The aura’s radius increases to 20 feet, and the Mythic Effect’s bonus increases to +2.
+
+

@@ -4,7 +4,7 @@ aliases:
   - Duriks' Lute
 description: "[[Duriks]]' trusty lute, which carries memories."
 created: 2026-12-18T21:01:38.276Z
-modified: 2026-12-18T21:01:38.276Z
+modified: 2026-12-24T18:16:32.324Z
 ---
 
 
@@ -24,5 +24,7 @@ modified: 2026-12-18T21:01:38.276Z
 >
 
 # Overview
+
+
 
 

@@ -4,7 +4,7 @@ aliases:
   - ""
 description: A pair of arcane infused gauntlets created by [[Copernicus]].
 created: 2026-12-18T21:01:38.324Z
-modified: 2026-12-18T21:01:38.324Z
+modified: 2026-12-24T18:16:32.179Z
 ---
 
 > [!infobox]
@@ -31,3 +31,5 @@ This magic weapon grants a +2 bonus to attack and damage rolls made with it
 
 ### Ascension (Level 9+ Artificer). 
 The bearer’s attack rolls score a critical hit on a roll of 19 or 20.|
+
+
