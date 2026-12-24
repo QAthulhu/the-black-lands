@@ -2,7 +2,7 @@
 publish: true
 description: The white flame and creator of the heavens.
 created: 2025-02-17T13:10:02.782Z
-modified: 2026-12-24T09:30:16.871Z
+modified: 2026-12-24T18:01:28.290Z
 ---
 
 
@@ -36,15 +36,10 @@ A brief description of the deity, including their major role in the pantheon and
 # Involvement
 - The deity's involvement in the plot
 
-# Associated Lore
-| Name                                                     | Description                                    | Type           |
-| -------------------------------------------------------- | ---------------------------------------------- | -------------- |
-| [[The World/Lore/The Book of Ages.md\|The Book of Ages]] | The story detailing the creation of the world. | Oral Tradition |
+# Lore
+
+|Lore|Type|Description|
+|---|---|---|
+|[[The World/Lore/The Book of Ages\|The Book of Ages]]|Oral Tradition|The story detailing the creation of the world.|
 
 
-# Factions
-```dataview 
-table description as "Description" 
-from "The World/Factions" 
-where contains(this.factions, file.link)
-sort name asc

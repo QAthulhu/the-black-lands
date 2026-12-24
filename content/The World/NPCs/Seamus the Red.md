@@ -4,7 +4,7 @@ aliases:
   - 
 description: A gontish rebel fighting back against the [[Kingdom of Norholt]] at [[The Serret Mountains]].
 created: 2026-04-04T13:16:40.084Z
-modified: 2026-12-24T09:30:17.117Z
+modified: 2026-12-24T18:00:44.532Z
 ---
 
 
@@ -33,9 +33,11 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                                                     | Description                                              |
-| ------------------------------------------------------------------------ | -------------------------------------------------------- |
-| [[The World/Factions/Wayward Sons of Serret.md\|Wayward Sons of Serret]] | Rebels fighting back against the [[Kingdom of Norholt]]. |
 
+|File|Description|
+|---|---|
+|[[The World/Factions/Wayward Sons of Serret\|Wayward Sons of Serret]]|Rebels fighting back against the [[Kingdom of Norholt\|Kingdom of Norholt]].|
 
 # Images
+
+

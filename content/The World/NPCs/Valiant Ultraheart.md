@@ -2,7 +2,7 @@
 publish: true
 description: The mayor of [[Port 6]] and rival of [[Valor Strongheart]].
 created: 2025-06-16T17:37:41.691Z
-modified: 2026-12-24T09:30:17.161Z
+modified: 2026-12-24T18:00:44.508Z
 ---
 
 
@@ -30,9 +30,8 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+

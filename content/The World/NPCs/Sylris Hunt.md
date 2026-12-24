@@ -4,7 +4,7 @@ aliases:
   - 
 description: Spymaster of [[unnamed elf settlement]].
 created: 2026-05-05T17:02:54.426Z
-modified: 2026-12-24T09:30:17.137Z
+modified: 2026-12-24T18:00:44.413Z
 ---
 
 
@@ -47,9 +47,8 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+

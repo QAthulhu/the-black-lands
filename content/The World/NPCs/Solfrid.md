@@ -4,7 +4,7 @@ aliases:
   - Princess Solfrid
 description: The Princess of [[Tenerife]].
 created: 2026-06-30T17:17:03.110Z
-modified: 2026-12-24T09:30:17.128Z
+modified: 2026-12-24T18:00:44.421Z
 ---
 
 
@@ -32,9 +32,8 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+

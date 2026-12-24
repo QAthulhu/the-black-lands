@@ -2,7 +2,7 @@
 publish: true
 description: An orange mokonoko with a parrot head and affinity to fire. It is proud and bold, always leading when walking.
 created: 2026-06-30T17:30:15.232Z
-modified: 2026-12-24T09:30:17.024Z
+modified: 2026-12-24T18:03:49.049Z
 ---
 
 > [!infobox]
@@ -31,9 +31,3 @@ cad: grey eagle
 
 # Involvement
 - Given to [[Igvar]] by kiki 
-
-# Factions
-
-
-# Images
-

@@ -4,7 +4,7 @@ aliases:
   - Giz
 description: A gnome artificer that is more than meets the eye.
 created: 2026-11-24T16:47:06.681Z
-modified: 2026-12-24T09:30:16.963Z
+modified: 2026-12-24T18:00:44.565Z
 ---
 
 > [!infobox]
@@ -52,6 +52,6 @@ A brief description
 	- Revealed to be a high ranking member until he was excommunicated due to his dealings with devils following his wife's death
 - Fucking dies
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
+

@@ -2,7 +2,7 @@
 publish: true
 description: A young noble from [[Stenfeld]].
 created: 2026-02-03T14:20:11.149Z
-modified: 2026-12-24T09:30:16.918Z
+modified: 2026-12-24T18:00:44.496Z
 ---
 
 
@@ -33,9 +33,8 @@ A brief description
 - [[TBL - S03E17 - Eternal Night - 03-02-25]]
 	- [[The Stalwarts]] organized a masquerade ball and invited vampire families across [[The Black Lands]] to sire them, including [[Eloise Varok]] of [[Stenfeld]]
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
 
 
 # Gallery

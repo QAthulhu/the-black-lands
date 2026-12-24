@@ -2,7 +2,7 @@
 publish: true
 description: The God of Luck and ruler of [[Mischief]].
 created: 2026-04-05T08:12:57.963Z
-modified: 2026-12-24T09:30:17.154Z
+modified: 2026-12-24T18:01:28.281Z
 ---
 
 
@@ -36,15 +36,10 @@ A brief description of the deity, including their major role in the pantheon and
 # Involvement
 - The deity's involvement in the plot
 
-# Associated Lore
-| Name                                                                 | Description | Type  |
-| -------------------------------------------------------------------- | ----------- | ----- |
-| [[The World/Lore/The Ballad of the Moon.md\|The Ballad of the Moon]] | \-          | Story |
+# Lore
+
+|Lore|Type|Description|
+|---|---|---|
+|[[The World/Lore/The Ballad of the Moon\|The Ballad of the Moon]]|Story|-|
 
 
-# Factions
-```dataview 
-table description as "Description" 
-from "The World/Factions" 
-where contains(this.factions, file.link)
-sort name asc

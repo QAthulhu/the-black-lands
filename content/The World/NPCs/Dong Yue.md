@@ -4,7 +4,7 @@ aliases:
   - The Vampire Lord
 description: The Vampire Lord of [[The Gods of Destruction]].
 created: 2026-03-10T17:14:54.720Z
-modified: 2026-12-24T09:30:16.906Z
+modified: 2026-12-24T18:01:28.306Z
 ---
 
 
@@ -38,14 +38,10 @@ A brief description of the deity, including their major role in the pantheon and
 # Involvement
 - The deity's involvement in the plot
 
-# Associated Lore
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
 # Factions
-```dataview 
-table description as "Description" 
-from "The World/Factions" 
-where contains(this.factions, file.link)
-sort name asc
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Gods of Destruction\|The Gods of Destruction]]|The dark gods that rule over [[The Black Lands\|The Black Lands]].|

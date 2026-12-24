@@ -2,7 +2,7 @@
 publish: true
 description: A ferryman on the [[River Styx]] in [[Hell]].
 created: 2026-03-04T17:21:54.468Z
-modified: 2026-12-24T09:30:17.164Z
+modified: 2026-12-24T18:00:44.592Z
 ---
 
 
@@ -31,9 +31,8 @@ A brief description
 - [[THABA - E01 - Riverbound- 03-16-25]]
 	- Hired by [[Agahnim]] to escort the adventurers to [[Stygia]] to find [[The Sovereign]]
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+

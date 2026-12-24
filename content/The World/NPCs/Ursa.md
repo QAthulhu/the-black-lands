@@ -2,7 +2,7 @@
 publish: true
 description: Member of the [[Lodge of Weavers]].
 created: 2026-03-04T19:52:50.043Z
-modified: 2026-12-24T09:30:17.157Z
+modified: 2026-12-24T18:00:44.708Z
 ---
 
 
@@ -31,6 +31,9 @@ A brief description
 	- Represented the [[Lodge of Weavers]] at [[The Pinnacle]]
 
 # Factions
-| Name                                                         | Description                                                                                                                                         |
-| ------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[The World/Factions/Lodge of Weavers.md\|Lodge of Weavers]] | One of the ruling factions of [[The Shades]]. A collective of witches and mages who manipulate magic and fate from the shadows of [[The Pinnacle]]. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/Lodge of Weavers\|Lodge of Weavers]]|One of the ruling factions of [[The Shades\|The Shades]]. A collective of witches and mages who manipulate magic and fate from the shadows of [[The Pinnacle\|The Pinnacle]].|
+
+

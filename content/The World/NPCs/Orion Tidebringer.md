@@ -4,7 +4,7 @@ aliases:
   - 
 description: Head cleric of the Church of [[Istishia]] in [[Port Meridian]].
 created: 2026-06-16T18:19:02.134Z
-modified: 2026-12-24T09:30:17.092Z
+modified: 2026-12-24T18:00:44.743Z
 ---
 
 
@@ -47,12 +47,11 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+
 
 # Gallery
 > [!gallery|3]

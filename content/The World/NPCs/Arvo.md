@@ -2,7 +2,7 @@
 publish: true
 description: A former [[The Medicant Knights|Medicant Knight]] that spends his days drinking at [[The First Drop]]
 created: 2026-02-03T14:19:42.465Z
-modified: 2026-12-24T09:30:16.857Z
+modified: 2026-12-24T18:00:44.445Z
 ---
 
 
@@ -35,6 +35,9 @@ A brief description
 	- In return, he told them how to find [[Eska]] at [[The World's End]]
 
 # Factions
-| Name                                                       | Description                                                                         |
-| ---------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [[The World/Factions/The Beggar King.md\|The Beggar King]] | One of the ruling factions of [[The Shades]]. Represents the poor and marginalized. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Beggar King\|The Beggar King]]|One of the ruling factions of [[The Shades\|The Shades]]. Represents the poor and marginalized.|
+
+

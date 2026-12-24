@@ -2,7 +2,7 @@
 publish: true
 description: The lesser deity of wayfarers and storytellers.
 created: 2026-02-03T18:32:42.754Z
-modified: 2026-12-24T09:30:16.888Z
+modified: 2026-12-24T18:01:28.304Z
 ---
 
 
@@ -35,14 +35,6 @@ Calidris is not a great celestial, but a lesser deity of embers, warmth, and tra
 - [[TBL - S04E04 - The Maiden's Ball - 05-18-25]]
 	- [[The Party of Heroes]] encounter a forest blooming with [[Sylvaine|cinnamon]] and [[Calidris|oranges]] on their way from [[Tuan]] to [[Port 7]]
 
-# Associated Lore
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
-```dataview 
-table description as "Description" 
-from "The World/Factions" 
-where contains(this.factions, file.link)
-sort name asc
+

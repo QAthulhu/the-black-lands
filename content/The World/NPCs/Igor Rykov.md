@@ -2,7 +2,7 @@
 publish: true
 description: Warrior of the [[Ironhoof]] and father of [[Helga Rykov]].
 created: 2026-11-24T18:56:10.597Z
-modified: 2026-12-24T09:30:17.007Z
+modified: 2026-12-24T18:00:44.462Z
 ---
 
 
@@ -31,9 +31,11 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                         | Description                                                                |
-| -------------------------------------------- | -------------------------------------------------------------------------- |
-| [[The World/Factions/Ironhoof.md\|Ironhoof]] | The Rykov clan, warriors that guard the [[Feywild]] in the innermost ring. |
 
+|File|Description|
+|---|---|
+|[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
 
 # Images
+
+

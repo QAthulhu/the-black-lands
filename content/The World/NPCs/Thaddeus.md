@@ -4,7 +4,7 @@ aliases:
   - Father Thaddeus
 description: Leader of the [[Clergy of Lathander]] in the [[Enchanted Kingdom]].
 created: 2026-12-23T10:18:38.790Z
-modified: 2026-12-24T08:02:23.247Z
+modified: 2026-12-24T18:00:44.561Z
 ---
 
 > [!infobox]
@@ -46,9 +46,11 @@ The leader of the [[Clergy of Lathander]]. He returned from the duke's estate ro
 - [[TGJM - S01E01 - Anointing - 12-20-26]]
 
 # Factions
-| Name                                                               | Description                                       |
-| ------------------------------------------------------------------ | ------------------------------------------------- |
-| [[The World/Factions/Clergy of Lathander.md\|Clergy of Lathander]] | The clergy of Lathander in [[Enchanted Kingdom]]. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/Clergy of Lathander\|Clergy of Lathander]]|The clergy of Lathander in [[Enchanted Kingdom\|Enchanted Kingdom]].|
+
 
 
 # Gallery

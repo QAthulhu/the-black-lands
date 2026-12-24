@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-06-25T18:13:13.708Z
-modified: 2026-12-24T09:30:17.135Z
+modified: 2026-12-24T18:00:44.517Z
 ---
 
 
@@ -29,9 +29,8 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+

@@ -2,7 +2,7 @@
 publish: true
 description: The Lord of Flame of [[The Gods of Destruction]].
 created: 2026-03-03T17:52:58.976Z
-modified: 2026-12-24T09:30:17.020Z
+modified: 2026-12-24T18:01:28.285Z
 ---
 
 
@@ -36,14 +36,10 @@ A brief description of the deity, including their major role in the pantheon and
 # Involvement
 - The deity's involvement in the plot
 
-# Associated Lore
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
 # Factions
-```dataview 
-table description as "Description" 
-from "The World/Factions" 
-where contains(this.factions, file.link)
-sort name asc
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Gods of Destruction\|The Gods of Destruction]]|The dark gods that rule over [[The Black Lands\|The Black Lands]].|

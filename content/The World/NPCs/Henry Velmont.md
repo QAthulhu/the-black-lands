@@ -2,7 +2,7 @@
 publish: true
 description: The king of the [[Enchanted Kingdom]] known for his love of mysteries and games.
 created: 2025-01-27T19:32:28.027Z
-modified: 2026-12-24T09:30:16.975Z
+modified: 2026-12-24T18:00:44.648Z
 ---
 
 
@@ -29,6 +29,6 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
+

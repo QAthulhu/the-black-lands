@@ -2,7 +2,7 @@
 publish: true
 description: An ancient red dragon that has made his hoard in the [[House Venture Vault]].
 created: 2026-03-04T19:52:43.361Z
-modified: 2026-12-24T09:30:16.948Z
+modified: 2026-12-24T18:00:44.653Z
 ---
 
 
@@ -33,9 +33,8 @@ A brief description
 	- Mentions that he does not care if [[The Void]] rules the world because he can simply wait out for "the next cycle"
 	- Burns down [[House Venture Palace]], killing all the foreign nobles and members of [[The Stalwarts]] in attendance
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+

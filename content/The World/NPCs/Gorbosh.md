@@ -2,7 +2,7 @@
 publish: true
 description: The boss of [[The Stone Foot Clan]]
 created: 2025-04-18T08:55:38.048Z
-modified: 2026-12-24T09:30:16.966Z
+modified: 2026-12-24T18:00:44.631Z
 ---
 
 
@@ -31,9 +31,11 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                                               | Description                                                  |
-| ------------------------------------------------------------------ | ------------------------------------------------------------ |
-| [[The World/Factions/The Stone Foot Clan.md\|The Stone Foot Clan]] | A goblin tribe that lives in the mountain caverns of Faerun. |
 
+|File|Description|
+|---|---|
+|[[The World/Factions/The Stone Foot Clan\|The Stone Foot Clan]]|A goblin tribe that lives in the mountain caverns of Faerun.|
 
 # Images
+
+

@@ -5,7 +5,7 @@ aliases:
   - The Butcher of Virelya
 description: A captain of [[The Dusk Reavers]] and right-hand man of [[Valor Strongheart|Blake Blackblade]].
 created: 2026-07-02T18:26:24.051Z
-modified: 2026-12-24T09:30:16.885Z
+modified: 2026-12-24T18:00:44.705Z
 ---
 
 
@@ -53,12 +53,14 @@ A brief description
 	- Working with [[Grandpa Joe|Count Josephus of Cheftown]] as a captain of [[The Dusk Reavers]]
 
 # Factions
-| Name                                                         | Description                                                                              |
-| ------------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
-| [[The World/Factions/The Dusk Reavers.md\|The Dusk Reavers]] | The largest mercenary group in The Black Lands that worships demons led by [[Maliketh]]. |
 
+|File|Description|
+|---|---|
+|[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
 
 # Images
+
+
 
 # Gallery
 > [!gallery|3]

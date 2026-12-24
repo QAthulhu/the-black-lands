@@ -4,7 +4,7 @@ aliases:
   - 
 description: The celestial grandmother of [[John Faruz]].
 created: 2025-09-15T13:30:46.015Z
-modified: 2026-12-24T09:30:17.063Z
+modified: 2026-12-24T18:00:44.579Z
 ---
 
 
@@ -32,9 +32,8 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+

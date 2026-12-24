@@ -2,7 +2,7 @@
 publish: true
 description: A devil in an obsidian mask and high-ranking member of the [[Takers Guild]].
 created: 2026-02-03T17:50:59.038Z
-modified: 2026-12-24T09:30:16.951Z
+modified: 2026-12-24T18:00:44.745Z
 ---
 
 
@@ -33,9 +33,11 @@ A brief description
 		- Has an office of the [[Takers Guild]] in [[Dis]]
 
 # Factions
-| Name                                                 | Description                                     |
-| ---------------------------------------------------- | ----------------------------------------------- |
-| [[The World/Factions/Takers Guild.md\|Takers Guild]] | A thieves guild that spans [[The Black Lands]]. |
 
+|File|Description|
+|---|---|
+|[[The World/Factions/Takers Guild\|Takers Guild]]|A thieves guild that spans [[The Black Lands\|The Black Lands]].|
 
 # Images
+
+

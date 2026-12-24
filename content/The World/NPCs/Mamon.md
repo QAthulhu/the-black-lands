@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-02T16:39:56.785Z
-modified: 2026-12-24T09:30:17.061Z
+modified: 2026-12-24T18:00:44.545Z
 ---
 
 > [!infobox]
@@ -24,6 +24,6 @@ modified: 2026-12-24T09:30:17.061Z
 # Biography
 A brief description
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
+

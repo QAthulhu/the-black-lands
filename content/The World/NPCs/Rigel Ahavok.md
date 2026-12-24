@@ -2,7 +2,7 @@
 publish: true
 description: A version of [[Helga Raikov]] from an alternate future where [[The Party of Heroes]] died fighting [[Ursa]].
 created: 2026-02-03T14:20:03.344Z
-modified: 2026-12-24T09:30:17.103Z
+modified: 2026-12-24T18:00:44.690Z
 ---
 
 
@@ -34,6 +34,9 @@ A brief description
 	- Left the mortal plane once her mission was complete
 
 # Factions
-| Name                                                         | Description                                                                                                                                         |
-| ------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[The World/Factions/Lodge of Weavers.md\|Lodge of Weavers]] | One of the ruling factions of [[The Shades]]. A collective of witches and mages who manipulate magic and fate from the shadows of [[The Pinnacle]]. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/Lodge of Weavers\|Lodge of Weavers]]|One of the ruling factions of [[The Shades\|The Shades]]. A collective of witches and mages who manipulate magic and fate from the shadows of [[The Pinnacle\|The Pinnacle]].|
+
+

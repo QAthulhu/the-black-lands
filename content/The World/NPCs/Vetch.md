@@ -2,7 +2,7 @@
 publish: true
 description: A bard hired to perform at [[The Centenarian]].
 created: 2025-03-03T17:15:00.405Z
-modified: 2026-12-24T09:30:17.170Z
+modified: 2026-12-24T18:00:44.663Z
 ---
 
 
@@ -30,9 +30,8 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+

@@ -2,7 +2,7 @@
 publish: true
 description: The primordial creator of all life.
 created: 2025-02-17T13:09:20.311Z
-modified: 2026-12-24T09:30:16.855Z
+modified: 2026-12-24T18:01:28.302Z
 ---
 
 
@@ -34,15 +34,10 @@ An Luthia came into existence amidst nothingness and gave birth to the world as 
 - It sculpted mountains, valleys, plains, and chasms, filling the world with diverse landscapes and wonders.
 - An Luthia's gaze is ever on its creation, ensuring the balance between life and the ever-present Void that seeks to reclaim it.
 
-# Associated Lore
-| Name                                                     | Description                                    | Type           |
-| -------------------------------------------------------- | ---------------------------------------------- | -------------- |
-| [[The World/Lore/The Book of Ages.md\|The Book of Ages]] | The story detailing the creation of the world. | Oral Tradition |
+# Lore
+
+|Lore|Type|Description|
+|---|---|---|
+|[[The World/Lore/The Book of Ages\|The Book of Ages]]|Oral Tradition|The story detailing the creation of the world.|
 
 
-# Factions
-```dataview 
-table description as "Description" 
-from "The World/Factions" 
-where contains(this.factions, file.link)
-sort name asc

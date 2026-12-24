@@ -4,7 +4,7 @@ aliases:
   - 
 description: The [[Dai Lo]] of the [[Woo Clan]] and [[Franklyn Woo]]'s adoptive father.
 created: 2026-06-19T15:09:30.406Z
-modified: 2026-12-24T09:30:17.100Z
+modified: 2026-12-24T18:00:44.438Z
 ---
 
 
@@ -48,12 +48,14 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                         | Description                                                    |
-| -------------------------------------------- | -------------------------------------------------------------- |
-| [[The World/Factions/Woo Clan.md\|Woo Clan]] | An information brokerage under the guise of a courier service. |
 
+|File|Description|
+|---|---|
+|[[The World/Factions/Woo Clan\|Woo Clan]]|An information brokerage under the guise of a courier service.|
 
 # Images
+
+
 
 # Gallery
 > [!gallery|3]

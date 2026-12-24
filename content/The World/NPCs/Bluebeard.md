@@ -2,7 +2,7 @@
 publish: true
 description: An intellectual and philosophical pirate
 created: 2024-10-01T18:21:43.956Z
-modified: 2026-12-24T09:30:16.882Z
+modified: 2026-12-24T18:00:44.568Z
 ---
 
 
@@ -26,6 +26,6 @@ modified: 2026-12-24T09:30:16.882Z
 # Biography
 A brief description
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
+

@@ -2,7 +2,7 @@
 publish: true
 description: Former [[Titanium Tarrasques|Titanium Tarrasque]], now head of security for [[Valor's Vault]].
 created: 2025-06-16T16:12:45.782Z
-modified: 2026-12-24T09:30:17.066Z
+modified: 2026-12-24T18:00:44.597Z
 ---
 
 
@@ -31,9 +31,11 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                                               | Description                           |
-| ------------------------------------------------------------------ | ------------------------------------- |
-| [[The World/Factions/Titanium Tarrasques.md\|Titanium Tarrasques]] | The elite grudgby team of [[Port 6]]. |
 
+|File|Description|
+|---|---|
+|[[The World/Factions/Titanium Tarrasques\|Titanium Tarrasques]]|The elite grudgby team of [[Port 6\|Port 6]].|
 
 # Images
+
+

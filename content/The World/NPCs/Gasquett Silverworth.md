@@ -2,7 +2,7 @@
 publish: true
 description: Member of [[The Tinkers]].
 created: 2025-05-09T19:15:31.720Z
-modified: 2026-12-24T09:30:16.956Z
+modified: 2026-12-24T18:00:44.614Z
 ---
 
 
@@ -31,12 +31,14 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                               | Description                                                                                     |
-| -------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| [[The World/Factions/The Tinkers.md\|The Tinkers]] | One of the ruling factions of [[The Shades]], driving innovation and technological advancement. |
 
+|File|Description|
+|---|---|
+|[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
 
 # Images
+
+
 
 # Gallery
 > [!gallery|3]

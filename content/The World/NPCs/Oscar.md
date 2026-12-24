@@ -2,7 +2,7 @@
 publish: true
 description: Devil in a red mask that tried to steal [[The Resurrection Stone]]
 created: 2026-07-12T15:47:13.027Z
-modified: 2026-12-24T09:30:17.095Z
+modified: 2026-12-24T18:00:44.732Z
 ---
 
 > [!infobox]
@@ -31,6 +31,6 @@ modified: 2026-12-24T09:30:17.095Z
 	- [[TBL - S04E02 - En Garde!- 04-27-25]]
 		- Owes debts to the [[Takers Guild]] and leads [[The Party of Heroes]] to [[Charon]]'s port
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
+

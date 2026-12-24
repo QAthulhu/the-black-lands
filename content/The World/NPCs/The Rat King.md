@@ -2,7 +2,7 @@
 publish: true
 description: An old ratfolk that has lived in [[The Shades Sewers]] for centuries
 created: 2026-02-03T14:19:56.888Z
-modified: 2026-12-24T09:30:17.144Z
+modified: 2026-12-24T18:00:44.665Z
 ---
 
 
@@ -36,9 +36,8 @@ A brief description
 	- [[Igvar]] and [[Alcibiades of Myr]] experience visions that relate to their past and must overcome challenges
 	- Deems [[Igvar]] worthy and crowns him [[The Beggar King]]
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
 
 
 # Gallery

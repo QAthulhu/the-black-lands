@@ -2,7 +2,7 @@
 publish: true
 description: The goddess of forgotten nature and untamed beauty.
 created: 2026-02-03T15:41:44.236Z
-modified: 2026-12-24T09:30:17.139Z
+modified: 2026-12-24T18:01:28.287Z
 ---
 
 
@@ -33,14 +33,6 @@ Sylvaine is the deity of wild groves, of forgotten nature, and untamed beauty. S
 # Involvement
 - The deity's involvement in the plot
 
-# Associated Lore
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
-```dataview 
-table description as "Description" 
-from "The World/Factions" 
-where contains(this.factions, file.link)
-sort name asc
+

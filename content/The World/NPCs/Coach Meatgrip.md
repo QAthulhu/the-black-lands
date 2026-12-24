@@ -2,7 +2,7 @@
 publish: true
 description: Retired grudgby player and coach for the [[Mithril Stronghearts]].
 created: 2025-06-16T15:46:46.388Z
-modified: 2026-12-24T09:30:16.900Z
+modified: 2026-12-24T18:00:44.436Z
 ---
 
 
@@ -31,9 +31,11 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                                                 | Description                              |
-| -------------------------------------------------------------------- | ---------------------------------------- |
-| [[The World/Factions/Mithril Stronghearts.md\|Mithril Stronghearts]] | The official grudgby team of [[Port 7]]. |
 
+|File|Description|
+|---|---|
+|[[The World/Factions/Mithril Stronghearts\|Mithril Stronghearts]]|The official grudgby team of [[Port 7\|Port 7]].|
 
 # Images
+
+

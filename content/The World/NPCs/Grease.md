@@ -4,7 +4,7 @@ aliases:
   - 
 description: "[[Gizmo]]'s former assisstant and mechanic of [[The Gizmo]]"
 created: 2026-02-03T15:22:27.481Z
-modified: 2026-12-24T09:30:16.968Z
+modified: 2026-12-24T18:00:44.543Z
 ---
 
 
@@ -33,9 +33,11 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                                     | Description                |
-| -------------------------------------------------------- | -------------------------- |
-| [[The World/Factions/The Gizmo Crew.md\|The Gizmo Crew]] | The crew of [[The Gizmo]]. |
 
+|File|Description|
+|---|---|
+|[[The World/Factions/The Gizmo Crew\|The Gizmo Crew]]|The crew of [[The Gizmo\|The Gizmo]].|
 
 # Images
+
+

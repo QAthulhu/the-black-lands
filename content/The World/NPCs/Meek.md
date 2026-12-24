@@ -2,7 +2,7 @@
 publish: true
 description: A member of the [[Thieves Guild]].
 created: 2025-02-04T13:39:25.334Z
-modified: 2026-12-24T09:30:17.069Z
+modified: 2026-12-24T18:00:44.458Z
 ---
 
 
@@ -29,6 +29,6 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
+

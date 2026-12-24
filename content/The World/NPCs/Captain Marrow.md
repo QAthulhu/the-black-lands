@@ -4,7 +4,7 @@ aliases:
   - 
 description: Owner and head chef of [[The Kraken's Pit]].
 created: 2026-06-12T16:14:52.046Z
-modified: 2026-12-24T09:30:16.891Z
+modified: 2026-12-24T18:00:44.471Z
 ---
 
 
@@ -47,12 +47,11 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+
 
 # Gallery
 > [!gallery|3]

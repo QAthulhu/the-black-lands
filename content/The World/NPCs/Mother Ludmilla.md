@@ -2,7 +2,7 @@
 publish: true
 description: Leader of the [[Daughters of Lethander]] and ruler of [[Port 8]]
 created: 2026-03-04T19:52:49.944Z
-modified: 2026-12-24T09:30:17.078Z
+modified: 2026-12-24T18:00:44.604Z
 ---
 
 
@@ -28,6 +28,9 @@ modified: 2026-12-24T09:30:17.078Z
 - Represents the [[Daughters of Lethander]] at [[The Pinnacle]]
 
 # Factions
-| Name                                                                     | Description                                                       |
-| ------------------------------------------------------------------------ | ----------------------------------------------------------------- |
-| [[The World/Factions/Daughters of Lethander.md\|Daughters of Lethander]] | Worshippers of the sun god [[Lethander]] and rulers of [[Port 8]] |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/Daughters of Lethander\|Daughters of Lethander]]|Worshippers of the sun god [[Lethander\|Lethander]] and rulers of [[Port 8\|Port 8]]|
+
+

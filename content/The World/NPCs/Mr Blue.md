@@ -2,7 +2,7 @@
 publish: true
 description: A large devil in a black jacket and blue tengu mask
 created: 2026-02-03T14:19:51.065Z
-modified: 2026-12-24T09:30:17.080Z
+modified: 2026-12-24T18:00:44.692Z
 ---
 
 
@@ -34,6 +34,9 @@ A brief description
 	- Chased them out of the [[Lower Shades]] and into [[The Shades Sewers]]
 
 # Factions
-| Name                                       | Description                                                                                                                                  |
-| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[The World/Factions/Hell 43.md\|Hell 43]] | One of the ruling factions of [[The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/Hell 43\|Hell 43]]|One of the ruling factions of [[The Shades\|The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets.|
+
+

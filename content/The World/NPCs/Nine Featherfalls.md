@@ -2,7 +2,7 @@
 publish: true
 description: The local cleric of [[Port 7]] and tavern owner of [[The Solemn Sphere]]
 created: 2026-11-24T16:45:56.738Z
-modified: 2026-12-24T09:30:17.084Z
+modified: 2026-12-24T18:00:44.636Z
 ---
 
 > [!infobox]
@@ -31,9 +31,8 @@ The Black Lands
 - [[TBL - S02 - Epilogue - 08-25-24]]
 	- [[Nine Featherfalls]] has [[Seven Solemn Sun Fells The Mountain]] interred at her temple
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
 
 
 # Gallery

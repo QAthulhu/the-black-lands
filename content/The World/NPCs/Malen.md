@@ -4,7 +4,7 @@ aliases:
   - 
 description: A general in [[Kagutsuchi]]'s army
 created: 2026-02-03T17:50:59.048Z
-modified: 2026-12-24T09:30:17.057Z
+modified: 2026-12-24T18:00:44.584Z
 ---
 
 
@@ -40,9 +40,8 @@ A brief description
 	- Allied with [[Kagutsuchi]] to be reborn in his flames as a general in his army
 	- Now a massive centipede with her head
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+

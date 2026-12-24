@@ -4,7 +4,7 @@ aliases:
   - 
 description: Leda's sidechick.
 created: 2026-06-25T18:15:29.157Z
-modified: 2026-12-24T09:30:17.044Z
+modified: 2026-12-24T18:00:44.638Z
 ---
 
 
@@ -47,9 +47,8 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+

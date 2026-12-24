@@ -2,7 +2,7 @@
 publish: true
 description: Representative of [[The Beggar King]] and sister of [[Eskel]]
 created: 2026-03-04T19:52:49.706Z
-modified: 2026-12-24T09:30:16.935Z
+modified: 2026-12-24T18:00:44.616Z
 ---
 
 
@@ -36,6 +36,9 @@ A brief description
 	- Represents [[The Beggar King]] at [[The Pinnacle]]
 
 # Factions
-| Name                                                       | Description                                                                         |
-| ---------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| [[The World/Factions/The Beggar King.md\|The Beggar King]] | One of the ruling factions of [[The Shades]]. Represents the poor and marginalized. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Beggar King\|The Beggar King]]|One of the ruling factions of [[The Shades\|The Shades]]. Represents the poor and marginalized.|
+
+

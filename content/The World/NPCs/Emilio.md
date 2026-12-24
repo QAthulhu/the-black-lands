@@ -2,7 +2,7 @@
 publish: true
 description: A goliath magic shop owner from [[City of Diamond Ores|CDO]]
 created: 2026-02-03T14:19:29.467Z
-modified: 2026-12-24T09:30:16.930Z
+modified: 2026-12-24T18:00:44.650Z
 ---
 
 
@@ -31,6 +31,6 @@ Owner of a magic shop in [[Port 8]]
 	- Sold several items to [[The Party of Heroes]]
 	- Befriended [[Igvar]]
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
+
+
+

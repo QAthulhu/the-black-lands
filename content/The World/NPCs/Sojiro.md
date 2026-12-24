@@ -4,7 +4,7 @@ aliases:
   - 
 description: A member of [[The Lucky Syndicate]] with a personal code.
 created: 2026-04-05T15:04:01.107Z
-modified: 2026-12-24T09:30:17.126Z
+modified: 2026-12-24T18:00:44.655Z
 ---
 
 
@@ -48,9 +48,11 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-| Name                                                               | Description                                                          |
-| ------------------------------------------------------------------ | -------------------------------------------------------------------- |
-| [[The World/Factions/The Lucky Syndicate.md\|The Lucky Syndicate]] | One of the teams residing in [[Mischief]] trying to win their games. |
 
+|File|Description|
+|---|---|
+|[[The World/Factions/The Lucky Syndicate\|The Lucky Syndicate]]|One of the teams residing in [[Mischief\|Mischief]] trying to win their games.|
 
 # Images
+
+

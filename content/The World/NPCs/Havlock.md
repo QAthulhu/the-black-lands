@@ -2,7 +2,7 @@
 publish: true
 description: A war mongering official of [[The Tinkers]]
 created: 2026-02-03T14:19:53.846Z
-modified: 2026-12-24T09:30:16.971Z
+modified: 2026-12-24T18:00:44.611Z
 ---
 
 
@@ -36,9 +36,11 @@ A brief description
 	- Defeated and restrained, to be imprisoned
 
 # Factions
-| Name                                               | Description                                                                                     |
-| -------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| [[The World/Factions/The Tinkers.md\|The Tinkers]] | One of the ruling factions of [[The Shades]], driving innovation and technological advancement. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
+
 
 
 # Gallery

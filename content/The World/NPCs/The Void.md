@@ -2,7 +2,7 @@
 publish: true
 description: Perfect Emptiness. The endless, hungry nothingness that exists outside of creation.
 created: 2026-02-03T14:20:11.120Z
-modified: 2026-12-24T09:30:17.145Z
+modified: 2026-12-24T18:01:28.277Z
 ---
 
 
@@ -47,15 +47,11 @@ The Void's physical manifestation is locked behind [[The Black Stair]]
 - [[TBL - S03E17 - Eternal Night - 03-02-25]]
 	- [[The Stalwarts]] were preparing for [[The Void]]'s rule by attempting to be transformed into vampires
 
-# Associated Lore
-| Name                                                     | Description                                    | Type           |
-| -------------------------------------------------------- | ---------------------------------------------- | -------------- |
-| [[The World/Lore/The Book of Ages.md\|The Book of Ages]] | The story detailing the creation of the world. | Oral Tradition |
+# Lore
+
+|Lore|Type|Description|
+|---|---|---|
+|[[The World/Lore/Primordial Crystals\|Primordial Crystals]]|Item|-|
+|[[The World/Lore/The Book of Ages\|The Book of Ages]]|Oral Tradition|The story detailing the creation of the world.|
 
 
-# Factions
-```dataview 
-table description as "Description" 
-from "The World/Factions" 
-where contains(this.factions, file.link)
-sort name asc

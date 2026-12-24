@@ -2,7 +2,7 @@
 publish: true
 description: The head of [[House Rostrum]].
 created: 2026-03-04T19:52:50.010Z
-modified: 2026-12-24T09:30:17.105Z
+modified: 2026-12-24T18:00:44.626Z
 ---
 
 
@@ -35,10 +35,12 @@ A brief description
 	- Becomes the sole ruler of [[The Stalwarts]] after [[Fafnir]] [[TBL - S03E18 - The Vault - 03-09-25|killed the other ruling families ]]
 
 # Factions
-| Name                                                   | Description                                                                                                                      |
-| ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
-| [[The World/Factions/House Rostrum.md\|House Rostrum]] | One of the three ruling families of [[The Stalwarts]].                                                                           |
-| [[The World/Factions/The Stalwarts.md\|The Stalwarts]] | One of the ruling factions of [[The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion. |
 
+|File|Description|
+|---|---|
+|[[The World/Factions/House Rostrum\|House Rostrum]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
+|[[The World/Factions/The Stalwarts\|The Stalwarts]]|One of the ruling factions of [[The Shades\|The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion.|
 
 # Images
+
+

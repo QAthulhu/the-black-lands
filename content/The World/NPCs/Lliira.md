@@ -2,7 +2,7 @@
 publish: true
 description: The goddess of joy.
 created: 2026-02-03T14:20:03.277Z
-modified: 2026-12-24T09:30:17.042Z
+modified: 2026-12-24T18:01:28.283Z
 ---
 
 
@@ -40,14 +40,6 @@ A brief description of the deity, including their major role in the pantheon and
 - [[TBL - S03E15 - Threads of Fate, Chains of Gold - 02-16-25]]
 	- [[Leda Swanec]] uses Legend Lore to ask [[Lliira]] about [[Luvie]]
 
-# Associated Lore
-| Name | Description | Type |
-| ---- | ----------- | ---- |
 
 
-# Factions
-```dataview 
-table description as "Description" 
-from "The World/Factions" 
-where contains(this.factions, file.link)
-sort name asc
+

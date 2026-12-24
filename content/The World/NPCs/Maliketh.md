@@ -2,7 +2,7 @@
 publish: true
 description: Leader of [[The Dusk Reavers]]
 created: 2024-08-28T14:41:17.860Z
-modified: 2026-12-24T09:30:17.059Z
+modified: 2026-12-24T18:00:44.524Z
 ---
 
 > [!infobox]
@@ -26,6 +26,9 @@ modified: 2026-12-24T09:30:17.059Z
 A brief description
 
 # Factions
-| Name                                                         | Description                                                                              |
-| ------------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
-| [[The World/Factions/The Dusk Reavers.md\|The Dusk Reavers]] | The largest mercenary group in The Black Lands that worships demons led by [[Maliketh]]. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
+
+

@@ -4,7 +4,7 @@ aliases:
   - Charon Shuneta
 description: The ferryman of [[Hell]].
 created: 2025-09-15T12:50:36.804Z
-modified: 2026-12-24T09:30:16.897Z
+modified: 2026-12-24T18:00:44.469Z
 ---
 
 
@@ -32,9 +32,8 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-# Factions
-| Name | Description |
-| ---- | ----------- |
 
 
 # Images
+
+

@@ -2,7 +2,7 @@
 publish: true
 description: A bald gnome with a great, big, bushy beard and round spectacles.
 created: 2026-02-03T14:19:38.732Z
-modified: 2026-12-24T09:30:16.873Z
+modified: 2026-12-24T18:00:44.723Z
 ---
 
 
@@ -31,6 +31,9 @@ A brief description
 	- States in the summit that [[The Made]] are inciting violence
 
 # Factions
-| Name                                               | Description                                                                                     |
-| -------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| [[The World/Factions/The Tinkers.md\|The Tinkers]] | One of the ruling factions of [[The Shades]], driving innovation and technological advancement. |
+
+|File|Description|
+|---|---|
+|[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
+
+
