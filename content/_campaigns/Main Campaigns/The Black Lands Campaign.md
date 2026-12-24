@@ -2,7 +2,7 @@
 publish: true
 description: The heroes of Port 7 try to save The Black Lands.
 created: 2026-12-18T16:57:09.603Z
-modified: 2026-12-18T16:57:09.603Z
+modified: 2026-12-24T07:37:34.392Z
 ---
 
 ## Overview
@@ -31,6 +31,9 @@ modified: 2026-12-18T16:57:09.603Z
 - Port 7, primarily, is an auxiliary base, where the newer heroes reside. The mages from the capital deemed it as the safest place for them to help with the efforts.
 - Some seasoned veterans have also been sent to the dock to train the new recruits.
 
+# Opening
+## Season 4
+![[z_assets/videos/The Black Lands - OP 4.mp4]]
 ## Campaign Details
 
 |Detail|Info|
