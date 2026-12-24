@@ -4,13 +4,13 @@ aliases:
   - ""
 description: A lantern of stained glass, blessed by [[Istishia]]'s light.
 created: 2026-12-18T21:01:38.956Z
-modified: 2026-12-18T21:01:38.956Z
+modified: 2026-12-24T08:12:09.310Z
 ---
 
 
 > [!infobox]
 > # Sable's Lantern
-> ![[z_assets/images/Sable's Lantern-20260618005442726.webp|Sable's Lantern-20260618005442726.webp]]
+> ![[z_assets/images/Sable's Lantern/Sable's Lantern-20260618005442726.webp|Sable's Lantern-20260618005442726.webp]]
 > ###### Basic Information
 > Type | Stat
 > ---|---
@@ -25,4 +25,6 @@ modified: 2026-12-18T21:01:38.956Z
 
 # Overview
 
-
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Sable's Lantern/Sable's Lantern-20260618005442726.webp]]

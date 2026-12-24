@@ -4,7 +4,7 @@ aliases:
   - 
 description: A bodyguard with severe anger issues.
 created: 2026-11-25T17:58:37.467Z
-modified: 2026-12-23T12:02:18.483Z
+modified: 2026-12-24T08:02:23.261Z
 ---
 
 > [!infobox]
@@ -53,11 +53,5 @@ A brief description
 
 
 # Gallery
-```ad-gallery
-```img-gallery  
-path: z_assets/images/NPC 20261126015726    
-type: vertical  
-columns: 3
-gutter: 8
-radius: 6
-```
+> [!gallery|3]
+> ![[z_assets/images/Vladmir Rykov/IMG-Vladmir Rykov-20261126015752328.webp]]

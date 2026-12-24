@@ -1,13 +1,13 @@
 ---
 publish: true
 description: A construct created by [[Gizmo]] and given life by [[The Party of Heroes]]. Gave his life to save [[The Made]].
-created: 2026-12-18T17:10:25.074Z
-modified: 2026-12-23T12:02:18.468Z
+created: 2026-12-24T08:09:14.156Z
+modified: 2026-12-24T08:11:03.956Z
 ---
 
 > [!infobox]
 > # Robo-Brocc
-> ![[z_assets/images/Robo-Brocc-20241202122439630.webp|Robo-Brocc-20241202122439630.webp]]
+> ![[z_assets/images/Robo-Brocc/Robo-Brocc-20241202122439630.webp|Robo-Brocc-20241202122439630.webp]]
 > ###### Basic Information
 > Type | Stat |
 > ---|---|
@@ -49,3 +49,9 @@ A brief description
 | ------------------------------------------------------------------ | ------------------------------------------------------- |
 | [[The World/Factions/The Made.md\|The Made]]                       | A former ruling faction of [[The Shades]], now defunct. |
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands.                 |
+
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Robo-Brocc/Robo-Brocc-20240829183622990.webp]]
+> ![[z_assets/images/Robo-Brocc/Robo-Brocc-20241202122439630.webp]]

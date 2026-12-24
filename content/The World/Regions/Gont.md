@@ -2,13 +2,13 @@
 publish: true
 description: An island south of the main continent of [[The Black Lands]].
 created: 2026-12-12T19:34:36.784Z
-modified: 2026-12-24T07:16:43.781Z
+modified: 2026-12-24T08:12:09.249Z
 ---
 
 
 > [!infobox]
 > # Gont
-> ![[z_assets/images/Gont-20260201162652247.webp|Gont-20260201162652247.webp]]
+> ![[z_assets/images/Gont/Gont-20260201162652247.webp|Gont-20260201162652247.webp]]
 > ###### Geography
 > Type |  Stat |
 > ---|---|
@@ -48,3 +48,7 @@ Basic overview
 |Name|Description|
 |---|---|
 |[[The World/Factions/Wayward Sons of Serret\|Wayward Sons of Serret]]|Rebels fighting back against the [[Kingdom of Norholt\|Kingdom of Norholt]].|
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Gont/Gont-20260201162652247.webp]]

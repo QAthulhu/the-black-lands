@@ -4,12 +4,12 @@ aliases:
   - None
 description: Short goblin Rune Knight
 created: 2026-07-12T15:47:13.051Z
-modified: 2026-12-23T12:02:18.421Z
+modified: 2026-12-24T07:53:52.987Z
 ---
 
 > [!infobox]
 > # Igvar
-> ![[z_assets/images/Igvar-20240829205837201.webp|Igvar-20240829205837201.webp]]
+> ![[z_assets/images/Igvar/Igvar-20240829205837201.webp|Igvar-20240829205837201.webp]]
 > 
 > ### Overview
 > **Player:** Toplis  
@@ -93,6 +93,9 @@ A brief description
 | [[The World/Factions/The Stone Foot Clan.md\|The Stone Foot Clan]] | A goblin tribe that lives in the mountain caverns of Faerun.                        |
 
 
-# Images
->![[z_assets/images/Igvar-20250908235233011.webp|400]]
->Full body
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Igvar/Igvar-20240829205837201.webp]]
+> ![[z_assets/images/Igvar/Igvar-20250908235233011.webp]]
+

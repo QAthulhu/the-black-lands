@@ -2,12 +2,12 @@
 publish: true
 description: A cleric who must learn to control the power bestowed upon her by her divine lineage.
 created: 2026-12-18T17:10:25.021Z
-modified: 2026-12-23T12:02:18.457Z
+modified: 2026-12-24T08:12:09.326Z
 ---
 
 > [!infobox]
 > # Omisha
-> ![[z_assets/images/Omisha-20240829043457794.webp|Omisha-20240829043457794.webp]]
+> ![[z_assets/images/Omisha/Omisha-20240829043457794.webp|Omisha-20240829043457794.webp]]
 > ###### Basic Information
 > Type | Stat |
 > ---|---|
@@ -35,3 +35,8 @@ A brief description
 | Name                                                               | Description                             |
 | ------------------------------------------------------------------ | --------------------------------------- |
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
+
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Omisha/Omisha-20240829043457794.webp]]

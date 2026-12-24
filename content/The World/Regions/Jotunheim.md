@@ -2,7 +2,7 @@
 publish: true
 description: The afterlife of the giants.
 created: 2026-12-12T19:34:36.787Z
-modified: 2026-12-24T07:16:43.785Z
+modified: 2026-12-24T08:12:09.251Z
 ---
 
 
@@ -33,5 +33,9 @@ Basic overview
 
 
 # Images
->![[z_assets/images/Jotunheim-20251023233123420.webp|400]]
+>![[z_assets/images/Jotunheim/Jotunheim-20251023233123420.webp|400]]
 >A constellation of [[Mikkelangrimo]] and Igvar's friends
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Jotunheim/Jotunheim-20251023233123420.webp]]

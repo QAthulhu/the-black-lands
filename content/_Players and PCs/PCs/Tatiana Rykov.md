@@ -4,7 +4,7 @@ aliases:
   - 
 description: A young bodyguard and close friend of [[Helga Rykov]].
 created: 2026-11-25T18:18:16.394Z
-modified: 2026-12-23T12:02:18.478Z
+modified: 2026-12-24T08:02:23.259Z
 ---
 
 
@@ -54,11 +54,5 @@ A brief description
 
 
 # Gallery
-```ad-gallery
-```img-gallery  
-path: z_assets/images/Tatiana Rykov    
-type: vertical  
-columns: 3
-gutter: 8
-radius: 6
-```
+> [!gallery|3]
+> ![[z_assets/images/Tatiana Rykov/IMG-Tatiana Rykov-20261126021813736.webp]]

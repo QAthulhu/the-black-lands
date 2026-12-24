@@ -2,13 +2,13 @@
 publish: true
 description: A traveling author on the search for the Purple Lights
 created: 2025-09-01T13:00:41.123Z
-modified: 2026-12-23T12:02:18.399Z
+modified: 2026-12-24T08:12:09.314Z
 ---
 
 
 > [!infobox]
 > # Copernicus
-> ![[z_assets/images/Copernicus-20250901205842831.webp|Copernicus-20250901205842831.webp]]
+> ![[z_assets/images/Copernicus/Copernicus-20250901205842831.webp|Copernicus-20250901205842831.webp]]
 > ###### Basic Information
 > Type | Stat |
 > ---|---|
@@ -35,3 +35,8 @@ A brief description
 | Name                                                               | Description                             |
 | ------------------------------------------------------------------ | --------------------------------------- |
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
+
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Copernicus/Copernicus-20250901205842831.webp]]

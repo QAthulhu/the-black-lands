@@ -2,12 +2,12 @@
 publish: true
 description: A dragonborn cleric that saved the world.
 created: 2026-12-18T17:10:25.466Z
-modified: 2026-12-23T12:02:18.475Z
+modified: 2026-12-24T08:12:09.316Z
 ---
 
 > [!infobox]
 > # Seven Solemn Sun Fells The Mountain
-> ![[z_assets/images/Seven Solemn Sun Fells The Mountain-20240828000634932.webp]]
+> ![[z_assets/images/Seven Solemn Sun Fells The Mountain/Seven Solemn Sun Fells The Mountain-20240828000634932.webp]]
 > ###### Basic Information
 > Type | Stat |
 > ---|---|
@@ -30,3 +30,8 @@ A brief description
 | ------------------------------------------------------------------ | --------------------------------------------------- |
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands.             |
 | [[The World/Factions/The Stormkeepers.md\|The Stormkeepers]]       | Holy order of priests and clerics that worship Kord |
+
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Seven Solemn Sun Fells The Mountain/Seven Solemn Sun Fells The Mountain-20240828000634932.webp]]

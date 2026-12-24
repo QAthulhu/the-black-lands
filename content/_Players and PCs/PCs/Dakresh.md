@@ -5,13 +5,13 @@ aliases:
 description: |
   A former dockhand that made a deal with an entity of the depths.
 created: 2026-07-28T15:51:25.777Z
-modified: 2026-12-23T12:02:18.401Z
+modified: 2026-12-24T08:12:09.324Z
 ---
 
 
 > [!infobox]
 > # Dakresh
-> ![[z_assets/images/Dakresh-20260520001249139.webp|Dakresh-20260520001249139.webp]]
+> ![[z_assets/images/Dakresh/Dakresh-20260520001249139.webp|Dakresh-20260520001249139.webp]]
 > 
 > ### Overview
 > **Player:** Pando  
@@ -53,3 +53,8 @@ A brief description
 # Factions
 | Name | Description |
 | ---- | ----------- |
+
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Dakresh/Dakresh-20260520001249139.webp]]

@@ -2,13 +2,13 @@
 publish: true
 description: A continent in the north.
 created: 2026-12-12T19:34:36.807Z
-modified: 2026-12-24T07:16:43.806Z
+modified: 2026-12-24T08:12:09.248Z
 ---
 
 
 > [!infobox]
 > # The Northern Hold
-> ![[z_assets/images/The Northern Hold-20250226042639092.webp|The Northern Hold-20250226042639092.webp]]
+> ![[z_assets/images/The Northern Hold/The Northern Hold-20250226042639092.webp|The Northern Hold-20250226042639092.webp]]
 > ###### Geography
 > Type |  Stat |
 > ---|---|
@@ -40,5 +40,9 @@ Basic overview
 
 
 # Images
-> ![[z_assets/images/The Northern Hold-20250226042639092.webp]]
+> ![[z_assets/images/The Northern Hold/The Northern Hold-20250226042639092.webp]]
 > Full map
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/The Northern Hold/The Northern Hold-20250226042639092.webp]]

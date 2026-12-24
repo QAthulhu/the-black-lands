@@ -4,12 +4,12 @@ aliases:
   - 
 description: Half-Elf druid on a search to find her destiny.
 created: 2026-12-18T17:10:23.942Z
-modified: 2026-12-23T12:02:18.416Z
+modified: 2026-12-24T08:12:09.313Z
 ---
 
 > [!infobox]
 > # Hana of the Hidden Valley
-> ![[z_assets/images/Hana of the Hidden Valley-20251024025454496.webp|Hana of the Hidden Valley-20251024025454496.webp]]
+> ![[z_assets/images/Hana of the Hidden Valley/Hana of the Hidden Valley-20251024025454496.webp|Hana of the Hidden Valley-20251024025454496.webp]]
 > 
 > ### Overview
 > **Player:** Mia  
@@ -62,3 +62,8 @@ A brief description
 | Name                                                               | Description                             |
 | ------------------------------------------------------------------ | --------------------------------------- |
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
+
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Hana of the Hidden Valley/Hana of the Hidden Valley-20251024025454496.webp]]

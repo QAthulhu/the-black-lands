@@ -2,7 +2,7 @@
 publish: true
 description: A goblin tribe that lives in the mountain caverns of Faerun.
 created: 2024-08-27T18:39:10.148Z
-modified: 2026-12-24T07:12:12.501Z
+modified: 2026-12-24T08:12:09.306Z
 ---
 
 # Overview
@@ -14,4 +14,8 @@ A small goblin tribe that lives in the mountain caverns of Faerun. Their territo
 | [[The World/NPCs/Gorbosh.md\|Gorbosh]]   | The boss of [[The Stone Foot Clan]] |
 | [[_Players and PCs/PCs/Igvar.md\|Igvar]] | Short goblin Rune Knight            |
 
-![[z_assets/images/The Stone Foot Clan-20240827014042095.webp]]
+![[z_assets/images/The Stone Foot Clan/The Stone Foot Clan-20240827014042095.webp]]
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/The Stone Foot Clan/The Stone Foot Clan-20240827014042095.webp]]

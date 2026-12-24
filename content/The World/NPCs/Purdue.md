@@ -4,7 +4,7 @@ aliases:
   - King Purdue
 description: The King of the [[Enchanted Kingdom]], who first served [[Ambrose|King Ambrose]] as his chief advisor.
 created: 2026-12-23T10:18:38.789Z
-modified: 2026-12-23T10:18:38.790Z
+modified: 2026-12-24T08:02:23.242Z
 ---
 
 > [!infobox]
@@ -51,11 +51,4 @@ Once the chief advisor to [[Ambrose|King Ambrose]], Purdue pushed the king to ma
 
 
 # Gallery
-```ad-gallery
-```img-gallery  
-path: z_assets/images/Purdue  
-type: vertical  
-columns: 3
-gutter: 8
-radius: 6
-```
+> [!gallery|3]

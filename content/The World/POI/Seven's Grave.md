@@ -2,12 +2,12 @@
 publish: true
 description: The grave of the hero, [[Seven Solemn Sun Fells The Mountain]]
 created: 2024-08-28T14:59:10.999Z
-modified: 2026-12-24T07:19:41.235Z
+modified: 2026-12-24T08:12:09.300Z
 ---
 
 > [!infobox]
 > # Seven's Grave
-> ![[z_assets/images/Seven's Grave-20240828225538071.webp|Seven's Grave-20240828225538071.webp]]
+> ![[z_assets/images/Seven's Grave/Seven's Grave-20240828225538071.webp|Seven's Grave-20240828225538071.webp]]
 > ###### Geography
 > Type |  Stat |
 > ---|---|
@@ -16,3 +16,7 @@ modified: 2026-12-24T07:19:41.235Z
 
 # Description
 The grave of the hero, [[Seven Solemn Sun Fells The Mountain]]
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Seven's Grave/Seven's Grave-20240828225538071.webp]]

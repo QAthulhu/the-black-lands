@@ -4,7 +4,7 @@ aliases:
   - 
 description: Veteran warrior of the [[Ironhoof]] getting ready for retirement.
 created: 2026-11-25T17:23:28.431Z
-modified: 2026-12-23T12:02:18.485Z
+modified: 2026-12-24T08:02:23.263Z
 ---
 
 
@@ -54,11 +54,5 @@ A brief description
 
 
 # Gallery
-```ad-gallery
-```img-gallery  
-path: z_assets/images/Volgin Rykov    
-type: vertical  
-columns: 3
-gutter: 8
-radius: 6
-```
+> [!gallery|3]
+> ![[z_assets/images/Volgin Rykov/IMG-Volgin Rykov-20261126012159801.webp]]

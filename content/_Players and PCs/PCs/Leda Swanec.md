@@ -4,7 +4,7 @@ aliases:
   - Dada
 description: Life domain cleric of [[Lliira]] struggling with matters of the heart.
 created: 2026-06-30T16:53:33.186Z
-modified: 2026-12-23T12:02:18.450Z
+modified: 2026-12-24T08:00:16.881Z
 ---
 
 > [!infobox]
@@ -74,11 +74,9 @@ A brief description
 | ------------------------------------------------------------------ | --------------------------------------- |
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
 
+
 # Gallery
-```img-gallery  
-path: z_assets/images/Leda Swanec  
-type: horizontal  
-columns: 3
-gutter: 8  
-radius: 6  
-```
+> [!gallery|3]
+> ![[z_assets/images/Leda Swanec/IMG-Leda Swanec-20260630002436477.webp]]
+> ![[z_assets/images/Leda Swanec/Leda Swanec-20240828041302506.webp]]
+> ![[z_assets/images/Leda Swanec/Leda Swanec-20250309151546825.webp|Human Leda]]

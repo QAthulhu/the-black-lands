@@ -5,12 +5,12 @@ aliases:
   - Swagbottom
 description: A former fisherman on the search for an actual job to pay bills.
 created: 2026-12-18T17:10:23.190Z
-modified: 2026-12-23T12:02:18.389Z
+modified: 2026-12-24T08:12:09.325Z
 ---
 
 > [!infobox]
 > # Barney Soggybottom
-> ![[z_assets/images/Barney Soggybottom-20250616231730052.webp|Barney Soggybottom-20250616231730052.webp]]
+> ![[z_assets/images/Barney Soggybottom/Barney Soggybottom-20250616231730052.webp|Barney Soggybottom-20250616231730052.webp]]
 > 
 > ### Overview
 > **Player:** Mia  
@@ -53,3 +53,8 @@ A brief description
 | Name                                                                 | Description                              |
 | -------------------------------------------------------------------- | ---------------------------------------- |
 | [[The World/Factions/Mithril Stronghearts.md\|Mithril Stronghearts]] | The official grudgby team of [[Port 7]]. |
+
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Barney Soggybottom/Barney Soggybottom-20250616231730052.webp]]

@@ -2,12 +2,12 @@
 publish: true
 description: Way of Shadow monk who will protect cousin at all costs
 created: 2026-12-18T17:10:24.279Z
-modified: 2026-12-23T12:02:18.423Z
+modified: 2026-12-24T08:12:09.321Z
 ---
 
 > [!infobox]
 > # Jace of the Hidden Valley
-> ![[z_assets/images/Jace of the Hidden Valley-20240828192101469.webp]]
+> ![[z_assets/images/Jace of the Hidden Valley/Jace of the Hidden Valley-20240828192101469.webp]]
 > ###### Basic Information
 > Type | Stat |
 > ---|---|
@@ -49,3 +49,8 @@ modified: 2026-12-23T12:02:18.423Z
 | Name                                                               | Description                             |
 | ------------------------------------------------------------------ | --------------------------------------- |
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
+
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Jace of the Hidden Valley/Jace of the Hidden Valley-20240828192101469.webp]]

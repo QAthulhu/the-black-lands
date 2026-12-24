@@ -2,12 +2,12 @@
 publish: true
 description: The official grudgby team of [[Port 7]].
 created: 2025-06-30T08:05:59.694Z
-modified: 2026-12-24T07:12:12.330Z
+modified: 2026-12-24T08:12:09.303Z
 ---
 
 > [!infobox]
 > # Mithril Stronghearts
-> ![[z_assets/images/Mithril Stronghearts-20250617012133100.webp|Mithril Stronghearts-20250617012133100.webp]]
+> ![[z_assets/images/Mithril Stronghearts/Mithril Stronghearts-20250617012133100.webp|Mithril Stronghearts-20250617012133100.webp]]
 > ###### What Team? Strong Hearts!
 >  |   |
 > ---|---|
@@ -29,5 +29,10 @@ Full description
 
 
 # Images
->![[z_assets/images/Mithril Stronghearts-20250630160530209.webp|400]]
+>![[z_assets/images/Mithril Stronghearts/Mithril Stronghearts-20250630160530209.webp|400]]
 >Photo of the Mithril Stronghearts in the [[Hall of Heroes]]
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Mithril Stronghearts/Mithril Stronghearts-20250617012133100.webp]]
+> ![[z_assets/images/Mithril Stronghearts/Mithril Stronghearts-20250630160530209.webp]]

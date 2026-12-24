@@ -2,13 +2,13 @@
 publish: true
 description: The seat of power in the [[Enchanted Kingdom]] and home of King [[Henry Velmont]]
 created: 2025-03-20T16:09:28.666Z
-modified: 2026-12-24T07:19:41.271Z
+modified: 2026-12-24T08:12:09.302Z
 ---
 
 
 > [!infobox]
 > # Velmont Keep
-> ![[z_assets/images/Velmont Keep-20250128020158485.webp|Velmont Keep-20250128020158485.webp]]
+> ![[z_assets/images/Velmont Keep/Velmont Keep-20250128020158485.webp|Velmont Keep-20250128020158485.webp]]
 > ###### Geography
 > Type |  Stat |
 > ---|---|
@@ -44,4 +44,9 @@ The seat of power in the [[Enchanted Kingdom]] and home of King [[Henry Velmont]
 |[[The World/NPCs/Mirenna Ashenford\|Mirenna Ashenford]]|Troupe Handler of the performer [[Lyra Ashford\|Lyra Ashford]] and former lover of [[King Henry Velmont\|King Henry Velmont]]|Troupe Handler|[[The World/Settlements/Enchanted Kingdom\|Enchanted Kingdom]]|[[The World/POI/Velmont Keep\|Velmont Keep]]|
 
 # Map
-![[z_assets/images/Velmont Keep-20250128013307429.webp]]
+![[z_assets/images/Velmont Keep/Velmont Keep-20250128013307429.webp]]
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Velmont Keep/Velmont Keep-20250128013307429.webp]]
+> ![[z_assets/images/Velmont Keep/Velmont Keep-20250128020158485.webp]]

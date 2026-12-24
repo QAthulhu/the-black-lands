@@ -2,7 +2,7 @@
 publish: true
 description: An information brokerage under the guise of a courier service.
 created: 2026-11-24T15:27:17.936Z
-modified: 2026-12-24T07:12:12.550Z
+modified: 2026-12-24T08:02:23.225Z
 ---
 
 > [!infobox]
@@ -36,11 +36,5 @@ Full description
 | [[The World/Regions/Faerûn.md\|Faerûn]] | The continent of [[Faerûn]], with strong ties to the fey. |
 
 # Gallery
-```ad-gallery
-```img-gallery  
-path: z_assets/images/Woo Clan  
-type: vertical  
-columns: 3
-gutter: 8
-radius: 6
-```
+> [!gallery|3]
+> ![[z_assets/images/Woo Clan/IMG-Woo Clan-20261124232707899.webp]]

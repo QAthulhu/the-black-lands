@@ -4,7 +4,7 @@ aliases:
   - 
 description: Anger Management sponsor of [[Vladmir Rykov]] and bodyguard of [[Helga Rykov]].
 created: 2026-11-25T18:00:23.515Z
-modified: 2026-12-23T12:02:18.473Z
+modified: 2026-12-24T08:02:23.256Z
 ---
 
 > [!infobox]
@@ -53,11 +53,5 @@ A brief description
 
 
 # Gallery
-```ad-gallery
-```img-gallery  
-path: z_assets/images/NPC 20261126015840    
-type: vertical  
-columns: 3
-gutter: 8
-radius: 6
-```
+> [!gallery|3]
+> ![[z_assets/images/Sergey Rykov/IMG-Sergey Rykov-20261126015933751.webp]]

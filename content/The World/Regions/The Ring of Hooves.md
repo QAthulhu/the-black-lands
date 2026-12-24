@@ -52,7 +52,7 @@ Basic overview
 # Factions
 |Name|Description|
 |---|---|
+|[[The World/Factions/Shadowhoof\|Shadowhoof]]|The Temnikov clan, merchants that hold the outermost ring.|
 |[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
 |[[The World/Factions/Spirithoof\|Spirithoof]]|The Nazarov clan, lorekeepers and farmers in the second ring.|
-|[[The World/Factions/Shadowhoof\|Shadowhoof]]|The Temnikov clan, merchants that hold the outermost ring.|
 |[[The World/Factions/Windhoof\|Windhoof]]|The Skorinov clan, messengers that hold the third ring.|

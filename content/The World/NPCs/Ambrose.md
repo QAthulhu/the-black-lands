@@ -4,7 +4,7 @@ aliases:
   - King Ambrose
 description: The good and beloved King of the [[Enchanted Kingdom]].
 created: 2026-12-23T10:18:38.786Z
-modified: 2026-12-23T10:18:38.788Z
+modified: 2026-12-24T08:02:23.228Z
 ---
 
 > [!infobox]
@@ -51,11 +51,4 @@ A good and loving king, beloved by the people of the [[Enchanted Kingdom]]. Unde
 
 
 # Gallery
-```ad-gallery
-```img-gallery  
-path: z_assets/images/Ambrose  
-type: vertical  
-columns: 3
-gutter: 8
-radius: 6
-```
+> [!gallery|3]

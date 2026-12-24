@@ -5,13 +5,13 @@ aliases:
 description: |
   A member of the [[Windhoof Clan]] on a mission across [[Faerûn]].
 created: 2026-12-12T18:55:29.441Z
-modified: 2026-12-12T18:55:29.441Z
+modified: 2026-12-24T08:12:09.312Z
 ---
 
 
 > [!infobox]
 > # Yuri Skorinov
-> ![[z_assets/images/Yuri Skorinov-20260520002346978.webp|Yuri Skorinov-20260520002346978.webp]]
+> ![[z_assets/images/Yuri Skorinov/Yuri Skorinov-20260520002346978.webp|Yuri Skorinov-20260520002346978.webp]]
 > 
 > ### Overview
 > **Player:** Thorr  
@@ -56,3 +56,8 @@ A brief description
 | Name                                         | Description                                             |
 | -------------------------------------------- | ------------------------------------------------------- |
 | [[The World/Factions/Windhoof.md\|Windhoof]] | The Skorinov clan, messengers that hold the third ring. |
+
+
+# Gallery
+> [!gallery|3]
+> ![[z_assets/images/Yuri Skorinov/Yuri Skorinov-20260520002346978.webp]]
