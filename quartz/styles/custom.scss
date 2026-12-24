@@ -363,6 +363,16 @@ footer {
   }
 }
 
+// Videos (a tall phone-shaped clip would otherwise play taller than the screen)
+.center video {
+  display: block;
+  max-width: 100%;
+  max-height: 75vh;
+  margin: 1rem auto;
+  border-radius: 6px;
+  background: #000;
+}
+
 // Left sidebar on desktop: the table of contents always shows in full (it only scrolls
 // when it would take more than 60% of the sidebar), and the backlinks take all the space left.
 @media all and (min-width: 801px) {
