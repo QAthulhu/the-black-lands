@@ -2,7 +2,7 @@
 publish: true
 title: Dai Lo
 created: 2026-12-18T21:01:36.240Z
-modified: 2026-12-23T12:01:12.884Z
+modified: 2026-12-24T18:16:54.448Z
 ---
 
 
@@ -14,7 +14,7 @@ modified: 2026-12-23T12:01:12.884Z
 > Category |  | 
 > Event Date |  |
 > Location |  |
-> Participants | [[The World/Factions/Woo Clan.md|Woo Clan]] |
+> Related | [[The World/Factions/Woo Clan.md|Woo Clan]] |
 
 # Overview 
 The Dai Lo is the leader of the [[Woo Clan]] and therefore has great influence over [[Faerûn]]

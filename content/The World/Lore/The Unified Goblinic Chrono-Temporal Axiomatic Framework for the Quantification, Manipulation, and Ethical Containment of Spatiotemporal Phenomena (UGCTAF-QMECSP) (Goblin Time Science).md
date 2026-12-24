@@ -2,7 +2,7 @@
 publish: true
 title: Trans-Temporal Goblinic Causal Mechanics and Chrono-Spatiotemporal Event Determinism
 created: 2026-12-18T21:01:37.947Z
-modified: 2026-12-23T12:01:12.932Z
+modified: 2026-12-24T18:16:30.073Z
 ---
 
 
@@ -14,7 +14,7 @@ modified: 2026-12-23T12:01:12.932Z
 > Category |  | 
 > Event Date |  |
 > Location |  |
-> Participants | Goblins |
+> Related | Goblins |
 
 # Overview 
 _“Goblins not make time travel. Time make goblins travel. Also rats.”_ – **Vortiggan the Lost**

@@ -2,7 +2,7 @@
 publish: true
 title: Rock, Rock, and Rock
 created: 2026-12-18T21:01:37.528Z
-modified: 2026-12-23T12:01:12.916Z
+modified: 2026-12-24T18:16:31.532Z
 ---
 
 
@@ -14,7 +14,7 @@ modified: 2026-12-23T12:01:12.916Z
 > Category |  | 
 > Event Date |  |
 > Location |  |
-> Participants | Goblins |
+> Related | Goblins |
 
 # Overview 
 Goblins aren’t known for their creativity when naming things, which is why their most beloved game is simply called **“Rock, Rock, and Rock.”** It’s a game of skill, deception, and, of course, rocks.

@@ -2,7 +2,7 @@
 publish: true
 title: Blood War
 created: 2026-12-18T21:01:36.223Z
-modified: 2026-12-23T12:01:12.882Z
+modified: 2026-12-24T18:16:31.487Z
 ---
 
 
@@ -14,7 +14,7 @@ modified: 2026-12-23T12:01:12.882Z
 > Category |  | 
 > Event Date |  |
 > Location | [[The World/Regions/Stygia.md|Stygia]] |
-> Participants | [[The Devil Princess|The Devil Princess]],Devils,Demons |
+> Related | [[The Devil Princess|The Devil Princess]],Devils,Demons |
 
 # Overview 
 An eternal war in [[Hell]] where devils and demons fight for control. The first four planes are ruled by devils and the last four planes are ruled by demons. The main battle ground is the fifth and middle plane [[Stygia]].

@@ -3,7 +3,7 @@ publish: true
 title: Sunmaize
 description: A special corn native to the [[Enchanted Kingdom]] that glows in the sun.
 created: 2026-12-23T10:18:49.617Z
-modified: 2026-12-23T10:18:49.619Z
+modified: 2026-12-24T18:00:45.019Z
 ---
 
 
@@ -15,7 +15,7 @@ modified: 2026-12-23T10:18:49.619Z
 > Category |  | 
 > Event Date |  |
 > Location | [[The World/Settlements/Enchanted Kingdom.md|Enchanted Kingdom]] |
-> Participants | [[The World/NPCs/Purdue.md|Purdue]] |
+> Related | [[The World/NPCs/Purdue.md|Purdue]] |
 
 # Overview
 A special corn native to the [[Enchanted Kingdom]]. Its stalks glow in the sun, and whole fields of it shine gold in the morning light. For the people of the kingdom it is the pride of the land.

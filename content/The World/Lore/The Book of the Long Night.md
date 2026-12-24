@@ -3,7 +3,7 @@ publish: true
 title: The Book of the Long Night
 description: A scripture of Lathander for those who keep faith while darkness covers the land.
 created: 2026-12-23T10:18:38.805Z
-modified: 2026-12-23T10:32:23.151Z
+modified: 2026-12-24T18:00:45.017Z
 ---
 
 
@@ -35,7 +35,8 @@ A cracked window still lets in the sun.
 Every night ends. Every single one.
 
 # Associated Lore
-| Name                                                               | Type | Description                                       |
-| ------------------------------------------------------------------ | ---- | ------------------------------------------------- |
-| [[The World/Factions/Clergy of Lathander.md\|Clergy of Lathander]] | \-   | The clergy of Lathander in [[Enchanted Kingdom]]. |
+| Name                                                                     | Type | Description                                                       |
+| ------------------------------------------------------------------------ | ---- | ----------------------------------------------------------------- |
+| [[The World/Factions/Clergy of Lathander.md\|Clergy of Lathander]]       | \-   | The clergy of Lathander in [[Enchanted Kingdom]].                 |
+| [[The World/Factions/Daughters of Lethander.md\|Daughters of Lethander]] | \-   | Worshippers of the sun god [[Lethander]] and rulers of [[Port 8]] |
 

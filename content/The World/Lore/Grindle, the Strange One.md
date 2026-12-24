@@ -2,7 +2,7 @@
 publish: true
 title: Grindle, the Strange One
 created: 2026-12-18T21:01:36.252Z
-modified: 2026-12-23T12:01:12.887Z
+modified: 2026-12-24T18:16:54.445Z
 ---
 
 
@@ -14,7 +14,7 @@ modified: 2026-12-23T12:01:12.887Z
 > Category |  | 
 > Event Date |  |
 > Location |  |
-> Participants | [[The World/Lore/Grindle, the Strange One.md|Grindle, the Strange One]] |
+> Related | [[The World/Lore/Grindle, the Strange One.md|Grindle, the Strange One]] |
 
 # Overview 
 Grindle the Strange One 

@@ -2,7 +2,7 @@
 publish: true
 title: Primordial Crystals
 created: 2026-12-18T21:01:37.171Z
-modified: 2026-12-23T12:01:12.909Z
+modified: 2026-12-24T18:00:44.938Z
 ---
 
 
@@ -14,7 +14,7 @@ modified: 2026-12-23T12:01:12.909Z
 > Category |  | 
 > Event Date |  |
 > Location |  |
-> Participants | [[The World/NPCs/The Void.md|The Void]] |
+> Related | [[The World/NPCs/The Void.md|The Void]] |
 
 # Overview 
 Three crystals used to seal away [[The Void]]
@@ -26,5 +26,6 @@ Three crystals used to seal away [[The Void]]
 Mention **scholars, theorists, rulers, or key individuals** involved. 
 
 # Associated Works 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
+| Name                                     | Type           | Description                                                                         |
+| ---------------------------------------- | -------------- | ----------------------------------------------------------------------------------- |
+| [[The World/NPCs/The Void.md\|The Void]] | Primordial God | Perfect Emptiness. The endless, hungry nothingness that exists outside of creation. |

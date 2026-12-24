@@ -2,7 +2,7 @@
 publish: true
 title: Heart of Faerun
 created: 2026-12-18T21:01:36.619Z
-modified: 2026-12-23T12:01:12.896Z
+modified: 2026-12-24T18:16:54.460Z
 ---
 
 
@@ -14,7 +14,7 @@ modified: 2026-12-23T12:01:12.896Z
 > Category |  | 
 > Event Date |  |
 > Location |  |
-> Participants | [[_Players and PCs/PCs/Helga Rykov.md|Helga Rykov]] |
+> Related | [[_Players and PCs/PCs/Helga Rykov.md|Helga Rykov]] |
 
 # Overview 
 The magical Heart of Faerun beating within the chest of [[Helga Rykov]]

@@ -2,7 +2,7 @@
 publish: true
 title: Maiden's Ball
 created: 2026-12-18T21:01:36.629Z
-modified: 2026-12-23T12:01:12.900Z
+modified: 2026-12-24T18:16:30.987Z
 ---
 
 
@@ -14,7 +14,7 @@ modified: 2026-12-23T12:01:12.900Z
 > Category |  | 
 > Event Date |  |
 > Location | [[The World/Regions/The Black Lands.md|The Black Lands]] |
-> Participants | [[The World/Settlements/Port 7.md|Port 7]] |
+> Related | [[The World/Settlements/Port 7.md|Port 7]] |
 
 # Overview 
 
@@ -31,5 +31,6 @@ Describe **rituals, celebrations, or religious practices**.
 Mention **scholars, theorists, rulers, or key individuals** involved. 
 
 # Associated Works 
-| Name | Type | Description |
-| ---- | ---- | ----------- |
+| Name                                        | Type | Description                                                                      |
+| ------------------------------------------- | ---- | -------------------------------------------------------------------------------- |
+| [[The World/Settlements/Port 7.md\|Port 7]] | City | A small town in The Black Lands where [[The Party of Heroes]] are headquartered. |

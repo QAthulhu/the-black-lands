@@ -2,7 +2,7 @@
 publish: true
 title: Rigel Ahavok's Goodbye Letter
 created: 2026-12-18T21:01:37.271Z
-modified: 2026-12-23T12:01:12.913Z
+modified: 2026-12-24T18:00:44.982Z
 ---
 
 

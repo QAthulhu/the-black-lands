@@ -3,7 +3,7 @@ publish: true
 title: Grudgby
 description: A magic sport played in [[The Black Lands]].
 created: 2026-12-18T21:01:36.555Z
-modified: 2026-12-23T12:01:12.889Z
+modified: 2026-12-24T18:00:44.970Z
 ---
 
 
@@ -15,7 +15,7 @@ modified: 2026-12-23T12:01:12.889Z
 > Category |  | 
 > Event Date |  |
 > Location |  |
-> Participants |  |
+> Related |  |
 
 # Overview 
 Provide a brief overview of this knowledge, event, or festival—its **origin, significance, or impact**. 

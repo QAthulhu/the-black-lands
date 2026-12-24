@@ -2,7 +2,7 @@
 publish: true
 title: The Ballad of the Moon
 created: 2026-12-18T21:01:37.538Z
-modified: 2026-12-23T12:01:12.920Z
+modified: 2026-12-24T18:16:30.008Z
 ---
 
 
@@ -34,7 +34,7 @@ Include some content, lyrics, or excerpts from the book or song.
 # Associated Lore
 | Name                                               | Type    | Description                                                        |
 | -------------------------------------------------- | ------- | ------------------------------------------------------------------ |
-| [[The World/Lore/Moon Festival.md\|Moon Festival]] | culture | \-                                                                 |
+| [[The World/Lore/Moon Festival.md\|Moon Festival]] | Culture | \-                                                                 |
 | [[The World/Settlements/Tenerife.md\|Tenerife]]    | Kingdom | An independent city in [[The Black Lands]] that worships the moon. |
 | [[The World/NPCs/Tyche.md\|Tyche]]                 | God     | The God of Luck and ruler of [[Mischief]].                         |
 
