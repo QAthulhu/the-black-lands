@@ -2,7 +2,7 @@
 publish: true
 description: A region cloaked in perpetual night and ruled by the vampire lord [[Dong Yue]].
 created: 2026-12-12T19:34:36.778Z
-modified: 2026-12-24T07:16:43.774Z
+modified: 2026-12-24T18:00:44.309Z
 ---
 
 
@@ -49,3 +49,6 @@ Basic overview
 
 
 # Factions
+
+
+

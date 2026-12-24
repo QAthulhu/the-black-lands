@@ -2,7 +2,7 @@
 publish: true
 description: The eastern region of [[The Black Lands]].
 created: 2026-12-12T19:34:36.800Z
-modified: 2026-12-24T07:16:43.801Z
+modified: 2026-12-24T18:00:44.315Z
 ---
 
 
@@ -60,7 +60,9 @@ Basic overview
 # Factions
 |Name|Description|
 |---|---|
-|[[The World/Factions/Sandstone Sentinels\|Sandstone Sentinels]]|The town guard of [[Port 7\|Port 7]].|
 |[[The World/Factions/Mithril Stronghearts\|Mithril Stronghearts]]|The official grudgby team of [[Port 7\|Port 7]].|
+|[[The World/Factions/Sandstone Sentinels\|Sandstone Sentinels]]|The town guard of [[Port 7\|Port 7]].|
 |[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
 |[[The World/Factions/Titanium Tarrasques\|Titanium Tarrasques]]|The elite grudgby team of [[Port 6\|Port 6]].|
+
+

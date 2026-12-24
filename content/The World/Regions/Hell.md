@@ -2,7 +2,7 @@
 publish: true
 description: The Nine Hells, an outer plane where devils and demons reside.
 created: 2026-12-12T19:34:36.785Z
-modified: 2026-12-24T07:16:43.783Z
+modified: 2026-12-24T18:00:44.294Z
 ---
 
 
@@ -54,3 +54,5 @@ Dataview: No results to show for table query.
 |[[The World/Factions/Hell 43\|Hell 43]]|One of the ruling factions of [[The Shades\|The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets.|
 |[[The World/Factions/Takers Guild\|Takers Guild]]|A thieves guild that spans [[The Black Lands\|The Black Lands]].|
 |[[The World/Factions/The Nine Scars\|The Nine Scars]]|The nine lieutenants of [[forgotten-realms-loviatar\|Loviatar]]|
+
+

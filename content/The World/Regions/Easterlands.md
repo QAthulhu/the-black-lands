@@ -2,7 +2,7 @@
 publish: true
 description: East of [[Faerûn]]
 created: 2026-12-12T19:34:36.779Z
-modified: 2026-12-24T07:16:43.776Z
+modified: 2026-12-24T18:00:44.312Z
 ---
 
 
@@ -57,3 +57,5 @@ Basic overview
 |[[The World/Factions/Clergy of Lathander\|Clergy of Lathander]]|The clergy of Lathander in [[Enchanted Kingdom\|Enchanted Kingdom]].|
 |[[The World/Factions/The Masquerade Investigators\|The Masquerade Investigators]]|A group of adventures trying to solve the murder of [[King Henry Velmont\|King Henry Velmont]] during the Masquerade of Mysteries.|
 |[[The World/Factions/The Scidgiam Clan\|The Scidgiam Clan]]|The family that rules [[Astrazaelia\|Astrazaelia]].|
+
+

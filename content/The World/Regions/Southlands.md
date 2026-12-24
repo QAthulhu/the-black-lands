@@ -2,7 +2,7 @@
 publish: true
 description: South of [[Faerûn]].
 created: 2026-12-12T19:34:36.796Z
-modified: 2026-12-24T07:16:43.797Z
+modified: 2026-12-24T18:00:44.289Z
 ---
 
 
@@ -43,3 +43,6 @@ Basic overview
 
 
 # Factions
+
+
+

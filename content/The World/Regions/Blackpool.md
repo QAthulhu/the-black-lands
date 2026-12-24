@@ -2,7 +2,7 @@
 publish: true
 description: A small island off the coast of [[Gont]].
 created: 2026-12-12T19:34:36.774Z
-modified: 2026-12-24T07:16:43.767Z
+modified: 2026-12-24T18:00:44.300Z
 ---
 
 
@@ -43,3 +43,6 @@ Basic overview
 
 
 # Factions
+
+
+

@@ -2,7 +2,7 @@
 publish: true
 description: The second layer of [[Hell]].
 created: 2026-12-12T19:34:36.777Z
-modified: 2026-12-24T07:16:43.772Z
+modified: 2026-12-24T18:00:44.319Z
 ---
 
 
@@ -41,3 +41,5 @@ Basic overview
 |Name|Description|
 |---|---|
 |[[The World/Factions/Takers Guild\|Takers Guild]]|A thieves guild that spans [[The Black Lands\|The Black Lands]].|
+
+

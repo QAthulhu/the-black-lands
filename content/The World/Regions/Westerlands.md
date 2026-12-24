@@ -2,7 +2,7 @@
 publish: true
 description: West of [[Faerûn]]
 created: 2026-12-12T19:34:36.811Z
-modified: 2026-12-24T07:16:43.810Z
+modified: 2026-12-24T18:00:44.282Z
 ---
 
 
@@ -41,8 +41,8 @@ Basic overview
 |Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Bayun\|Bayun]]|Village|A small farming village that secretly hides the [[Woo Clan Archives\|Woo Clan Archives]].||-|
-|[[The World/Settlements/St. Joss\|St. Joss]]|City|A flourishing city of luxury run by the benevolent [[Grandpa Joe\|Consul Josiah]]|[[_Players and PCs/PCs/Grandpa Joe\|Consul Josiah]]|Republic|
 |[[The World/Settlements/Little Mash\|Little Mash]]|Village|A small farming village specialized in potatoes.|-|-|
+|[[The World/Settlements/St. Joss\|St. Joss]]|City|A flourishing city of luxury run by the benevolent [[Grandpa Joe\|Consul Josiah]]|[[_Players and PCs/PCs/Grandpa Joe\|Consul Josiah]]|Republic|
 |[[The World/Settlements/Virelya\|Virelya]]|City|A city once ruled by [[The Dusk Reavers\|The Dusk Reavers]] but has gained independence.|[[_Players and PCs/PCs/Valor Strongheart\|Blake Blackblade]]|-|
 # Points of Interest
 | Name                                                      | Description                                                                                                           | Type    |
@@ -58,5 +58,7 @@ Basic overview
 # Factions
 |Name|Description|
 |---|---|
-|[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
 |[[The World/Factions/The Brambleborn\|The Brambleborn]]|Underground [[Virelya\|Virelyan]] rebels fighting back against [[The Dusk Reavers\|Dusk Reaver]] occupation.|
+|[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
+
+
