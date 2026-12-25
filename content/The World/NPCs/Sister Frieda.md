@@ -2,7 +2,7 @@
 publish: true
 description: Member of the [[Daughters of Lethander]]
 created: 2024-12-02T06:13:19.595Z
-modified: 2026-12-24T18:00:44.551Z
+modified: 2026-12-25T13:10:50.734Z
 ---
 
 
@@ -30,9 +30,7 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Daughters of Lethander\|Daughters of Lethander]]|Worshippers of the sun god [[Lethander\|Lethander]] and rulers of [[Port 8\|Port 8]]|
-
+| Name                                                                     | Description                                                       |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------- |
+| [[The World/Factions/Daughters of Lethander.md\|Daughters of Lethander]] | Worshippers of the sun god [[Lethander]] and rulers of [[Port 8]] |
 

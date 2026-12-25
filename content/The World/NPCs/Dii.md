@@ -2,7 +2,7 @@
 publish: true
 description: Tattoo artist in [[Port 8]]
 created: 2025-04-09T18:16:34.450Z
-modified: 2026-12-24T18:00:44.522Z
+modified: 2026-12-25T13:05:46.667Z
 ---
 
 
@@ -28,7 +28,3 @@ Tattoo artist. Owns a pet pig named Chew
 
 # Involvement
 - Gave [[Helga Rykov]] a coiling grasp tattoo
-
-
-
-

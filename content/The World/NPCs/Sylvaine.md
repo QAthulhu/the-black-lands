@@ -2,7 +2,7 @@
 publish: true
 description: The goddess of forgotten nature and untamed beauty.
 created: 2026-02-03T15:41:44.236Z
-modified: 2026-12-24T18:01:28.287Z
+modified: 2026-12-25T13:05:46.848Z
 ---
 
 
@@ -32,7 +32,3 @@ Sylvaine is the deity of wild groves, of forgotten nature, and untamed beauty. S
 - [[Calidris]] and Sylvaine’s love was not one of grand celestial romance, but of stolen moments beneath these very groves. He, the wandering flame, always moving, never resting. She, the patient bloom, always guarding her keep for the right moment when her petals blossom.
 # Involvement
 - The deity's involvement in the plot
-
-
-
-

@@ -2,7 +2,7 @@
 publish: true
 description: Former grudgby player and assistant to Mayor [[Valor Strongheart]].
 created: 2025-06-16T17:37:32.179Z
-modified: 2026-12-24T18:00:44.643Z
+modified: 2026-12-25T13:10:50.764Z
 ---
 
 
@@ -31,11 +31,9 @@ A brief description
 - Outline of events involving this character
 
 # Factions
+| Name                                                               | Description                           |
+| ------------------------------------------------------------------ | ------------------------------------- |
+| [[The World/Factions/Titanium Tarrasques.md\|Titanium Tarrasques]] | The elite grudgby team of [[Port 6]]. |
 
-|File|Description|
-|---|---|
-|[[The World/Factions/Titanium Tarrasques\|Titanium Tarrasques]]|The elite grudgby team of [[Port 6\|Port 6]].|
 
 # Images
-
-

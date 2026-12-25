@@ -2,7 +2,7 @@
 publish: true
 description: Perfect Emptiness. The endless, hungry nothingness that exists outside of creation.
 created: 2026-02-03T14:20:11.120Z
-modified: 2026-12-24T18:01:28.277Z
+modified: 2026-12-25T13:05:46.855Z
 ---
 
 
@@ -51,7 +51,5 @@ The Void's physical manifestation is locked behind [[The Black Stair]]
 
 |Lore|Type|Description|
 |---|---|---|
-|[[The World/Lore/Primordial Crystals\|Primordial Crystals]]|Item|-|
-|[[The World/Lore/The Book of Ages\|The Book of Ages]]|Oral Tradition|The story detailing the creation of the world.|
-
-
+|[[The World/Lore/Primordial Crystals\|Primordial Crystals]]|Object|The three crystals used to seal away [[The Void\|The Void]].|
+|[[The World/Lore/The Book of Ages\|The Book of Ages]]|Story|The story detailing the creation of the world.|

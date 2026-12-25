@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-06-25T18:13:13.708Z
-modified: 2026-12-24T18:00:44.517Z
+modified: 2026-12-25T13:05:46.842Z
 ---
 
 
@@ -29,8 +29,4 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-
-
 # Images
-
-

@@ -2,7 +2,7 @@
 publish: true
 description: Member of [[The Grey Vicars]] specializing in information gathering.
 created: 2026-02-03T14:19:38.740Z
-modified: 2026-12-24T18:00:44.571Z
+modified: 2026-12-25T13:10:50.234Z
 ---
 
 
@@ -32,11 +32,9 @@ Bedlam Kane is an imposing figure, towering with a heavy-set frame and a distinc
 	- Questioned them on their motivations and actions regarding the dimensional activity that happens around them
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Grey Vicars\|The Grey Vicars]]|A mysterious order dedicated to preventing dimensional travelers.|
-
+| Name                                                       | Description                                                       |
+| ---------------------------------------------------------- | ----------------------------------------------------------------- |
+| [[The World/Factions/The Grey Vicars.md\|The Grey Vicars]] | A mysterious order dedicated to preventing dimensional travelers. |
 
 
 # Gallery

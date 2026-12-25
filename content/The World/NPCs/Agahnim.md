@@ -2,7 +2,7 @@
 publish: true
 description: A wizard on the search for [[The Sovereign]].
 created: 2026-03-04T17:21:54.417Z
-modified: 2026-12-24T18:00:44.429Z
+modified: 2026-12-25T13:05:46.612Z
 ---
 
 
@@ -31,8 +31,4 @@ A brief description
 - [[THABA - E01 - Riverbound- 03-16-25]]
 	- Hires adventurers to retrieve [[The Sovereign]] from [[Stygia]] in [[Hell]]
 
-
-
 # Images
-
-

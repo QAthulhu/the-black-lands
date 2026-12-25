@@ -4,7 +4,7 @@ aliases:
   - Thessie
 description: Sister of [[Leda Swanec]].
 created: 2026-02-03T15:57:47.248Z
-modified: 2026-12-24T18:00:44.660Z
+modified: 2026-12-25T13:05:46.858Z
 ---
 
 > [!infobox]
@@ -47,8 +47,4 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-
-
 # Images
-
-

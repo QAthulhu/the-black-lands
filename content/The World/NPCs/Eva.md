@@ -2,7 +2,7 @@
 publish: true
 description: A household construct by [[The Tinkers]] and the first to gain sentience.
 created: 2026-02-03T14:19:51.010Z
-modified: 2026-12-24T18:00:44.406Z
+modified: 2026-12-25T13:10:50.521Z
 ---
 
 
@@ -33,9 +33,7 @@ A brief description
 	- [[Eva]] was restrained and deactivated by [[The Tinkers]]
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Made\|The Made]]|A former ruling faction of [[The Shades\|The Shades]], now defunct.|
-
+| Name                                         | Description                                             |
+| -------------------------------------------- | ------------------------------------------------------- |
+| [[The World/Factions/The Made.md\|The Made]] | A former ruling faction of [[The Shades]], now defunct. |
 

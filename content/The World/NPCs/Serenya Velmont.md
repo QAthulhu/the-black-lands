@@ -2,7 +2,7 @@
 publish: true
 description: The beautiful princess of the [[Enchanted Kingdom]]
 created: 2025-01-27T17:49:15.743Z
-modified: 2026-12-24T18:00:44.737Z
+modified: 2026-12-25T13:05:46.825Z
 ---
 
 
@@ -28,10 +28,6 @@ A brief description
 
 # Involvement
 - Outline of events involving this character
-
-
-
-
 
 # Gallery
 > [!gallery|3]

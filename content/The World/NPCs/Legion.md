@@ -2,7 +2,7 @@
 publish: true
 description: A specialized unit of [[The Made]].
 created: 2026-07-12T15:47:13.016Z
-modified: 2026-12-24T18:00:44.595Z
+modified: 2026-12-25T13:10:28.837Z
 ---
 
 
@@ -36,10 +36,8 @@ A bronze construct in the shape of a human. Contains more programs in its platfo
 	- Reveals that [[The Made]] have disbanded as a faction because many constructs are leaving the city to live their own lives
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Council Dusk\|Council Dusk]]|The ruling body of [[The Shades\|The Shades]] composed of the leaders of the six major factions.|
-|[[The World/Factions/The Made\|The Made]]|A former ruling faction of [[The Shades\|The Shades]], now defunct.|
-
+| Name                                                 | Description                                                                          |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| [[The World/Factions/Council Dusk.md\|Council Dusk]] | The ruling body of [[The Shades]] composed of the leaders of the six major factions. |
+| [[The World/Factions/The Made.md\|The Made]]         | A former ruling faction of [[The Shades]], now defunct.                              |
 

@@ -4,7 +4,7 @@ aliases:
   - 
 description: The head distiller of the [[Virelya Distillery]] and secret leader of the [[Brambleborn]].
 created: 2026-07-02T18:09:29.364Z
-modified: 2026-12-24T18:00:44.489Z
+modified: 2026-12-25T13:10:50.712Z
 ---
 
 
@@ -48,14 +48,12 @@ A brief description
 - Outline of events involving this character
 
 # Factions
+| Name                                                       | Description                                                                                                  |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| [[The World/Factions/The Brambleborn.md\|The Brambleborn]] | Underground [[Virelya\|Virelyan]] rebels fighting back against [[The Dusk Reavers\|Dusk Reaver]] occupation. |
 
-|File|Description|
-|---|---|
-|[[The World/Factions/The Brambleborn\|The Brambleborn]]|Underground [[Virelya\|Virelyan]] rebels fighting back against [[The Dusk Reavers\|Dusk Reaver]] occupation.|
 
 # Images
-
-
 
 # Gallery
 > [!gallery|3]

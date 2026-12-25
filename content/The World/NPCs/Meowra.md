@@ -2,7 +2,7 @@
 publish: true
 description: A cleric at a temple in [[Port 7]]
 created: 2025-06-13T13:27:27.602Z
-modified: 2026-12-24T18:00:44.624Z
+modified: 2026-12-25T13:05:46.779Z
 ---
 
 
@@ -30,8 +30,4 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-
-
 # Images
-
-

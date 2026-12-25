@@ -2,7 +2,7 @@
 publish: true
 description: Troupe Handler of the performer [[Lyra Ashford]] and former lover of [[King Henry Velmont]]
 created: 2025-02-04T13:28:22.149Z
-modified: 2026-12-24T18:00:44.424Z
+modified: 2026-12-25T13:05:46.786Z
 ---
 
 
@@ -28,7 +28,3 @@ A brief description
 
 # Involvement
 - Outline of events involving this character
-
-
-
-

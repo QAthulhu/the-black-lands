@@ -2,7 +2,7 @@
 publish: true
 description: The president of [[The Tinkers]].
 created: 2026-07-12T15:47:13.000Z
-modified: 2026-12-24T18:00:44.418Z
+modified: 2026-12-25T13:10:50.545Z
 ---
 
 
@@ -37,10 +37,8 @@ A brief description
 	- Votes against joining forces with [[The Void]]
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Council Dusk\|Council Dusk]]|The ruling body of [[The Shades\|The Shades]] composed of the leaders of the six major factions.|
-|[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
-
+| Name                                                 | Description                                                                                     |
+| ---------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| [[The World/Factions/Council Dusk.md\|Council Dusk]] | The ruling body of [[The Shades]] composed of the leaders of the six major factions.            |
+| [[The World/Factions/The Tinkers.md\|The Tinkers]]   | One of the ruling factions of [[The Shades]], driving innovation and technological advancement. |
 

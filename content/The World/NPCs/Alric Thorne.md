@@ -2,7 +2,7 @@
 publish: true
 description: Nobleman and suitor of [[Serenya Velmont]].
 created: 2025-02-04T13:45:35.165Z
-modified: 2026-12-24T18:00:44.606Z
+modified: 2026-12-25T13:05:46.618Z
 ---
 
 
@@ -28,7 +28,3 @@ A brief description
 
 # Involvement
 - Outline of events involving this character
-
-
-
-

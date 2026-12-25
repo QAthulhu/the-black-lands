@@ -4,7 +4,7 @@ aliases:
   - 
 description: A Windhoof elder with kind, sad eyes. Speaks for his clan at the Herdcall.
 created: 2026-11-24T19:44:12.729Z
-modified: 2026-12-24T18:00:44.398Z
+modified: 2026-12-25T13:10:50.776Z
 ---
 
 > [!infobox]
@@ -46,11 +46,9 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Windhoof\|Windhoof]]|The Skorinov clan, messengers that hold the third ring.|
-
+| Name                                         | Description                                             |
+| -------------------------------------------- | ------------------------------------------------------- |
+| [[The World/Factions/Windhoof.md\|Windhoof]] | The Skorinov clan, messengers that hold the third ring. |
 
 
 # Gallery

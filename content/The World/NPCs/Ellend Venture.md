@@ -2,7 +2,7 @@
 publish: true
 description: Son of [[Ezekiel Venture]] and heir to [[House Venture]].
 created: 2026-02-03T14:20:11.132Z
-modified: 2026-12-24T18:00:44.481Z
+modified: 2026-12-25T13:10:50.500Z
 ---
 
 > [!infobox]
@@ -31,12 +31,10 @@ A brief description
 	- Attended the masquerade ball at [[House Venture Palace]]
 
 # Factions
+| Name                                                   | Description                                                                                                                      |
+| ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| [[The World/Factions/House Venture.md\|House Venture]] | One of the three ruling families of [[The Stalwarts]].                                                                           |
+| [[The World/Factions/The Stalwarts.md\|The Stalwarts]] | One of the ruling factions of [[The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion. |
 
-|File|Description|
-|---|---|
-|[[The World/Factions/House Venture\|House Venture]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
-|[[The World/Factions/The Stalwarts\|The Stalwarts]]|One of the ruling factions of [[The Shades\|The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion.|
 
 # Images
-
-

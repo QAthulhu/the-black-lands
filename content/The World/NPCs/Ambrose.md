@@ -4,7 +4,7 @@ aliases:
   - King Ambrose
 description: The good and beloved King of the [[Enchanted Kingdom]].
 created: 2026-12-23T10:18:38.786Z
-modified: 2026-12-24T18:00:44.713Z
+modified: 2026-12-25T13:05:46.625Z
 ---
 
 > [!infobox]
@@ -44,10 +44,6 @@ A good and loving king, beloved by the people of the [[Enchanted Kingdom]]. Unde
 
 # Involvement
 - [[TGJM - S01E01 - Anointing - 12-20-26]]
-
-
-
-
 
 # Gallery
 > [!gallery|3]

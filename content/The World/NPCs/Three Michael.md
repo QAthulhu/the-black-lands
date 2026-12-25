@@ -2,7 +2,7 @@
 publish: true
 description: The leader of [[The Stormkeepers]]
 created: 2024-08-28T14:40:49.082Z
-modified: 2026-12-24T18:00:44.729Z
+modified: 2026-12-25T13:10:50.760Z
 ---
 
 > [!infobox]
@@ -25,9 +25,7 @@ modified: 2026-12-24T18:00:44.729Z
 A brief description
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Stormkeepers\|The Stormkeepers]]|Holy order of priests and clerics that worship Kord|
-
+| Name                                                         | Description                                         |
+| ------------------------------------------------------------ | --------------------------------------------------- |
+| [[The World/Factions/The Stormkeepers.md\|The Stormkeepers]] | Holy order of priests and clerics that worship Kord |
 

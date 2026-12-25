@@ -4,7 +4,7 @@ aliases:
   - 
 description: Servant of [[Dong Yue]].
 created: 2026-05-05T17:04:20.236Z
-modified: 2026-12-24T18:00:44.447Z
+modified: 2026-12-25T13:10:50.779Z
 ---
 
 
@@ -51,11 +51,9 @@ A brief description
 	- Guides the party through [[Droskin City]] to meet [[Dong Yue]]
 
 # Factions
+| Name                                                   | Description                                            |
+| ------------------------------------------------------ | ------------------------------------------------------ |
+| [[The World/Factions/House Rostrum.md\|House Rostrum]] | One of the three ruling families of [[The Stalwarts]]. |
 
-|File|Description|
-|---|---|
-|[[The World/Factions/House Rostrum\|House Rostrum]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
 
 # Images
-
-

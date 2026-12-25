@@ -2,7 +2,7 @@
 publish: true
 description: A high ranking member of the [[Takers Guild]].
 created: 2025-02-25T20:07:35.616Z
-modified: 2026-12-24T18:00:44.590Z
+modified: 2026-12-25T13:10:50.584Z
 ---
 
 
@@ -31,11 +31,9 @@ A brief description
 - Outline of events involving this character
 
 # Factions
+| Name                                                 | Description                                     |
+| ---------------------------------------------------- | ----------------------------------------------- |
+| [[The World/Factions/Takers Guild.md\|Takers Guild]] | A thieves guild that spans [[The Black Lands]]. |
 
-|File|Description|
-|---|---|
-|[[The World/Factions/Takers Guild\|Takers Guild]]|A thieves guild that spans [[The Black Lands\|The Black Lands]].|
 
 # Images
-
-

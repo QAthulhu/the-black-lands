@@ -2,7 +2,7 @@
 publish: true
 description: A member of [[Lodge of Weavers]] and creditor of [[Remi LeBlanc]]'s debt.
 created: 2026-03-04T19:52:49.657Z
-modified: 2026-12-24T18:00:44.448Z
+modified: 2026-12-25T13:10:50.308Z
 ---
 
 
@@ -34,9 +34,7 @@ A brief description
 	- Meets with [[The Party of Heroes]] and retrieves [[The Pact of Gold and Thread]]
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Lodge of Weavers\|Lodge of Weavers]]|One of the ruling factions of [[The Shades\|The Shades]]. A collective of witches and mages who manipulate magic and fate from the shadows of [[The Pinnacle\|The Pinnacle]].|
-
+| Name                                                         | Description                                                                                                                                         |
+| ------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[The World/Factions/Lodge of Weavers.md\|Lodge of Weavers]] | One of the ruling factions of [[The Shades]]. A collective of witches and mages who manipulate magic and fate from the shadows of [[The Pinnacle]]. |
 

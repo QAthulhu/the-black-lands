@@ -2,7 +2,7 @@
 publish: true
 description: A goliath magic shop owner from [[City of Diamond Ores|CDO]]
 created: 2026-02-03T14:19:29.467Z
-modified: 2026-12-24T18:00:44.650Z
+modified: 2026-12-25T13:05:46.684Z
 ---
 
 
@@ -30,7 +30,3 @@ Owner of a magic shop in [[Port 8]]
 - [[TBL - S03E06 - I Went To Port 8 And All I Got Was This Stupid Shirt - 09-29-24]]
 	- Sold several items to [[The Party of Heroes]]
 	- Befriended [[Igvar]]
-
-
-
-

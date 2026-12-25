@@ -4,7 +4,7 @@ aliases:
   - 
 description: Host of [[The Devil's in the Details]].
 created: 2026-06-28T11:35:16.949Z
-modified: 2026-12-24T18:00:44.548Z
+modified: 2026-12-25T13:05:46.640Z
 ---
 
 
@@ -47,11 +47,7 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-
-
 # Images
-
-
 
 # Gallery
 > [!gallery|3]

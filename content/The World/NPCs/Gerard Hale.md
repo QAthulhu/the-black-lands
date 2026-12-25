@@ -2,7 +2,7 @@
 publish: true
 description: The butler in [[Velmont Keep]] and loyal servant to [[King Henry Velmont]]
 created: 2025-02-04T13:29:03.261Z
-modified: 2026-12-24T18:00:44.393Z
+modified: 2026-12-25T13:05:46.702Z
 ---
 
 
@@ -28,7 +28,3 @@ A brief description
 
 # Involvement
 - Outline of events involving this character
-
-
-
-

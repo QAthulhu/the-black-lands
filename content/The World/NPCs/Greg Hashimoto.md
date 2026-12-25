@@ -4,7 +4,7 @@ aliases:
   - Captain Hashimoto
 description: Captain of the [[Sandstone Sentinels]] in [[Port 7]].
 created: 2026-03-04T20:27:00.192Z
-modified: 2026-12-24T18:00:44.633Z
+modified: 2026-12-25T13:10:50.572Z
 ---
 
 > [!infobox]
@@ -28,11 +28,9 @@ modified: 2026-12-24T18:00:44.633Z
 A brief description
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Sandstone Sentinels\|Sandstone Sentinels]]|The town guard of [[Port 7\|Port 7]].|
-
+| Name                                                               | Description                   |
+| ------------------------------------------------------------------ | ----------------------------- |
+| [[The World/Factions/Sandstone Sentinels.md\|Sandstone Sentinels]] | The town guard of [[Port 7]]. |
 
 
 # Gallery

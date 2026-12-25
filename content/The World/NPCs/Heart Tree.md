@@ -2,7 +2,7 @@
 publish: true
 description: A massive tree of flesh that can consume memories and infests [[Faerûn]].
 created: 2026-06-19T16:46:51.968Z
-modified: 2026-12-24T18:00:44.675Z
+modified: 2026-12-25T13:05:46.710Z
 ---
 
 
@@ -36,11 +36,7 @@ A brief description
 	- Slowly sapping away the lifeforce of [[Mikkelangrimo]]
 	- Tricks [[Igvar]] into releasing it from the underground caverns
 
-
-
 # Images
-
-
 
 # Gallery
 > [!gallery|3]

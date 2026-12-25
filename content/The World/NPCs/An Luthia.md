@@ -2,7 +2,7 @@
 publish: true
 description: The primordial creator of all life.
 created: 2025-02-17T13:09:20.311Z
-modified: 2026-12-24T18:01:28.302Z
+modified: 2026-12-25T13:05:46.628Z
 ---
 
 
@@ -33,11 +33,3 @@ An Luthia came into existence amidst nothingness and gave birth to the world as 
 - An Luthia emerged from the void, casting light and creating the world to prevent itself from being consumed by the Void.
 - It sculpted mountains, valleys, plains, and chasms, filling the world with diverse landscapes and wonders.
 - An Luthia's gaze is ever on its creation, ensuring the balance between life and the ever-present Void that seeks to reclaim it.
-
-# Lore
-
-|Lore|Type|Description|
-|---|---|---|
-|[[The World/Lore/The Book of Ages\|The Book of Ages]]|Oral Tradition|The story detailing the creation of the world.|
-
-

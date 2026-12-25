@@ -2,7 +2,7 @@
 publish: true
 description: A performer and illegitimate child of [[King Henry Velmont]] and [[Mirenna Ashenford]]
 created: 2025-03-03T17:52:10.909Z
-modified: 2026-12-24T18:00:44.467Z
+modified: 2026-12-25T13:05:46.765Z
 ---
 
 
@@ -28,10 +28,6 @@ A brief description
 
 # Involvement
 - Outline of events involving this character
-
-
-
-
 
 # Gallery
 > [!gallery|3]

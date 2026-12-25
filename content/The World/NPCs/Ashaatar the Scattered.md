@@ -4,7 +4,7 @@ aliases:
   - The Visitor
 description: A God of Destruction whose only known information is its name.
 created: 2026-05-05T17:04:20.218Z
-modified: 2026-12-24T18:01:28.299Z
+modified: 2026-12-25T13:33:53.011Z
 ---
 
 
@@ -42,9 +42,8 @@ A brief description of the deity, including their major role in the pantheon and
 	- [[TBL - S04E09 - A Balance Broken - 07-06-25]]
 		- Revealed by [[Krieg]] that Ashaatar killed [[The Forgotten One]] to earn his place among [[The Gods of Destruction]] in accordance to [[The Cosmic Balance]]
 
+# Lore
 
-# Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Gods of Destruction\|The Gods of Destruction]]|The dark gods that rule over [[The Black Lands\|The Black Lands]].|
+|Lore|Type|Description|
+|---|---|---|
+|[[The World/Lore/Primordial Crystals\|Primordial Crystals]]|Object|The three crystals used to seal away [[The Void\|The Void]].|

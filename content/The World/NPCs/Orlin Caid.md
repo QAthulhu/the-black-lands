@@ -2,7 +2,7 @@
 publish: true
 description: A eunuch and the advisor to [[King Henry Velmont]]
 created: 2025-02-04T13:29:40.010Z
-modified: 2026-12-24T18:00:44.576Z
+modified: 2026-12-25T13:05:46.804Z
 ---
 
 
@@ -28,10 +28,6 @@ A brief description
 
 # Involvement
 - Outline of events involving this character
-
-
-
-
 
 # Gallery
 > [!gallery|3]

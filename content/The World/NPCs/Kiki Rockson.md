@@ -4,7 +4,7 @@ aliases:
   - 
 description: A talented atelier and daughter of [[Gizmo]].
 created: 2026-03-04T16:20:54.524Z
-modified: 2026-12-24T18:00:44.504Z
+modified: 2026-12-25T13:05:46.735Z
 ---
 
 
@@ -47,8 +47,4 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-
-
 # Images
-
-

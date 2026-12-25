@@ -4,7 +4,7 @@ aliases:
   - 
 description: The [[Dai Lo]] of the [[Woo Clan]]
 created: 2026-06-19T16:00:51.560Z
-modified: 2026-12-24T18:00:44.499Z
+modified: 2026-12-25T13:10:50.601Z
 ---
 
 
@@ -48,14 +48,12 @@ A brief description
 - Outline of events involving this character
 
 # Factions
+| Name                                         | Description                                                    |
+| -------------------------------------------- | -------------------------------------------------------------- |
+| [[The World/Factions/Woo Clan.md\|Woo Clan]] | An information brokerage under the guise of a courier service. |
 
-|File|Description|
-|---|---|
-|[[The World/Factions/Woo Clan\|Woo Clan]]|An information brokerage under the guise of a courier service.|
 
 # Images
-
-
 
 # Gallery
 > [!gallery|3]

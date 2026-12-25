@@ -2,7 +2,7 @@
 publish: true
 description: The dowager queen of the [[Enchanted Kingdom]] because she has no male heir and [[Dorian Velmont (impostor)]] has ascended the throne.
 created: 2025-02-04T14:48:16.143Z
-modified: 2026-12-24T18:00:44.501Z
+modified: 2026-12-25T13:05:46.681Z
 ---
 
 
@@ -28,10 +28,6 @@ A brief description
 
 # Involvement
 - Outline of events involving this character
-
-
-
-
 
 # Gallery
 > [!gallery|3]

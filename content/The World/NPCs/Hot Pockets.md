@@ -4,7 +4,7 @@ aliases:
   - 
 description: An enterprising merchant and businessman.
 created: 2026-02-03T15:19:23.952Z
-modified: 2026-12-24T18:00:44.581Z
+modified: 2026-12-25T13:05:46.719Z
 ---
 
 
@@ -32,8 +32,4 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-
-
 # Images
-
-

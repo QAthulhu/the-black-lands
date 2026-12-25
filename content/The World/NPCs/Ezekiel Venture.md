@@ -2,7 +2,7 @@
 publish: true
 description: The head of [[House Venture]].
 created: 2026-02-03T14:20:11.156Z
-modified: 2026-12-24T18:00:44.602Z
+modified: 2026-12-25T13:10:50.525Z
 ---
 
 
@@ -32,12 +32,10 @@ A brief description
 	- Organized a masquerade ball to invite vampire families to sire members of [[The Stalwarts]]
 
 # Factions
+| Name                                                   | Description                                                                                                                      |
+| ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| [[The World/Factions/House Venture.md\|House Venture]] | One of the three ruling families of [[The Stalwarts]].                                                                           |
+| [[The World/Factions/The Stalwarts.md\|The Stalwarts]] | One of the ruling factions of [[The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion. |
 
-|File|Description|
-|---|---|
-|[[The World/Factions/House Venture\|House Venture]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
-|[[The World/Factions/The Stalwarts\|The Stalwarts]]|One of the ruling factions of [[The Shades\|The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion.|
 
 # Images
-
-

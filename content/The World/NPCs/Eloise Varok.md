@@ -2,7 +2,7 @@
 publish: true
 description: A young noble from [[Stenfeld]].
 created: 2026-02-03T14:20:11.149Z
-modified: 2026-12-24T18:00:44.496Z
+modified: 2026-12-25T13:05:46.678Z
 ---
 
 
@@ -32,10 +32,6 @@ A brief description
 	- Revealed to be a vampire
 - [[TBL - S03E17 - Eternal Night - 03-02-25]]
 	- [[The Stalwarts]] organized a masquerade ball and invited vampire families across [[The Black Lands]] to sire them, including [[Eloise Varok]] of [[Stenfeld]]
-
-
-
-
 
 # Gallery
 > [!gallery|3]

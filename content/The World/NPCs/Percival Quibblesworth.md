@@ -2,7 +2,7 @@
 publish: true
 description: The Vice Mayor of [[Port 7]].
 created: 2026-03-04T19:30:52.032Z
-modified: 2026-12-24T18:00:44.454Z
+modified: 2026-12-25T13:05:46.810Z
 ---
 
 
@@ -38,8 +38,4 @@ name: Percival Quibblesworth
 monster: Bugbear Channeler (FleeMortals)
 ```
 
-
-
 # Images
-
-

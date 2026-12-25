@@ -2,7 +2,7 @@
 publish: true
 description: The Captain of the Guard of [[Velmont Keep]] and secret lover of [[Princess Serenya Velmont]]
 created: 2025-02-04T13:36:36.439Z
-modified: 2026-12-24T18:00:44.403Z
+modified: 2026-12-25T13:05:46.728Z
 ---
 
 
@@ -28,7 +28,3 @@ A brief description
 
 # Involvement
 - Outline of events involving this character
-
-
-
-

@@ -4,7 +4,7 @@ aliases:
   - Jason-san
 description: A bright young boy.
 created: 2026-07-23T19:07:59.375Z
-modified: 2026-12-24T18:00:44.667Z
+modified: 2026-12-25T13:10:50.606Z
 ---
 
 
@@ -47,11 +47,9 @@ A brief description
 - Outline of events involving this character
 
 # Factions
+| Name                                                     | Description                |
+| -------------------------------------------------------- | -------------------------- |
+| [[The World/Factions/The Gizmo Crew.md\|The Gizmo Crew]] | The crew of [[The Gizmo]]. |
 
-|File|Description|
-|---|---|
-|[[The World/Factions/The Gizmo Crew\|The Gizmo Crew]]|The crew of [[The Gizmo\|The Gizmo]].|
 
 # Images
-
-

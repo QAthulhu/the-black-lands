@@ -2,7 +2,7 @@
 publish: true
 description: The middle child of the Swanec family and younger sister of [[Leda Swanec]].
 created: 2025-07-29T15:50:23.008Z
-modified: 2026-12-24T18:00:44.442Z
+modified: 2026-12-25T13:05:46.838Z
 ---
 
 
@@ -30,8 +30,4 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-
-
 # Images
-
-

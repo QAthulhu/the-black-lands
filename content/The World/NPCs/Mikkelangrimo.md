@@ -2,7 +2,7 @@
 publish: true
 description: An ancient Stone Giant that trained [[Igvar]] in the ways of the Rune Knight
 created: 2026-06-07T05:59:35.351Z
-modified: 2026-12-24T18:00:44.670Z
+modified: 2026-12-25T13:05:46.783Z
 ---
 
 
@@ -33,10 +33,6 @@ A brief description
 - Left behind a small rock with an unfinished rune
 - [[TBL - S03E12 - Ascension - 12-15-24]]
 	- Appears in [[Igvar]]'s vision after he drank [[The Rat King]]'s tea
-
-
-
-
 
 # Gallery
 > [!gallery|3]

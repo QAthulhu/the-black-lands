@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-02T16:39:56.785Z
-modified: 2026-12-24T18:00:44.545Z
+modified: 2026-12-25T13:05:46.772Z
 ---
 
 > [!infobox]
@@ -23,7 +23,3 @@ modified: 2026-12-24T18:00:44.545Z
 
 # Biography
 A brief description
-
-
-
-

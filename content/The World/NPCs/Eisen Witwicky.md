@@ -4,7 +4,7 @@ aliases:
   - 
 description: The foremost expert on giants and researcher trying to protect [[The Guardians]]' seeds.
 created: 2026-02-03T17:54:47.034Z
-modified: 2026-12-24T18:00:44.629Z
+modified: 2026-12-25T13:05:46.673Z
 ---
 
 
@@ -32,11 +32,7 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-
-
 # Images
-
-
 
 # Gallery
 > [!gallery|3]

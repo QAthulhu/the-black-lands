@@ -2,7 +2,7 @@
 publish: true
 description: An apprentice smith working in the [[Main Forge]].
 created: 2026-02-03T14:19:42.540Z
-modified: 2026-12-24T18:00:44.711Z
+modified: 2026-12-25T13:10:50.708Z
 ---
 
 
@@ -33,9 +33,7 @@ A brief description
 	- Gives [[Helga Rykov]] a hairpin he made and reveals that he is married with children
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
-
+| Name                                               | Description                                                                                     |
+| -------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| [[The World/Factions/The Tinkers.md\|The Tinkers]] | One of the ruling factions of [[The Shades]], driving innovation and technological advancement. |
 

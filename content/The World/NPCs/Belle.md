@@ -2,7 +2,7 @@
 publish: true
 description: A blacksmith in [[Ace's Foundry]]
 created: 2026-02-03T14:19:42.478Z
-modified: 2026-12-24T18:00:44.641Z
+modified: 2026-12-25T13:10:50.255Z
 ---
 
 
@@ -32,9 +32,7 @@ A brief description
 	- Guides them towards the [[Main Forge]]
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
-
+| Name                                               | Description                                                                                     |
+| -------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| [[The World/Factions/The Tinkers.md\|The Tinkers]] | One of the ruling factions of [[The Shades]], driving innovation and technological advancement. |
 

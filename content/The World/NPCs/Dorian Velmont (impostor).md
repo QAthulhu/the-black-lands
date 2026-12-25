@@ -4,7 +4,7 @@ aliases:
   - Dorian Velmont (impostor 2)
 description: Impostor working with [[Hell 43]] to take over the [[Enchanted Kingdom]].
 created: 2026-02-03T18:26:35.186Z
-modified: 2026-12-24T18:00:44.491Z
+modified: 2026-12-25T13:10:50.487Z
 ---
 
 
@@ -32,9 +32,7 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Hell 43\|Hell 43]]|One of the ruling factions of [[The Shades\|The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets.|
-
+| Name                                       | Description                                                                                                                                  |
+| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[The World/Factions/Hell 43.md\|Hell 43]] | One of the ruling factions of [[The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets. |
 

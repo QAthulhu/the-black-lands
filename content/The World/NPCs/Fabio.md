@@ -2,7 +2,7 @@
 publish: true
 description: The majestic Fabio.
 created: 2026-07-12T15:47:12.977Z
-modified: 2026-12-24T18:00:44.473Z
+modified: 2026-12-25T13:05:46.693Z
 ---
 
 > [!infobox]
@@ -33,10 +33,6 @@ modified: 2026-12-24T18:00:44.473Z
 	- [[Gadget]] says he is with the [[Takers Guild]]
 - [[TBL - S03E16 - A Series of Unfortunate Events - 02-23-25]]
 	- [[John Faruz]] wins him back from [[Hitchclove]] in a game of dice, though he as undergone a significant makeover
-
-
-
-
 
 # Gallery
 > [!gallery|3]

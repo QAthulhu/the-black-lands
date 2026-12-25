@@ -2,7 +2,7 @@
 publish: true
 description: An old ratfolk that has lived in [[The Shades Sewers]] for centuries
 created: 2026-02-03T14:19:56.888Z
-modified: 2026-12-24T18:00:44.665Z
+modified: 2026-12-25T13:05:46.852Z
 ---
 
 
@@ -35,10 +35,6 @@ A brief description
 - [[TBL - S03E13 - Outstretched Hands Provide - 01-19-25]]
 	- [[Igvar]] and [[Alcibiades of Myr]] experience visions that relate to their past and must overcome challenges
 	- Deems [[Igvar]] worthy and crowns him [[The Beggar King]]
-
-
-
-
 
 # Gallery
 > [!gallery|3]

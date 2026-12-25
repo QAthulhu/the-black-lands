@@ -4,7 +4,7 @@ aliases:
   - 
 description: A robot created by [[Gizmo Rockson]].
 created: 2026-03-04T16:49:55.191Z
-modified: 2026-12-24T18:00:44.464Z
+modified: 2026-12-25T13:05:46.818Z
 ---
 
 
@@ -47,8 +47,4 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-
-
 # Images
-
-

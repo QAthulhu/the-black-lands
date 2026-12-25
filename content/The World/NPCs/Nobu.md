@@ -2,7 +2,7 @@
 publish: true
 description: Uncle of [[Hana of the Hidden Valley|Hana]] and [[Jace of the Hidden Valley|Jace]] and the Herald of [[The Void]].
 created: 2026-03-04T19:52:49.982Z
-modified: 2026-12-24T18:00:44.685Z
+modified: 2026-12-25T13:05:46.796Z
 ---
 
 
@@ -40,8 +40,4 @@ A brief description
 - [[TBL - S03E19 - The Vote - 03-23-25]]
 	- Appears before the [[Council Dusk]] to convince them to join [[The Void]] and not trust [[The Party of Heroes]] because of what happened in [[Chimera]]
 
-
-
 # Images
-
-

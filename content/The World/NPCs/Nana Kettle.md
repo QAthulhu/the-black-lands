@@ -4,7 +4,7 @@ aliases:
   - 
 description: Owner of [[Tidemother's Table]] desperately trying to keep her business afloat.
 created: 2026-06-07T06:04:01.816Z
-modified: 2026-12-24T18:00:44.527Z
+modified: 2026-12-25T13:05:46.791Z
 ---
 
 
@@ -47,11 +47,7 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-
-
 # Images
-
-
 
 # Gallery
 > [!gallery|3]

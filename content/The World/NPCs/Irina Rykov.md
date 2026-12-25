@@ -4,7 +4,7 @@ aliases:
   - 
 description: Herdmother of the [[Ironhoof]] and mother of [[Helga Rykov]]
 created: 2026-11-24T19:12:23.552Z
-modified: 2026-12-24T18:00:44.450Z
+modified: 2026-12-25T13:10:50.598Z
 ---
 
 > [!infobox]
@@ -46,11 +46,9 @@ Leader of the Ironhoof and keeper of the great gate. Shorter than her warriors, 
 - Outline of events involving this character
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
-
+| Name                                         | Description                                                                |
+| -------------------------------------------- | -------------------------------------------------------------------------- |
+| [[The World/Factions/Ironhoof.md\|Ironhoof]] | The Rykov clan, warriors that guard the [[Feywild]] in the innermost ring. |
 
 
 # Gallery

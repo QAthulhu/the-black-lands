@@ -2,7 +2,7 @@
 publish: true
 description: The God of the Sun
 created: 2024-11-25T02:44:16.504Z
-modified: 2026-12-24T18:01:28.294Z
+modified: 2026-12-25T13:05:46.748Z
 ---
 
 
@@ -31,7 +31,3 @@ A brief description of the deity, including their major role in the pantheon and
 - Once mortal
 - God of the [[Daughters of Lethander]] and [[The Sunspire]]
 - Trapped in a cage by [[The Void]]
-
-
-
-

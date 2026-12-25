@@ -2,7 +2,7 @@
 publish: true
 description: The goddess of pain and servant of [[Bane]]
 created: 2026-06-19T15:48:09.411Z
-modified: 2026-12-24T18:01:28.297Z
+modified: 2026-12-25T13:05:46.758Z
 ---
 
 
@@ -38,7 +38,3 @@ modified: 2026-12-24T18:01:28.297Z
 	- The [[Heart Tree]], under the guise of Loviatar, commands [[Luvie|Ulvirra]] and [[The Nine Scars]] to travel to [[Faerûn]] and destroy the temples of [[Lliira]]
 - [[TBL - S03E19 - The Vote - 03-23-25]]
 	- [[Luvie]] reveals that her patron [[Loviatar]] tasked her with assassinating [[Leda Swanec]]
-
-
-
-

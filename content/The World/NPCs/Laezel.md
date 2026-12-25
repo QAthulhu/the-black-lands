@@ -4,7 +4,7 @@ aliases:
   - Spymaster Laezel
 description: The spymaster of [[Astrazaelia]].
 created: 2026-02-03T17:10:45.838Z
-modified: 2026-12-24T18:00:44.645Z
+modified: 2026-12-25T13:05:46.743Z
 ---
 
 
@@ -47,8 +47,4 @@ A brief description
 # Involvement
 - Outline of events involving this character
 
-
-
 # Images
-
-
