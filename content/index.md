@@ -57,18 +57,18 @@ modified: 2026-12-23T09:50:37.190Z
 _Session lists last updated December 25, 2026_
  
 ## 📜 Featured Character
-**[[_Players and PCs/PCs/Hana of the Hidden Valley|Hana of the Hidden Valley]]**
+**[[_Players and PCs/PCs/Exorian|Exorian]]**
 
 |Basic Information||
 |---|---|
-|Race|[[z_assets/CLI/races/half-elf\|Half-Elf]]|
-|Class|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|
-|Gender|Female|
+|Race|Leonin|
+|Class|Accursed|
+|Gender|Male|
 |Occupation|Adventurer|
-|Home|[[The World/Settlements/The Hidden Valley\|The Hidden Valley]]|
-|Current Location|[[The World/Settlements/Port 7\|Port 7]]|
+|Home||
+|Current Location|[[The World/Regions/Pazunia\|Pazunia]]|
 
-Half-Elf druid on a search to find her destiny.
+A leonin cursed with eternal fire.
 
 _Featured on December 25, 2026_
  
