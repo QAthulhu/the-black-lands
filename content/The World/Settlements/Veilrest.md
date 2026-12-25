@@ -2,7 +2,7 @@
 publish: true
 description: A village destroyed by [[Luvie|Ulvirra]] and [[The Nine Scars]].
 created: 2026-11-25T18:41:55.558Z
-modified: 2026-12-24T18:09:31.926Z
+modified: 2026-12-25T13:05:46.331Z
 ---
 
 
@@ -48,8 +48,6 @@ Basic overview
 #### Citizens
 
 #### Visitors
-
-
 
 
 

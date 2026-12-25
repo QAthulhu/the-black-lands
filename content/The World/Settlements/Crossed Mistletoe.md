@@ -2,7 +2,7 @@
 publish: true
 description: The district of the downtrodden of [[The Shades]] and ruled by [[The Beggar King]].
 created: 2026-12-12T19:34:36.832Z
-modified: 2026-12-24T18:09:32.318Z
+modified: 2026-12-25T13:05:46.183Z
 ---
 
 
@@ -34,8 +34,8 @@ Crossed Mistletoe is a dense and lively district filled with narrow streets and 
 |Name|Description|Occupation|Current Location|
 |---|---|---|---|
 |[[The World/NPCs/Arvo\|Arvo]]|A former [[The Medicant Knights\|Medicant Knight]] that spends his days drinking at [[The First Drop\|The First Drop]]|Former member of [[The Medicant Knights\|The Medicant Knights]].|[[The World/Settlements/Crossed Mistletoe\|Crossed Mistletoe]]|
-|[[The World/NPCs/Eska\|Eska]]|Representative of [[The Beggar King\|The Beggar King]] and sister of [[Eskel\|Eskel]]|Representative of [[The Beggar King\|The Beggar King]]|[[The World/Settlements/Lower Shades\|Lower Shades]]|
 |[[The World/NPCs/Eskel\|Eskel]]|Representative of [[The Beggar King\|The Beggar King]] and brother of [[Eska\|Eska]]|Representative of [[The Beggar King\|The Beggar King]]|[[The World/Settlements/Crossed Mistletoe\|Crossed Mistletoe]]|
+|[[The World/NPCs/Eska\|Eska]]|Representative of [[The Beggar King\|The Beggar King]] and sister of [[Eskel\|Eskel]]|Representative of [[The Beggar King\|The Beggar King]]|[[The World/Settlements/Lower Shades\|Lower Shades]]|
 #### Visitors
 |Name|Description|Occupation|Home|
 |---|---|---|---|
@@ -54,5 +54,3 @@ Crossed Mistletoe is a dense and lively district filled with narrow streets and 
 |Name|Description|
 |---|---|
 |[[The World/Factions/The Beggar King\|The Beggar King]]|One of the ruling factions of [[The Shades\|The Shades]]. Represents the poor and marginalized.|
-
-

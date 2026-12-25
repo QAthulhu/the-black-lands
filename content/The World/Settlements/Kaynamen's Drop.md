@@ -2,7 +2,7 @@
 publish: true
 description: The undercity of [[Mischief]] where poorer communities live.
 created: 2026-12-12T19:34:36.848Z
-modified: 2026-12-24T18:09:31.830Z
+modified: 2026-12-25T13:05:46.226Z
 ---
 
 
@@ -56,8 +56,6 @@ Basic overview
 |---|---|---|---|---|
 |[[The World/NPCs/Axel Rockson\|Axel Rockson]]|The Rusy Hag of [[Kaynamen's Drop\|Kaynamen's Drop]]|Artificer|[[The World/Settlements/Kaynamen's Drop\|Kaynamen's Drop]]|[[The World/Settlements/Kaynamen's Drop\|Kaynamen's Drop]]|
 #### Visitors
-
-
 
 
 

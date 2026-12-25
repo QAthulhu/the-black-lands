@@ -2,7 +2,7 @@
 publish: true
 description: A floating port of steam machinery.
 created: 2026-12-12T19:34:36.860Z
-modified: 2026-12-24T18:09:32.328Z
+modified: 2026-12-25T13:05:46.262Z
 ---
 
 
@@ -54,8 +54,6 @@ Basic overview
 #### Citizens
 
 #### Visitors
-
-
 
 
 

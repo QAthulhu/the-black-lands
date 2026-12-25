@@ -2,7 +2,7 @@
 publish: true
 description: An underground maze of narrow alleys and crumbling buildings, where illicit deals, black market trades, and underworld activity thrive beneath the cover of darkness.
 created: 2026-12-12T19:34:36.851Z
-modified: 2026-12-24T18:09:31.755Z
+modified: 2026-12-25T13:05:46.240Z
 ---
 
 > [!infobox]
@@ -51,5 +51,3 @@ There are many routes to get to the Lower Shades, most of which are equal parts 
 |Name|Description|
 |---|---|
 |[[The World/Factions/Hell 43\|Hell 43]]|One of the ruling factions of [[The Shades\|The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets.|
-
-

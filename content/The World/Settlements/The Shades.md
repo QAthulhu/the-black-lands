@@ -2,7 +2,7 @@
 publish: true
 description: A large, independent city ruled by the [[Council Dusk]] and in a geopolitical rivalry with [[Port 8]].
 created: 2026-12-12T19:34:36.892Z
-modified: 2026-12-24T18:09:32.059Z
+modified: 2026-12-25T13:05:46.316Z
 ---
 
 > [!infobox]
@@ -86,8 +86,6 @@ Amid the growing prosperity, however, inequality festered. A man of humble origi
 |[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
 |[[The World/Factions/The Stalwarts\|The Stalwarts]]|One of the ruling factions of [[The Shades\|The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion.|
 |[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
-
-
 
 # Gallery
 > [!gallery|3]

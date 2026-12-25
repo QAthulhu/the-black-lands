@@ -2,7 +2,7 @@
 publish: true
 description: A city of riches where the high-rollers of [[Mischief]] reside.
 created: 2026-12-12T19:34:36.833Z
-modified: 2026-12-24T18:09:32.297Z
+modified: 2026-12-25T13:05:46.191Z
 ---
 
 
@@ -52,7 +52,5 @@ Basic overview
 |Name|Description|Type|
 |---|---|---|
 |[[The World/POI/Diamond Tower\|Diamond Tower]]|A large tower, hotel, casino, and central office of [[Ajax\|Ajax]] in [[Diamond City\|Diamond City]].|Tower|
-
-
 
 

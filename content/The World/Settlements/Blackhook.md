@@ -2,7 +2,7 @@
 publish: true
 description: A small pirate port destroyed by [[The Nine Scars]].
 created: 2026-12-12T19:34:36.821Z
-modified: 2026-12-24T18:09:31.842Z
+modified: 2026-12-25T13:05:46.165Z
 ---
 
 
@@ -55,8 +55,6 @@ Basic overview
 #### Citizens
 
 #### Visitors
-
-
 
 
 

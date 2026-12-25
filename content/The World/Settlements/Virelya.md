@@ -2,7 +2,7 @@
 publish: true
 description: A city once ruled by [[The Dusk Reavers]] but has gained independence.
 created: 2026-12-12T20:21:18.788Z
-modified: 2026-12-24T18:09:31.771Z
+modified: 2026-12-25T13:05:46.334Z
 ---
 
 
@@ -69,5 +69,3 @@ Basic overview
 |---|---|
 |[[The World/Factions/The Brambleborn\|The Brambleborn]]|Underground [[Virelya\|Virelyan]] rebels fighting back against [[The Dusk Reavers\|Dusk Reaver]] occupation.|
 |[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
-
-

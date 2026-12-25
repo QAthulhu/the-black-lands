@@ -2,7 +2,7 @@
 publish: true
 description: The home city of [[John Faruz]] ruled by [[The Scidgiam Clan]]
 created: 2026-12-12T19:34:36.816Z
-modified: 2026-12-24T18:09:32.082Z
+modified: 2026-12-25T13:05:46.147Z
 ---
 
 > [!infobox]
@@ -42,5 +42,3 @@ Basic overview
 |Name|Description|
 |---|---|
 |[[The World/Factions/The Scidgiam Clan\|The Scidgiam Clan]]|The family that rules [[Astrazaelia\|Astrazaelia]].|
-
-

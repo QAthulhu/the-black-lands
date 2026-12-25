@@ -2,7 +2,7 @@
 publish: true
 description: A small farming village specialized in potatoes.
 created: 2026-12-02T15:08:38.163Z
-modified: 2026-12-24T18:09:32.302Z
+modified: 2026-12-25T13:05:46.235Z
 ---
 
 
@@ -49,7 +49,5 @@ Basic overview
 |Name|Description|Type|
 |---|---|---|
 |[[The World/Establishments/Tater Tots Tavern\|Tater Tots Tavern]]|The one and only tavern in [[Little Mash\|Little Mash]].|- Tavern|
-
-
 
 

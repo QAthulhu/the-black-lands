@@ -2,7 +2,7 @@
 publish: true
 description: An independent city in [[The Black Lands]] that worships the moon.
 created: 2026-12-12T19:34:36.886Z
-modified: 2026-12-24T18:09:31.778Z
+modified: 2026-12-25T12:44:26.557Z
 ---
 
 
@@ -58,5 +58,5 @@ Basic overview
 
 |Lore|Type|Description|
 |---|---|---|
-|[[The World/Lore/Moon Festival\|Moon Festival]]|Culture|-|
-|[[The World/Lore/The Ballad of the Moon\|The Ballad of the Moon]]|Story|-|
+|[[The World/Lore/Moon Festival\|Moon Festival]]|Culture||
+|[[The World/Lore/The Ballad of the Moon\|The Ballad of the Moon]]|Story||

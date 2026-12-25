@@ -2,7 +2,7 @@
 publish: true
 description: A county within the country of [[Droskin]]
 created: 2026-12-12T19:34:36.884Z
-modified: 2026-12-24T18:09:31.975Z
+modified: 2026-12-25T13:05:46.300Z
 ---
 
 
@@ -33,8 +33,6 @@ Basic overview
 |---|---|---|---|---|
 |[[The World/NPCs/Eloise Varok\|Eloise Varok]]|A young noble from [[Stenfeld\|Stenfeld]].|Noble|[[The World/Settlements/Stenfeld\|Stenfeld]]|[[The World/Settlements/Raven's Rest\|Raven's Rest]]|
 #### Visitors
-
-
 
 
 

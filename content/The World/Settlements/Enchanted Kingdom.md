@@ -2,7 +2,7 @@
 publish: true
 description: A beautiful city in [[Faerûn]] known for its eccentric and loving King.
 created: 2026-12-12T19:34:36.842Z
-modified: 2026-12-24T18:09:32.287Z
+modified: 2026-12-25T13:05:46.210Z
 ---
 
 
@@ -39,8 +39,8 @@ A beautiful kingdom in [[Faerûn]] ruled by the Good [[Ambrose|King Ambrose]]. F
 |Name|Description|Occupation|Home|Current Location|
 |---|---|---|---|---|
 |[[_Players and PCs/PCs/Alyx Featherpaw\|Alyx Featherpaw]]|A tabaxi thief on the search for her parents.|Adventurer|[[The World/Settlements/Enchanted Kingdom\|Enchanted Kingdom]]|[[The World/Settlements/Port Meridian\|Port Meridian]]|
-|[[_Players and PCs/PCs/Duriks\|Duriks]]|A dwarven craftsman that inspires others through song.|Craftsman|[[The World/Settlements/Enchanted Kingdom\|Enchanted Kingdom]]|[[The World/Settlements/Port 7\|Port 7]]|
 |[[_Players and PCs/PCs/Delilah Honeybunch\|Delilah Honeybunch]]|A greedy pixie that got caught trying to sneak into the Masquerade of Mysteries with a counterfeit ticket.|Adventurer|[[The World/Settlements/Enchanted Kingdom\|Enchanted Kingdom]]|[[The World/POI/Velmont Keep\|Velmont Keep]]|
+|[[_Players and PCs/PCs/Duriks\|Duriks]]|A dwarven craftsman that inspires others through song.|Craftsman|[[The World/Settlements/Enchanted Kingdom\|Enchanted Kingdom]]|[[The World/Settlements/Port 7\|Port 7]]|
 |[[_Players and PCs/PCs/Jack Cole\|Jack Cole]]|A sorcerer with a burned face struggling with debts to a local gang.|Adventurer|[[The World/Settlements/Enchanted Kingdom\|Enchanted Kingdom]]|[[The World/POI/Velmont Keep\|Velmont Keep]]|
 |[[_Players and PCs/PCs/Professor Ebon Shwa\|Professor Ebon Shwa]]|A Professor hoping to go on sabbatical|Professor|[[The World/Settlements/Enchanted Kingdom\|Enchanted Kingdom]]|[[The World/POI/Velmont Keep\|Velmont Keep]]|
 |[[_Players and PCs/PCs/Trunko\|Trunko]]|A monk|Monk|[[The World/Settlements/Enchanted Kingdom\|Enchanted Kingdom]]|[[The World/POI/Velmont Keep\|Velmont Keep]]|
@@ -75,8 +75,6 @@ A beautiful kingdom in [[Faerûn]] ruled by the Good [[Ambrose|King Ambrose]]. F
 |---|---|
 |[[The World/Factions/Clergy of Lathander\|Clergy of Lathander]]|The clergy of Lathander in [[Enchanted Kingdom\|Enchanted Kingdom]].|
 |[[The World/Factions/The Masquerade Investigators\|The Masquerade Investigators]]|A group of adventures trying to solve the murder of [[King Henry Velmont\|King Henry Velmont]] during the Masquerade of Mysteries.|
-
-
 
 # Gallery
 > [!gallery|3]

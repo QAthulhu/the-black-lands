@@ -2,7 +2,7 @@
 publish: true
 description: The four centaur clans charged with protecting [[Faerûn]] from the [[Feywild]].
 created: 2026-12-12T19:13:24.671Z
-modified: 2026-12-24T18:09:31.826Z
+modified: 2026-12-25T13:05:46.223Z
 ---
 
 
@@ -53,13 +53,13 @@ Basic overview
 |[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Adventurer|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Port 7\|Port 7]]|
 |[[_Players and PCs/PCs/Sergey Rykov\|Sergey Rykov]]|Anger Management sponsor of [[Vladmir Rykov\|Vladmir Rykov]] and bodyguard of [[Helga Rykov\|Helga Rykov]].|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
 |[[_Players and PCs/PCs/Stanislav Rykov\|Stanislav Rykov]]|Bodyguard of [[Helga Rykov\|Helga Rykov]].|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
-|[[_Players and PCs/PCs/Tatiana Rykov\|Tatiana Rykov]]|A young bodyguard and close friend of [[Helga Rykov\|Helga Rykov]].|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
 |[[_Players and PCs/PCs/Vladmir Rykov\|Vladmir Rykov]]|A bodyguard with severe anger issues.|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
-|[[_Players and PCs/PCs/Yuri Skorinov\|Yuri Skorinov]]|A member of the [[Windhoof Clan\|Windhoof Clan]] on a mission across [[Faerûn\|Faerûn]].|Adventurer|[[The World/Settlements/Herds of the Heart\|Herds of the Heart]]|[[The World/Settlements/Port Meridian\|Port Meridian]]|
 |[[_Players and PCs/PCs/Volgin Rykov\|Volgin Rykov]]|Veteran warrior of the [[Ironhoof\|Ironhoof]] getting ready for retirement.|Warrior|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
+|[[_Players and PCs/PCs/Yuri Skorinov\|Yuri Skorinov]]|A member of the [[Windhoof Clan\|Windhoof Clan]] on a mission across [[Faerûn\|Faerûn]].|Adventurer|[[The World/Settlements/Herds of the Heart\|Herds of the Heart]]|[[The World/Settlements/Port Meridian\|Port Meridian]]|
+|[[_Players and PCs/PCs/Tatiana Rykov\|Tatiana Rykov]]|A young bodyguard and close friend of [[Helga Rykov\|Helga Rykov]].|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
 |[[The World/NPCs/Dusha Nazarov\|Dusha Nazarov]]|Herdmother of the [[Spirithoof\|Spirithoof]] and keeper of the [[Long Song\|Long Song]].|Herdmother|[[The World/Settlements/Herds of the Heart\|Herds of the Heart]]|[[The World/POI/The Herd Stone\|The Herd Stone]]|
-|[[The World/NPCs/Irina Rykov\|Irina Rykov]]|Herdmother of the [[Ironhoof\|Ironhoof]] and mother of [[Helga Rykov\|Helga Rykov]]|Herdmother|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
 |[[The World/NPCs/Igor Rykov\|Igor Rykov]]|Warrior of the [[Ironhoof\|Ironhoof]] and father of [[Helga Rykov\|Helga Rykov]].|Warrior|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Port 7\|Port 7]]|
+|[[The World/NPCs/Irina Rykov\|Irina Rykov]]|Herdmother of the [[Ironhoof\|Ironhoof]] and mother of [[Helga Rykov\|Helga Rykov]]|Herdmother|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
 |[[The World/NPCs/Kirill Temnikov\|Kirill Temnikov]]|Young, quick and charming. Speaks for his clan at the Herdcall.|Voice of the Shadowhoof|[[The World/Settlements/Herds of the Heart\|Herds of the Heart]]|[[The World/POI/The Herd Stone\|The Herd Stone]]|
 |[[The World/NPCs/Lada Nazarov\|Lada Nazarov]]|A young seer who knows every verse of the Long Song. Speaks for her clan at the Herdcall.|Voice of the Spirithoof|[[The World/Settlements/Herds of the Heart\|Herds of the Heart]]|[[The World/POI/The Herd Stone\|The Herd Stone]]|
 |[[The World/NPCs/Oksana Skorinov\|Oksana Skorinov]]|Herdmother of the [[Windhoof\|Windhoof]] and the fastest rider.|Herdmother|[[The World/Settlements/Herds of the Heart\|Herds of the Heart]]|[[The World/POI/The Herd Stone\|The Herd Stone]]|
@@ -80,5 +80,3 @@ Basic overview
 |Name|Description|
 |---|---|
 |[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
-
-

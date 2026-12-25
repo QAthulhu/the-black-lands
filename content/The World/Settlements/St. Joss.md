@@ -2,7 +2,7 @@
 publish: true
 description: A flourishing city of luxury run by the benevolent [[Grandpa Joe|Consul Josiah]]
 created: 2026-12-12T19:34:36.883Z
-modified: 2026-12-24T18:09:32.147Z
+modified: 2026-12-25T13:05:46.296Z
 ---
 
 
@@ -60,8 +60,6 @@ Basic overview
 |Name|Description|Occupation|Home|Current Location|
 |---|---|---|---|---|
 |[[_Players and PCs/PCs/Nanduin\|Nanduin]]|A spy for [[The Harpers\|The Harpers]] with a smile that goes from ear to ear.|Spy|Unknown|[[The World/Settlements/St. Joss\|St. Joss]]|
-
-
 
 
 

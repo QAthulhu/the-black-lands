@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-12T19:34:36.888Z
-modified: 2026-12-24T18:09:32.001Z
+modified: 2026-12-25T13:05:46.304Z
 ---
 
 > [!infobox]
@@ -32,8 +32,6 @@ Basic overview
 |[[_Players and PCs/PCs/Jace of the Hidden Valley\|Jace of the Hidden Valley]]|Way of Shadow monk who will protect cousin at all costs|Adventurer|[[The World/Settlements/The Hidden Valley\|The Hidden Valley]]|[[The World/Settlements/Port 8\|Port 8]]|
 |[[The World/NPCs/Nobu\|Nobu]]|Uncle of [[Hana of the Hidden Valley\|Hana]] and [[Jace of the Hidden Valley\|Jace]] and the Herald of [[The Void\|The Void]].|Herald of [[The Void\|The Void]]|[[The World/Settlements/The Hidden Valley\|The Hidden Valley]]|Unknown|
 #### Visitors
-
-
 
 
 

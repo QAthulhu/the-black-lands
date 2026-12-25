@@ -2,7 +2,7 @@
 publish: true
 description: A city in the [[Easterlands]] ruled by the [[Clergy of Lathander]].
 created: 2026-12-23T10:18:38.793Z
-modified: 2026-12-24T18:09:31.801Z
+modified: 2026-12-25T13:05:46.187Z
 ---
 
 > [!infobox|right]
@@ -60,8 +60,6 @@ A city in the [[Easterlands]] ruled by the [[Clergy of Lathander]], the church o
 #### Citizens
 
 #### Visitors
-
-
 
 
 

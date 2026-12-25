@@ -2,7 +2,7 @@
 publish: true
 description: A proud, militant kingdom in [[The Black Lands]].
 created: 2026-12-12T19:34:36.869Z
-modified: 2026-12-24T18:09:31.823Z
+modified: 2026-12-25T13:05:46.281Z
 ---
 
 
@@ -60,7 +60,5 @@ Basic overview
 |Name|Description|Type|
 |---|---|---|
 |[[The World/POI/The Argent Bastion\|The Argent Bastion]]|A fortress-monastery and headquarters of [[The Silver Dawn\|The Silver Dawn]].|Fortress|
-
-
 
 

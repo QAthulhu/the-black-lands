@@ -2,7 +2,7 @@
 publish: true
 description: The district of the elite of [[The Shades]], where wealth and military power intertwine to enforce dominance.
 created: 2026-12-12T19:34:36.867Z
-modified: 2026-12-24T18:09:32.026Z
+modified: 2026-12-25T13:05:46.277Z
 ---
 
 
@@ -58,5 +58,3 @@ Home to the city’s aristocrats, merchants, and military leaders known as [[The
 |Name|Description|
 |---|---|
 |[[The World/Factions/The Stalwarts\|The Stalwarts]]|One of the ruling factions of [[The Shades\|The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion.|
-
-

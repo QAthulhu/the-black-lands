@@ -2,7 +2,7 @@
 publish: true
 description: A village in [[Blackpool]].
 created: 2026-12-12T19:34:36.855Z
-modified: 2026-12-24T18:09:32.272Z
+modified: 2026-12-25T13:05:46.248Z
 ---
 
 
@@ -57,8 +57,6 @@ Basic overview
 |---|---|---|---|---|
 |[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|A member of the [[Takers Guild\|Takers Guild]].|Thief|[[The World/Settlements/Northwood\|Northwood]]|[[The World/Settlements/Port 7\|Port 7]]|
 #### Visitors
-
-
 
 
 

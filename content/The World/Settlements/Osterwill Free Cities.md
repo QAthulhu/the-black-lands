@@ -2,7 +2,7 @@
 publish: true
 description: A group of independent city-states on the eastern side of [[The Northern Hold]]
 created: 2026-12-12T19:34:36.858Z
-modified: 2026-12-24T18:09:31.817Z
+modified: 2026-12-25T13:05:46.257Z
 ---
 
 
@@ -31,8 +31,6 @@ Basic overview
 #### Citizens
 
 #### Visitors
-
-
 
 
 

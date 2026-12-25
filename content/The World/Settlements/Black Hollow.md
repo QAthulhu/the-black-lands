@@ -2,7 +2,7 @@
 publish: true
 description: A small village on the far outskirts of [[The Hollowfields]] now reduced to rubble and ash.
 created: 2026-12-12T19:34:36.819Z
-modified: 2026-12-24T18:09:32.097Z
+modified: 2026-12-25T13:05:46.161Z
 ---
 
 
@@ -36,8 +36,6 @@ Basic overview
 #### Citizens
 
 #### Visitors
-
-
 
 
 

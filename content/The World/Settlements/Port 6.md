@@ -2,7 +2,7 @@
 publish: true
 description: A formerly prosperous city that has become a haven of criminal activity.
 created: 2026-12-12T19:34:36.861Z
-modified: 2026-12-24T18:09:31.838Z
+modified: 2026-12-25T13:05:46.266Z
 ---
 
 
@@ -67,5 +67,3 @@ Basic overview
 |Name|Description|
 |---|---|
 |[[The World/Factions/Titanium Tarrasques\|Titanium Tarrasques]]|The elite grudgby team of [[Port 6\|Port 6]].|
-
-

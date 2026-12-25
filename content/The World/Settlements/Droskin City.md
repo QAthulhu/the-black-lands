@@ -2,7 +2,7 @@
 publish: true
 description: The capital of the [[Dominion of Droskin]] and seat of power of [[Dong Yue]].
 created: 2026-12-12T19:34:36.836Z
-modified: 2026-12-24T18:09:31.775Z
+modified: 2026-12-25T13:05:46.203Z
 ---
 
 
@@ -42,8 +42,6 @@ Basic overview
 |---|---|---|---|---|
 |[[The World/NPCs/Vasili Rostrum\|Vasili Rostrum]]|Servant of [[Dong Yue\|Dong Yue]].|Servant|[[The World/Settlements/Droskin City\|Droskin City]]|[[The World/Settlements/Droskin City\|Droskin City]]|
 #### Visitors
-
-
 
 
 

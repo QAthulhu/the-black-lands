@@ -2,7 +2,7 @@
 publish: true
 description: A quaint little village in [[The Black Lands]].
 created: 2026-12-12T19:34:36.843Z
-modified: 2026-12-24T18:09:32.077Z
+modified: 2026-12-25T13:05:46.214Z
 ---
 
 
@@ -52,8 +52,6 @@ Basic overview
 #### Citizens
 
 #### Visitors
-
-
 
 
 

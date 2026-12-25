@@ -2,7 +2,7 @@
 publish: true
 description: A moving city controlled by [[Tyche]].
 created: 2026-12-12T19:34:36.852Z
-modified: 2026-12-24T18:09:32.324Z
+modified: 2026-12-25T13:05:46.244Z
 ---
 
 
@@ -23,9 +23,9 @@ modified: 2026-12-24T18:09:32.324Z
 > Realm | [[The World/Settlements/Mischief.md|Mischief]] |
 >
 > Evaluation Error: TypeError: Cannot read properties of null (reading 'position')
->     at eval (eval at <anonymous> (app://obsidian.md/_plugin/f59a5384d1d7b05f/.obsidian%2Fplugins%2Fdataview?id=dataview:19027:16), <anonymous>:2:58)
+>     at eval (eval at <anonymous> (app://obsidian.md/_plugin/f59a5384d1d7b05f/.obsidian%2Fplugins%2Fdataview?id=dataview:19027:16), <anonymous>:3:58)
 >     at Array.map (<anonymous>)
->     at eval (eval at <anonymous> (app://obsidian.md/_plugin/f59a5384d1d7b05f/.obsidian%2Fplugins%2Fdataview?id=dataview:19027:16), <anonymous>:2:46)
+>     at eval (eval at <anonymous> (app://obsidian.md/_plugin/f59a5384d1d7b05f/.obsidian%2Fplugins%2Fdataview?id=dataview:19027:16), <anonymous>:3:46)
 >     at DataviewInlineApi.<anonymous> (plugin:dataview:19027:16)
 >     at evalInContext (plugin:dataview:19028:7)
 >     at asyncEvalInContext (plugin:dataview:19038:32)
@@ -81,5 +81,3 @@ Basic overview
 |[[The World/Factions/Heroes of 47\|Heroes of 47]]|One of the factions playing the games in [[Mischief\|Mischief]].|
 |[[The World/Factions/House of Hearts\|House of Hearts]]|A ruling faction in [[Mischief\|Mischief]] favored by [[Tyche\|Tyche]] himself.|
 |[[The World/Factions/The Lucky Syndicate\|The Lucky Syndicate]]|One of the teams residing in [[Mischief\|Mischief]] trying to win their games.|
-
-

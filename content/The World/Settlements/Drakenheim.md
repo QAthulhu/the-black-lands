@@ -2,7 +2,7 @@
 publish: true
 description: A duchy within the kingdom of [[Ravosia]] plagued by constant battle and dark cults.
 created: 2026-12-12T19:34:36.835Z
-modified: 2026-12-24T18:09:31.899Z
+modified: 2026-12-25T13:05:46.199Z
 ---
 
 
@@ -43,7 +43,5 @@ Basic overview
 |Name|Description|Type|
 |---|---|---|
 |[[The World/POI/The Argent Bastion\|The Argent Bastion]]|A fortress-monastery and headquarters of [[The Silver Dawn\|The Silver Dawn]].|Fortress|
-
-
 
 

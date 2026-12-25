@@ -2,7 +2,7 @@
 publish: true
 description: A county within the duchy of [[Auvell]].
 created: 2026-12-12T19:34:36.872Z
-modified: 2026-12-24T18:09:31.804Z
+modified: 2026-12-25T13:05:46.287Z
 ---
 
 
@@ -48,8 +48,6 @@ Basic overview
 |---|---|---|---|---|
 |[[_Players and PCs/PCs/Alistair Vael\|Alistair Vael]]|A fallen paladin on a search for death.|Adventurer|[[The World/Settlements/Redwatch Keep\|Redwatch Keep]]|[[The World/Regions/Pazunia\|Pazunia]]|
 #### Visitors
-
-
 
 
 

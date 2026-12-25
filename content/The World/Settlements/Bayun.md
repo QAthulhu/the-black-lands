@@ -2,7 +2,7 @@
 publish: true
 description: A small farming village that secretly hides the [[Woo Clan Archives]].
 created: 2026-12-12T19:34:36.818Z
-modified: 2026-12-24T18:09:31.791Z
+modified: 2026-12-25T13:05:46.157Z
 ---
 
 
@@ -41,7 +41,5 @@ Basic overview
 |Name|Description|Type|
 |---|---|---|
 |[[The World/POI/Woo Clan Archives\|Woo Clan Archives]]|An underground library holding the [[Woo Clan\|Woo Clan]]'s most classified documents.|Library|
-
-
 
 

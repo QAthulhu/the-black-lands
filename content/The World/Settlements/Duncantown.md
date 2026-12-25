@@ -2,7 +2,7 @@
 publish: true
 description: A mining town rich in [[brumestone]] on [[The Gate]].
 created: 2026-12-12T19:34:36.838Z
-modified: 2026-12-24T18:09:32.311Z
+modified: 2026-12-25T13:05:46.206Z
 ---
 
 
@@ -55,8 +55,6 @@ Basic overview
 #### Citizens
 
 #### Visitors
-
-
 
 
 

@@ -2,7 +2,7 @@
 publish: true
 description: A large city to the south of [[The Black Lands]] that has made its fortunes in mining.
 created: 2026-12-12T19:34:36.829Z
-modified: 2026-12-24T18:09:32.314Z
+modified: 2026-12-25T13:05:46.176Z
 ---
 
 
@@ -37,8 +37,6 @@ Basic overview
 ## Visitors
 | Name | Description | Occupation | Home |
 | ---- | ----------- | ---------- | ---- |
-
-
 
 
 

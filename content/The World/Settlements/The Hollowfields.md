@@ -2,7 +2,7 @@
 publish: true
 description: A large county of once fertile farmlands, now ravaged by unholy plagues and undeath.
 created: 2026-12-12T19:34:36.890Z
-modified: 2026-12-24T18:09:32.309Z
+modified: 2026-12-25T13:05:46.312Z
 ---
 
 
@@ -32,8 +32,6 @@ Basic overview
 #### Citizens
 
 #### Visitors
-
-
 
 
 

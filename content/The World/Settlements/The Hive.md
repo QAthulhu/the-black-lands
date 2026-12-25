@@ -2,7 +2,7 @@
 publish: true
 description: The district of order and mechanical precision of [[The Shades]] and ruled by [[The Made]].
 created: 2026-12-12T19:34:36.889Z
-modified: 2026-12-24T18:09:32.305Z
+modified: 2026-12-25T13:05:46.308Z
 ---
 
 
@@ -52,5 +52,3 @@ The Hive is a stark, symmetrical district where functionality reigns supreme, wi
 |Name|Description|
 |---|---|
 |[[The World/Factions/The Made\|The Made]]|A former ruling faction of [[The Shades\|The Shades]], now defunct.|
-
-
