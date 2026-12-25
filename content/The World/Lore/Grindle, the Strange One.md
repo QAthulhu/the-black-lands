@@ -2,7 +2,7 @@
 publish: true
 title: Grindle, the Strange One
 created: 2026-12-18T21:01:36.252Z
-modified: 2026-12-24T18:16:54.445Z
+modified: 2026-12-24T21:07:59.777Z
 ---
 
 
@@ -11,10 +11,9 @@ modified: 2026-12-24T18:16:54.445Z
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Category |  | 
+> Category | Story | 
 > Event Date |  |
 > Location |  |
-> Related | [[The World/Lore/Grindle, the Strange One.md|Grindle, the Strange One]] |
 
 # Overview 
 Grindle the Strange One 
@@ -66,6 +65,9 @@ Like maybe, just maybe, his heart could rest.
 
 The End.
 
-# Associated Works 
-| Name | Description | Type |
-| ---- | ----------- | ---- |
+# Related
+
+|Name|Type|Description|
+|---|---|---|
+|[[The World/Lore/Grindle, the Strange One\|Grindle, the Strange One]]|Story||
+

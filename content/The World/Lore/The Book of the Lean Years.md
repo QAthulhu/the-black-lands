@@ -3,7 +3,7 @@ publish: true
 title: The Book of the Lean Years
 description: A scripture of Lathander for hungry times, when the stores are carried off.
 created: 2026-12-23T10:18:38.809Z
-modified: 2026-12-24T18:00:45.000Z
+modified: 2026-12-24T21:02:06.211Z
 ---
 
 
@@ -32,9 +32,10 @@ Hold on to each other through the long gray days. No cloud has ever outlasted th
 
 Keep the ember warm. The morning knows the way back.
 
-# Associated Lore
-| Name                                                                     | Type | Description                                                       |
-| ------------------------------------------------------------------------ | ---- | ----------------------------------------------------------------- |
-| [[The World/Factions/Clergy of Lathander.md\|Clergy of Lathander]]       | \-   | The clergy of Lathander in [[Enchanted Kingdom]].                 |
-| [[The World/Factions/Daughters of Lethander.md\|Daughters of Lethander]] | \-   | Worshippers of the sun god [[Lethander]] and rulers of [[Port 8]] |
+# Related
 
+|Name|Type|Description|
+|---|---|---|
+|[[Lathander\|Lathander]]|||
+|[[The World/Factions/Clergy of Lathander\|Clergy of Lathander]]|faction|The clergy of Lathander in [[Enchanted Kingdom\|Enchanted Kingdom]].|
+|[[The World/Factions/Daughters of Lethander\|Daughters of Lethander]]|faction|Worshippers of the sun god [[Lethander\|Lethander]] and rulers of [[Port 8\|Port 8]]|

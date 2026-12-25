@@ -3,7 +3,7 @@ publish: true
 title: The Book of Ages
 description: The story detailing the creation of the world.
 created: 2026-12-18T21:01:37.626Z
-modified: 2026-12-24T18:16:30.027Z
+modified: 2026-12-24T21:02:06.194Z
 ---
 
 > [!infobox]
@@ -55,11 +55,11 @@ So in a final act of singularity, An Luthia committed cosmic suicide and in doin
 
 "Their love was pure, but so was it tremendous and deep. Two infinities collided and brought form to more forms. Their pairing brought life to the first gods."
 
-# Associated Lore
-| Name                                       | Type           | Description                                                                         |
-| ------------------------------------------ | -------------- | ----------------------------------------------------------------------------------- |
-| [[The World/NPCs/An Luthia.md\|An Luthia]] | Primordial God | The primordial creator of all life.                                                 |
-| [[The World/NPCs/Aya.md\|Aya]]             | Primordial God | The white flame and creator of the heavens.                                         |
-| [[The World/NPCs/The Void.md\|The Void]]   | Primordial God | Perfect Emptiness. The endless, hungry nothingness that exists outside of creation. |
-| [[The World/NPCs/Un.md\|Un]]               | Primordial God | The black flame and creator of the hells.                                           |
+# Related
 
+|Name|Type|Description|
+|---|---|---|
+|[[The World/NPCs/An Luthia\|An Luthia]]|Primordial God|The primordial creator of all life.|
+|[[The World/NPCs/The Void\|The Void]]|Primordial God|Perfect Emptiness. The endless, hungry nothingness that exists outside of creation.|
+|[[The World/NPCs/Aya\|Aya]]|Primordial God|The white flame and creator of the heavens.|
+|[[The World/NPCs/Un\|Un]]|Primordial God|The black flame and creator of the hells.|

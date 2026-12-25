@@ -2,7 +2,7 @@
 publish: true
 title: Dai Lo
 created: 2026-12-18T21:01:36.240Z
-modified: 2026-12-24T18:16:54.448Z
+modified: 2026-12-24T21:07:59.811Z
 ---
 
 
@@ -11,10 +11,9 @@ modified: 2026-12-24T18:16:54.448Z
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Category |  | 
+> Category | Culture | 
 > Event Date |  |
 > Location |  |
-> Related | [[The World/Factions/Woo Clan.md|Woo Clan]] |
 
 # Overview 
 The Dai Lo is the leader of the [[Woo Clan]] and therefore has great influence over [[Faerûn]]
@@ -27,6 +26,9 @@ The Dai Lo is the leader of the [[Woo Clan]] and therefore has great influence o
 [[Richmond Woo]]
 [[Jack Woo]]
 
-# Associated Works 
-| Name | Description | Type |
-| ---- | ----------- | ---- |
+# Related
+
+|Name|Type|Description|
+|---|---|---|
+|[[The World/Factions/Woo Clan\|Woo Clan]]|faction|An information brokerage under the guise of a courier service.|
+

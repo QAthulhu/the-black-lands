@@ -3,7 +3,7 @@ publish: true
 title: Sunmaize
 description: A special corn native to the [[Enchanted Kingdom]] that glows in the sun.
 created: 2026-12-23T10:18:49.617Z
-modified: 2026-12-24T18:00:45.019Z
+modified: 2026-12-24T21:07:59.895Z
 ---
 
 
@@ -12,10 +12,9 @@ modified: 2026-12-24T18:00:45.019Z
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Category |  | 
+> Category | Plant | 
 > Event Date |  |
 > Location | [[The World/Settlements/Enchanted Kingdom.md|Enchanted Kingdom]] |
-> Related | [[The World/NPCs/Purdue.md|Purdue]] |
 
 # Overview
 A special corn native to the [[Enchanted Kingdom]]. Its stalks glow in the sun, and whole fields of it shine gold in the morning light. For the people of the kingdom it is the pride of the land.
@@ -23,6 +22,9 @@ A special corn native to the [[Enchanted Kingdom]]. Its stalks glow in the sun, 
 # Historical Context
 The Sunmaize flourished under the rule of [[Ambrose|King Ambrose]]. [[Purdue|King Purdue]] later burned the fields to grow [[Moonpoppy|moonpoppy]] in their place.
 
-# Associated Works 
-| Name | Description | Type |
-| ---- | ----------- | ---- |
+# Related
+
+|Name|Type|Description|
+|---|---|---|
+|[[The World/NPCs/Purdue\|Purdue]]|npc|The King of the [[Enchanted Kingdom\|Enchanted Kingdom]], who first served [[Ambrose\|King Ambrose]] as his chief advisor.|
+

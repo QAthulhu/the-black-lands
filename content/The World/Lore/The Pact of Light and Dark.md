@@ -2,7 +2,7 @@
 publish: true
 title: The Pact of Light and Dark
 created: 2026-12-18T21:01:37.914Z
-modified: 2026-12-24T18:16:31.689Z
+modified: 2026-12-24T21:02:06.259Z
 ---
 
 
@@ -21,7 +21,4 @@ Provide a brief overview of the work—what it is about or its significance in t
 # Content
 Include some content, lyrics, or excerpts from the book or song.
 
-# Associated Lore
-| Name | Type | Description |
-| ---- | ---- | ----------- |
 

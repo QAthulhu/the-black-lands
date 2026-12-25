@@ -2,7 +2,7 @@
 publish: true
 title: A Song of Bard and Friend
 created: 2026-12-18T21:01:35.878Z
-modified: 2026-12-24T18:16:30.105Z
+modified: 2026-12-24T21:02:05.789Z
 ---
 
 
@@ -47,8 +47,8 @@ En Garde En Garde the Gods will all fold
 End Garde En Garde It’s not so bad
 For the Bard has his best friend to wander the land
 
-# Associated Lore
-| Name                                       | Type | Description                                            |
-| ------------------------------------------ | ---- | ------------------------------------------------------ |
-| [[_Players and PCs/PCs/Duriks.md\|Duriks]] | \-   | A dwarven craftsman that inspires others through song. |
+# Related
 
+|Name|Type|Description|
+|---|---|---|
+|[[_Players and PCs/PCs/Duriks\|Duriks]]|player-character|A dwarven craftsman that inspires others through song.|

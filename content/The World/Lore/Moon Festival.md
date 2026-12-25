@@ -2,7 +2,7 @@
 publish: true
 title: Moon Festival
 created: 2026-12-18T21:01:36.901Z
-modified: 2026-12-24T18:16:54.458Z
+modified: 2026-12-24T21:07:59.867Z
 ---
 
 
@@ -11,15 +11,17 @@ modified: 2026-12-24T18:16:54.458Z
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Category |  | 
+> Category | Culture | 
 > Event Date |  |
 > Location | [[The World/Settlements/Tenerife.md|Tenerife]] |
-> Related | [[The World/Settlements/Tenerife.md|Tenerife]] |
 
 # Overview 
 A festival celebrated by the kingdom of [[Tenerife]] and the moon goddess [[Selene]]
 
-# Associated Works 
-| Name                                                                 | Description | Type  |
-| -------------------------------------------------------------------- | ----------- | ----- |
-| [[The World/Lore/The Ballad of the Moon.md\|The Ballad of the Moon]] | \-          | Story |
+# Related
+
+|Name|Type|Description|
+|---|---|---|
+|[[The World/Settlements/Tenerife\|Tenerife]]|Kingdom|An independent city in [[The Black Lands\|The Black Lands]] that worships the moon.|
+|[[The World/Lore/The Ballad of the Moon\|The Ballad of the Moon]]|Story||
+

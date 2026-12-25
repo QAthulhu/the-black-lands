@@ -3,7 +3,7 @@ publish: true
 title: Pixie Dust
 description: An opioid drug powder made from [[Moonpoppy|moonpoppy]].
 created: 2026-12-23T10:18:38.803Z
-modified: 2026-12-24T18:00:44.984Z
+modified: 2026-12-24T21:07:59.819Z
 ---
 
 
@@ -12,10 +12,9 @@ modified: 2026-12-24T18:00:44.984Z
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Category |  | 
+> Category | Substance | 
 > Event Date |  |
 > Location | [[The World/Settlements/Enchanted Kingdom.md|Enchanted Kingdom]] |
-> Related | [[The World/Lore/Moonpoppy.md|Moonpoppy]] |
 
 # Overview
 An opioid drug powder made from [[Moonpoppy|moonpoppy]]. Those who take it smile at nothing and wander the street corners of the [[Enchanted Kingdom]] in a daze.
@@ -23,6 +22,9 @@ An opioid drug powder made from [[Moonpoppy|moonpoppy]]. Those who take it smile
 # Historical Context
 As the fields turned to moonpoppy, pixie dust spread through the kingdom, and people on the street corners of the capital took it in great numbers.
 
-# Associated Works 
-| Name | Description | Type |
-| ---- | ----------- | ---- |
+# Related
+
+|Name|Type|Description|
+|---|---|---|
+|[[The World/Lore/Moonpoppy\|Moonpoppy]]|Plant|A poppy plant that is harvested to make [[Pixie Dust\|Pixie Dust]].|
+

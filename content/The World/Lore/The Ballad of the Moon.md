@@ -2,7 +2,7 @@
 publish: true
 title: The Ballad of the Moon
 created: 2026-12-18T21:01:37.538Z
-modified: 2026-12-24T18:16:30.008Z
+modified: 2026-12-24T21:02:06.167Z
 ---
 
 
@@ -31,10 +31,12 @@ The two now mortal paramores mingled with the people of the Earth and Lunaria, s
 # Content
 Include some content, lyrics, or excerpts from the book or song.
 
-# Associated Lore
-| Name                                               | Type    | Description                                                        |
-| -------------------------------------------------- | ------- | ------------------------------------------------------------------ |
-| [[The World/Lore/Moon Festival.md\|Moon Festival]] | Culture | \-                                                                 |
-| [[The World/Settlements/Tenerife.md\|Tenerife]]    | Kingdom | An independent city in [[The Black Lands]] that worships the moon. |
-| [[The World/NPCs/Tyche.md\|Tyche]]                 | God     | The God of Luck and ruler of [[Mischief]].                         |
+# Related
 
+|Name|Type|Description|
+|---|---|---|
+|[[The World/Settlements/Tenerife\|Tenerife]]|Kingdom|An independent city in [[The Black Lands\|The Black Lands]] that worships the moon.|
+|[[Lunaria\|Lunaria]]|||
+|[[The World/NPCs/Tyche\|Tyche]]|God|The God of Luck and ruler of [[Mischief\|Mischief]].|
+|[[Selene\|Selene]]|||
+|[[The World/Lore/Moon Festival\|Moon Festival]]|Culture||

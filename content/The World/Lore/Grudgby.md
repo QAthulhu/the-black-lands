@@ -3,7 +3,7 @@ publish: true
 title: Grudgby
 description: A magic sport played in [[The Black Lands]].
 created: 2026-12-18T21:01:36.555Z
-modified: 2026-12-24T18:00:44.970Z
+modified: 2026-12-24T21:07:59.796Z
 ---
 
 
@@ -12,10 +12,9 @@ modified: 2026-12-24T18:00:44.970Z
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Category |  | 
+> Category | Sport | 
 > Event Date |  |
 > Location |  |
-> Related |  |
 
 # Overview 
 Provide a brief overview of this knowledge, event, or festival—its **origin, significance, or impact**. 
@@ -87,4 +86,6 @@ After seeing a roll (but before result), they may:
 ### Known Teams
 - The [[Port 7]] [[Mithril Stronghearts]]
 - The [[Port 6]] [[Titanium Tarrasques]]
+
+
 

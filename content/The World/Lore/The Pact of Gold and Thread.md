@@ -2,7 +2,7 @@
 publish: true
 title: The Pact of Gold and Thread
 created: 2026-12-18T21:01:37.905Z
-modified: 2026-12-24T18:16:31.550Z
+modified: 2026-12-24T21:02:06.244Z
 ---
 
 
@@ -23,7 +23,4 @@ This document is considered one of the most significant political and magical ag
 # Content
 Include some content, lyrics, or excerpts from the book or song.
 
-# Associated Lore
-| Name | Type | Description |
-| ---- | ---- | ----------- |
 

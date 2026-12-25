@@ -2,7 +2,7 @@
 publish: true
 title: Rigel Ahavok's Goodbye Letter
 created: 2026-12-18T21:01:37.271Z
-modified: 2026-12-24T18:00:44.982Z
+modified: 2026-12-24T21:02:06.116Z
 ---
 
 
@@ -36,7 +36,4 @@ Be brave, my loves. Be strong. And never, ever, let the light of our craft dim.
 
 Forever with you, High Matriarch Rigel Ahavok
 
-# Associated Lore
-| Name | Type | Description |
-| ---- | ---- | ----------- |
 
