@@ -962,12 +962,28 @@ $gallery-radius: 6px;
       margin-top: 0;
     }
 
-    // notes with many backlinks: a short scrollable strip instead of a wall of links
-    .backlinks ul {
-      max-height: 5.5rem;
-      overflow-y: auto;
-      overscroll-behavior: contain;
-      padding-right: 0.4rem;
+    // phones: the box is only a heading; tapping it opens the links in a popup
+    // (see backlinksaccordion.inline.ts)
+    .backlinks.bl-acc {
+      > h3 {
+        cursor: pointer;
+        user-select: none;
+        margin-bottom: 0;
+
+        &::after {
+          content: "▾";
+          margin-left: 0.4rem;
+          font-size: 0.8em;
+        }
+
+        .bl-count {
+          display: inline;
+        }
+      }
+
+      > ul {
+        display: none;
+      }
     }
   }
 
@@ -1011,4 +1027,85 @@ $gallery-radius: 6px;
   .statblock-plugin-parent {
     width: 100%;
   }
+}
+
+// Backlinks count is only shown on phones, where the list is behind a popup.
+.backlinks .bl-count {
+  display: none;
+  font-weight: 400;
+  font-size: 0.8em;
+  opacity: 0.7;
+}
+
+.bl-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.bl-dialog {
+  background: var(--light);
+  color: var(--darkgray);
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  width: min(420px, 100%);
+  max-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+
+  .bl-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.7rem 1rem;
+    border-bottom: 1px solid var(--lightgray);
+    color: var(--secondary);
+  }
+
+  .bl-close {
+    background: none;
+    border: 0;
+    font-size: 1.6rem;
+    line-height: 1;
+    color: var(--darkgray);
+    cursor: pointer;
+    padding: 0 0.3rem;
+  }
+
+  .bl-list {
+    list-style: none;
+    margin: 0;
+    padding: 0.5rem 1rem 0.8rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    li {
+      padding: 0.35rem 0;
+      margin: 0;
+      border: 0;
+      background: transparent;
+
+      &::before {
+        content: "◆";
+        font-size: 0.6em;
+        margin-right: 0.5rem;
+        vertical-align: middle;
+      }
+    }
+
+    a {
+      text-decoration: none;
+      font-weight: 500;
+    }
+  }
+}
+
+body.bl-open {
+  overflow: hidden;
 }

@@ -10,6 +10,8 @@ import popoverScript from "../../components/scripts/popover.inline"
 // @ts-ignore
 import prefetchScript from "../../components/scripts/prefetch.inline"
 // @ts-ignore
+import backlinksAccordionScript from "../../components/scripts/backlinksaccordion.inline"
+// @ts-ignore
 import editSuggestScript from "../../components/scripts/editsuggest.inline"
 import baseStyles from "../../styles/base.scss"
 import customStyles from "../../styles/custom.scss"
@@ -102,6 +104,7 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
 
   // suggest-an-edit button and editor on every note
   componentResources.afterDOMLoaded.push(editSuggestScript)
+  componentResources.afterDOMLoaded.push(backlinksAccordionScript)
   componentResources.css.push(editSuggestStyle)
 
   // Config values are written into the generated scripts as JSON string literals (`<` escaped),
