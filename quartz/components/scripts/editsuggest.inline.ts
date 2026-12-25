@@ -8,6 +8,9 @@ const BRANCH = "v5"
 const CONTENT_DIR = "content"
 const LABEL = "edit-suggestion"
 const MAX_URL = 7000
+// URL of the Cloudflare Worker in /worker (see worker/README.md). While empty, the editor falls
+// back to opening a prefilled GitHub issue page.
+const WORKER_URL = ""
 
 function rawUrl(filePath: string): string {
   return `https://raw.githubusercontent.com/${REPO}/${BRANCH}/${CONTENT_DIR}/${encodeURI(filePath)}`
@@ -201,6 +204,35 @@ function closeModal() {
   document.body.classList.remove("es-open")
 }
 
+async function submitViaWorker(
+  original: string,
+  edited: string,
+  entry: Entry,
+  note: string,
+): Promise<string> {
+  const path = `${CONTENT_DIR}/${entry.filePath}`
+  const diff = lineDiff(original.split("\n"), edited.split("\n"))
+  const body =
+    `**Page:** ${location.href.split("#")[0]}\n**Source:** \`${path}\` (published version)\n` +
+    (note.trim() ? `\n**Note from the editor:**\n${note.trim()}\n` : "") +
+    "\n<details open><summary>Changes</summary>\n\n```diff\n" +
+    diff +
+    "\n```\n\n</details>\n\n<details><summary>Full edited Markdown</summary>\n\n````markdown\n" +
+    edited +
+    "\n````\n\n</details>\n"
+  const res = await fetch(WORKER_URL, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({
+      title: `Edit suggestion: ${entry.title ?? entry.filePath}`,
+      body,
+      website: "",
+    }),
+  })
+  if (!res.ok) throw new Error("HTTP " + res.status)
+  return "sent"
+}
+
 function submit(original: string, edited: string, entry: Entry, note: string) {
   const path = `${CONTENT_DIR}/${entry.filePath}`
   const diff = lineDiff(original.split("\n"), edited.split("\n"))
@@ -256,7 +288,7 @@ async function openEditor(entry: Entry) {
   })
   const save = el("button", {
     class: "es-btn es-primary",
-    textContent: "Save & open GitHub issue",
+    textContent: WORKER_URL ? "Send suggestion" : "Save & open GitHub issue",
   })
   const cancel = el("button", { class: "es-btn", textContent: "Cancel" })
   const tabEdit = el("button", {
@@ -355,6 +387,23 @@ async function openEditor(entry: Entry) {
     const edited = ta.value.replace(/\r\n/g, "\n")
     if (edited === original) {
       alert("You haven't changed anything yet.")
+      return
+    }
+    if (WORKER_URL) {
+      save.disabled = true
+      save.textContent = "Sending…"
+      submitViaWorker(original, edited, entry, note.value)
+        .then(() => {
+          closeModal()
+          alert("Thanks! Your suggestion was sent.")
+        })
+        .catch((err) => {
+          save.disabled = false
+          save.textContent = "Send suggestion"
+          alert(
+            "Could not send your suggestion (" + (err as Error).message + "). Please try again.",
+          )
+        })
       return
     }
     const copied = submit(original, edited, entry, note.value)
