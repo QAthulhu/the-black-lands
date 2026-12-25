@@ -5,7 +5,7 @@ aliases:
 description: |
   An outcast on the run from his family's death.
 created: 2026-11-24T18:19:29.928Z
-modified: 2026-12-25T12:36:04.789Z
+modified: 2026-12-25T13:10:50.994Z
 ---
 
 
@@ -50,8 +50,9 @@ A brief description
 - [[THOF - S01E01 - AW - 05-17-26]]
 	- Joins [[The Tidemother's Table Crew]]
 
-
-
+# Factions
+| Name | Description |
+| ---- | ----------- |
 
 
 # Gallery

@@ -4,7 +4,7 @@ aliases:
   - None
 description: A ranger from the party of heroes that can travel through planes.
 created: 2026-12-18T17:10:23.555Z
-modified: 2026-12-25T12:36:05.384Z
+modified: 2026-12-25T13:10:50.825Z
 ---
 
 > [!infobox]
@@ -54,12 +54,10 @@ A brief description
 	- Gains a [[Token of Mokonoko Summoning]]: stoic, eagle, "Dusty"
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Planar Vanguards\|Planar Vanguards]]|A group of dimensional travelers.|
-|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
-
+| Name                                                               | Description                             |
+| ------------------------------------------------------------------ | --------------------------------------- |
+| [[The World/Factions/Planar Vanguards.md\|Planar Vanguards]]       | A group of dimensional travelers.       |
+| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
 
 
 # Gallery

@@ -4,7 +4,7 @@ aliases:
   - 
 description: A tabaxi thief on the search for her parents.
 created: 2026-12-18T16:37:22.490Z
-modified: 2026-12-25T12:36:04.683Z
+modified: 2026-12-25T13:10:50.803Z
 ---
 
 > [!infobox]
@@ -141,9 +141,7 @@ Unknown to most, Alyx suspects the Crown itself knows more about her parents' di
 		- Joins [[The Tidemother's Table Crew]]
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Masquerade Investigators\|The Masquerade Investigators]]|A group of adventures trying to solve the murder of [[King Henry Velmont\|King Henry Velmont]] during the Masquerade of Mysteries.|
-
+| Name                                                                                 | Description                                                                                                    |
+| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+| [[The World/Factions/The Masquerade Investigators.md\|The Masquerade Investigators]] | A group of adventures trying to solve the murder of [[King Henry Velmont]] during the Masquerade of Mysteries. |
 

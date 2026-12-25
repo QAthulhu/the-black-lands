@@ -2,7 +2,7 @@
 publish: true
 description: A greedy pixie that got caught trying to sneak into the Masquerade of Mysteries with a counterfeit ticket.
 created: 2026-12-18T17:10:23.567Z
-modified: 2026-12-25T05:25:10.332Z
+modified: 2026-12-25T13:10:50.835Z
 ---
 
 
@@ -31,9 +31,7 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Masquerade Investigators\|The Masquerade Investigators]]|A group of adventures trying to solve the murder of [[King Henry Velmont\|King Henry Velmont]] during the Masquerade of Mysteries.|
-
+| Name                                                                                 | Description                                                                                                    |
+| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+| [[The World/Factions/The Masquerade Investigators.md\|The Masquerade Investigators]] | A group of adventures trying to solve the murder of [[King Henry Velmont]] during the Masquerade of Mysteries. |
 

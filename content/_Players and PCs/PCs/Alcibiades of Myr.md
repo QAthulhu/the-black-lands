@@ -4,7 +4,7 @@ aliases:
   - Al
 description: A changeling warlock on the hunt for [[The Lucky Sindicate]]
 created: 2026-12-18T17:10:22.833Z
-modified: 2026-12-25T12:36:05.329Z
+modified: 2026-12-25T13:10:50.794Z
 ---
 
 > [!infobox]
@@ -67,11 +67,9 @@ Changeling warlock.
 		- Gains two scars on his palms in the shape of coins
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Harpers\|The Harpers]]|The Harpers are a semi-secret organization dedicated to preserving historical lore, maintaining the balance between nature and civilization, and defending the innocent from the forces of evil.|
-|[[The World/Factions/The Masquerade Investigators\|The Masquerade Investigators]]|A group of adventures trying to solve the murder of [[King Henry Velmont\|King Henry Velmont]] during the Masquerade of Mysteries.|
-|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
-
+| Name                                                                                 | Description                                                                                                                                                                                      |
+| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [[The World/Factions/The Harpers.md\|The Harpers]]                                   | The Harpers are a semi-secret organization dedicated to preserving historical lore, maintaining the balance between nature and civilization, and defending the innocent from the forces of evil. |
+| [[The World/Factions/The Masquerade Investigators.md\|The Masquerade Investigators]] | A group of adventures trying to solve the murder of [[King Henry Velmont]] during the Masquerade of Mysteries.                                                                                   |
+| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]]                   | The party of heroes of The Black Lands.                                                                                                                                                          |
 

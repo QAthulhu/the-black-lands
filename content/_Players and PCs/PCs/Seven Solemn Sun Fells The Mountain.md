@@ -2,7 +2,7 @@
 publish: true
 description: A dragonborn cleric that saved the world.
 created: 2026-12-18T17:10:25.466Z
-modified: 2026-12-25T05:25:10.303Z
+modified: 2026-12-25T13:10:50.966Z
 ---
 
 > [!infobox]
@@ -26,12 +26,10 @@ modified: 2026-12-25T05:25:10.303Z
 A brief description
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
-|[[The World/Factions/The Stormkeepers\|The Stormkeepers]]|Holy order of priests and clerics that worship Kord|
-
+| Name                                                               | Description                                         |
+| ------------------------------------------------------------------ | --------------------------------------------------- |
+| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands.             |
+| [[The World/Factions/The Stormkeepers.md\|The Stormkeepers]]       | Holy order of priests and clerics that worship Kord |
 
 
 # Gallery

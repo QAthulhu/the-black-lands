@@ -2,7 +2,7 @@
 publish: true
 description: A small but mighty barbarian who left his wife and friends to join [[The Lucky Sindicate]]
 created: 2026-12-18T17:10:23.527Z
-modified: 2026-12-25T05:25:10.343Z
+modified: 2026-12-25T13:10:50.821Z
 ---
 
 > [!infobox]
@@ -26,12 +26,10 @@ modified: 2026-12-25T05:25:10.343Z
 A brief description
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Lucky Syndicate\|The Lucky Syndicate]]|One of the teams residing in [[Mischief\|Mischief]] trying to win their games.|
-|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
-
+| Name                                                               | Description                                                          |
+| ------------------------------------------------------------------ | -------------------------------------------------------------------- |
+| [[The World/Factions/The Lucky Syndicate.md\|The Lucky Syndicate]] | One of the teams residing in [[Mischief]] trying to win their games. |
+| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands.                              |
 
 
 # Gallery

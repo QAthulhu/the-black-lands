@@ -5,7 +5,7 @@ aliases:
   - Half-inch Kinch
 description: A member of the [[Takers Guild]].
 created: 2026-12-18T17:10:24.666Z
-modified: 2026-12-25T12:36:06.146Z
+modified: 2026-12-25T13:10:50.916Z
 ---
 
 > [!infobox]
@@ -67,12 +67,10 @@ A brief description
 			- Gains a [[Token of Mokonoko Summoning]]: yellow, joyful, owl face, "Norigal"
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Takers Guild\|Takers Guild]]|A thieves guild that spans [[The Black Lands\|The Black Lands]].|
-|[[The World/Factions/The Masquerade Investigators\|The Masquerade Investigators]]|A group of adventures trying to solve the murder of [[King Henry Velmont\|King Henry Velmont]] during the Masquerade of Mysteries.|
-
+| Name                                                                                 | Description                                                                                                    |
+| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+| [[The World/Factions/Takers Guild.md\|Takers Guild]]                                 | A thieves guild that spans [[The Black Lands]].                                                                |
+| [[The World/Factions/The Masquerade Investigators.md\|The Masquerade Investigators]] | A group of adventures trying to solve the murder of [[King Henry Velmont]] during the Masquerade of Mysteries. |
 
 
 # Gallery

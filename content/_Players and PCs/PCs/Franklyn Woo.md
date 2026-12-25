@@ -4,7 +4,7 @@ aliases:
   - The Mailman
 description: A courier of the [[Woo Clan]] with a penchant for breaking shins.
 created: 2026-11-24T18:20:04.712Z
-modified: 2026-12-25T12:36:05.759Z
+modified: 2026-12-25T13:10:50.847Z
 ---
 
 
@@ -51,9 +51,7 @@ A brief description
 	- Vows that he will become the new [[Dai Lo]]
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Woo Clan\|Woo Clan]]|An information brokerage under the guise of a courier service.|
-
+| Name                                         | Description                                                    |
+| -------------------------------------------- | -------------------------------------------------------------- |
+| [[The World/Factions/Woo Clan.md\|Woo Clan]] | An information brokerage under the guise of a courier service. |
 

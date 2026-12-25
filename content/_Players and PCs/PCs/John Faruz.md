@@ -4,7 +4,7 @@ aliases:
   - None
 description: A prodigous wizard with limitless imagination and potential.
 created: 2026-12-18T17:12:42.796Z
-modified: 2026-12-25T12:36:05.599Z
+modified: 2026-12-25T13:10:50.883Z
 ---
 
 > [!infobox]
@@ -54,12 +54,10 @@ A brief description
 	- Regained [[Fabio]] after winning a bet against [[Hitchclove]]
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
-|[[The World/Factions/The Scidgiam Clan\|The Scidgiam Clan]]|The family that rules [[Astrazaelia\|Astrazaelia]].|
-
+| Name                                                               | Description                             |
+| ------------------------------------------------------------------ | --------------------------------------- |
+| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
+| [[The World/Factions/The Scidgiam Clan.md\|The Scidgiam Clan]]     | The family that rules [[Astrazaelia]].  |
 
 
 # Gallery

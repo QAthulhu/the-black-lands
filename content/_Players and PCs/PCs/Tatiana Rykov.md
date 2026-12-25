@@ -4,7 +4,7 @@ aliases:
   - 
 description: A young bodyguard and close friend of [[Helga Rykov]].
 created: 2026-11-25T18:18:16.394Z
-modified: 2026-12-25T12:36:05.709Z
+modified: 2026-12-25T13:10:50.972Z
 ---
 
 
@@ -48,11 +48,9 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
-
+| Name                                         | Description                                                                |
+| -------------------------------------------- | -------------------------------------------------------------------------- |
+| [[The World/Factions/Ironhoof.md\|Ironhoof]] | The Rykov clan, warriors that guard the [[Feywild]] in the innermost ring. |
 
 
 # Gallery

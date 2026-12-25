@@ -4,7 +4,7 @@ aliases:
   - Arnand Skypus
 description: A spy for [[The Harpers]] with a smile that goes from ear to ear.
 created: 2026-08-20T13:39:04.234Z
-modified: 2026-12-25T12:36:04.420Z
+modified: 2026-12-25T13:10:50.937Z
 ---
 
 
@@ -48,11 +48,9 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Harpers\|The Harpers]]|The Harpers are a semi-secret organization dedicated to preserving historical lore, maintaining the balance between nature and civilization, and defending the innocent from the forces of evil.|
-
+| Name                                               | Description                                                                                                                                                                                      |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [[The World/Factions/The Harpers.md\|The Harpers]] | The Harpers are a semi-secret organization dedicated to preserving historical lore, maintaining the balance between nature and civilization, and defending the innocent from the forces of evil. |
 
 
 # Gallery

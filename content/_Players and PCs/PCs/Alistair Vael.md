@@ -2,7 +2,7 @@
 publish: true
 description: A fallen paladin on a search for death.
 created: 2026-12-18T17:10:23.169Z
-modified: 2026-12-25T05:25:10.324Z
+modified: 2026-12-25T13:10:50.798Z
 ---
 
 > [!infobox]
@@ -29,6 +29,7 @@ A brief description
 # Involvement 
 - Outline of events involving this character
 
-
-
+# Factions
+| Name | Description |
+| ---- | ----------- |
 

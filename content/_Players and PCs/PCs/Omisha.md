@@ -2,7 +2,7 @@
 publish: true
 description: A cleric who must learn to control the power bestowed upon her by her divine lineage.
 created: 2026-12-18T17:10:25.021Z
-modified: 2026-12-25T05:25:10.429Z
+modified: 2026-12-25T13:10:50.940Z
 ---
 
 > [!infobox]
@@ -32,11 +32,9 @@ A brief description
 	- Hired by [[Gizmo Rockstein]] to help [[The Party of Heroes]] in their mission to [[Hell]]
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
-
+| Name                                                               | Description                             |
+| ------------------------------------------------------------------ | --------------------------------------- |
+| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
 
 
 # Gallery

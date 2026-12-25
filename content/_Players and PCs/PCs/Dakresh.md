@@ -5,7 +5,7 @@ aliases:
 description: |
   A former dockhand that made a deal with an entity of the depths.
 created: 2026-07-28T15:51:25.777Z
-modified: 2026-12-25T12:36:05.873Z
+modified: 2026-12-25T13:10:50.832Z
 ---
 
 
@@ -50,8 +50,9 @@ A brief description
 - [[THOF - S01E01 - AW - 05-17-26]]
 	- Joins [[The Tidemother's Table Crew]]
 
-
-
+# Factions
+| Name | Description |
+| ---- | ----------- |
 
 
 # Gallery

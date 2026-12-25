@@ -4,7 +4,7 @@ aliases:
   - Pet
 description: A former pit fighter-turned florist and part-time grudgby player.
 created: 2026-12-12T18:56:12.322Z
-modified: 2026-12-25T12:36:04.261Z
+modified: 2026-12-25T13:10:50.948Z
 ---
 
 > [!infobox]
@@ -73,11 +73,9 @@ Despite everything she has endured, Petal remains stubbornly hopeful. She believ
 	- Joins the [[Mithril Stronghearts]] grudgby team
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Mithril Stronghearts\|Mithril Stronghearts]]|The official grudgby team of [[Port 7\|Port 7]].|
-
+| Name                                                                 | Description                              |
+| -------------------------------------------------------------------- | ---------------------------------------- |
+| [[The World/Factions/Mithril Stronghearts.md\|Mithril Stronghearts]] | The official grudgby team of [[Port 7]]. |
 
 
 # Gallery

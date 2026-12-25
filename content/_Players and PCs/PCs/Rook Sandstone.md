@@ -2,7 +2,7 @@
 publish: true
 description: Earth Genasi Paladin with a love for mayonnaise.
 created: 2026-12-18T17:10:25.369Z
-modified: 2026-12-25T05:25:10.336Z
+modified: 2026-12-25T13:10:50.959Z
 ---
 
 > [!infobox]
@@ -26,11 +26,9 @@ modified: 2026-12-25T05:25:10.336Z
 Earth Genasi Paladin that was swallowed by the tarrasque. He became the tarrasque's seventh heart.
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
-
+| Name                                                               | Description                             |
+| ------------------------------------------------------------------ | --------------------------------------- |
+| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
 
 
 # Gallery

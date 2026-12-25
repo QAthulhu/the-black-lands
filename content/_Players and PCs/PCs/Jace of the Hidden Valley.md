@@ -2,7 +2,7 @@
 publish: true
 description: Way of Shadow monk who will protect cousin at all costs
 created: 2026-12-18T17:10:24.279Z
-modified: 2026-12-25T05:25:10.350Z
+modified: 2026-12-25T13:10:50.871Z
 ---
 
 > [!infobox]
@@ -46,11 +46,9 @@ modified: 2026-12-25T05:25:10.350Z
 	- Currently passed out in the infirmary of [[The Sunspire]] due to excessive drinking
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
-
+| Name                                                               | Description                             |
+| ------------------------------------------------------------------ | --------------------------------------- |
+| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
 
 
 # Gallery

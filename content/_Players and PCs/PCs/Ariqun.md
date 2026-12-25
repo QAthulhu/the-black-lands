@@ -4,7 +4,7 @@ aliases:
   - None
 description: A tiefling artificer with a passion for guns and exotic attire.
 created: 2025-10-23T19:03:31.369Z
-modified: 2026-12-25T12:36:06.036Z
+modified: 2026-12-25T13:10:50.807Z
 ---
 
 
@@ -48,11 +48,9 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
-
+| Name                                                               | Description                             |
+| ------------------------------------------------------------------ | --------------------------------------- |
+| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
 
 
 # Gallery

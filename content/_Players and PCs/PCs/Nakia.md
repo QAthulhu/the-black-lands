@@ -2,7 +2,7 @@
 publish: true
 description: A barbarian priest spreading the word of [[Jesu]].
 created: 2026-12-18T17:10:24.683Z
-modified: 2026-12-25T05:25:10.374Z
+modified: 2026-12-25T13:05:46.986Z
 ---
 
 > [!infobox]
@@ -28,7 +28,3 @@ A brief description
 
 # Involvement 
 - Outline of events involving this character
-
-
-
-

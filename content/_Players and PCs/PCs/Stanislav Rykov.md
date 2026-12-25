@@ -4,7 +4,7 @@ aliases:
   - Stan
 description: Bodyguard of [[Helga Rykov]].
 created: 2026-11-25T17:48:33.837Z
-modified: 2026-12-25T12:36:04.909Z
+modified: 2026-12-25T13:10:50.968Z
 ---
 
 > [!infobox]
@@ -49,11 +49,9 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
-
+| Name                                         | Description                                                                |
+| -------------------------------------------- | -------------------------------------------------------------------------- |
+| [[The World/Factions/Ironhoof.md\|Ironhoof]] | The Rykov clan, warriors that guard the [[Feywild]] in the innermost ring. |
 
 
 # Gallery

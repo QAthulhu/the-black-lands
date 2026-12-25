@@ -2,7 +2,7 @@
 publish: true
 description: A construct created by [[Gizmo]] and given life by [[The Party of Heroes]]. Gave his life to save [[The Made]].
 created: 2026-12-24T08:09:14.156Z
-modified: 2026-12-25T05:25:10.406Z
+modified: 2026-12-25T13:10:50.957Z
 ---
 
 > [!infobox]
@@ -45,12 +45,10 @@ A brief description
 	- Is filled with regret and sadness at the prospect of dying
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Made\|The Made]]|A former ruling faction of [[The Shades\|The Shades]], now defunct.|
-|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
-
+| Name                                                               | Description                                             |
+| ------------------------------------------------------------------ | ------------------------------------------------------- |
+| [[The World/Factions/The Made.md\|The Made]]                       | A former ruling faction of [[The Shades]], now defunct. |
+| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands.                 |
 
 
 # Gallery

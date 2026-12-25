@@ -4,7 +4,7 @@ aliases:
   - 
 description: Anger Management sponsor of [[Vladmir Rykov]] and bodyguard of [[Helga Rykov]].
 created: 2026-11-25T18:00:23.515Z
-modified: 2026-12-25T12:36:05.652Z
+modified: 2026-12-25T13:10:50.963Z
 ---
 
 > [!infobox]
@@ -47,11 +47,9 @@ A brief description
 - Outline of events involving this character
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
-
+| Name                                         | Description                                                                |
+| -------------------------------------------- | -------------------------------------------------------------------------- |
+| [[The World/Factions/Ironhoof.md\|Ironhoof]] | The Rykov clan, warriors that guard the [[Feywild]] in the innermost ring. |
 
 
 # Gallery

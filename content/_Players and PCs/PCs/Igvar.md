@@ -4,7 +4,7 @@ aliases:
   - None
 description: Short goblin Rune Knight
 created: 2026-07-12T15:47:13.051Z
-modified: 2026-12-25T12:36:04.478Z
+modified: 2026-12-25T13:10:50.868Z
 ---
 
 > [!infobox]
@@ -86,13 +86,11 @@ A brief description
 			- Tries to attack [[Shifty]], mistaking her and her tree home for the [[Heart Tree]]
 
 # Factions
-
-|File|Description|
-|---|---|
-|[[The World/Factions/The Beggar King\|The Beggar King]]|One of the ruling factions of [[The Shades\|The Shades]]. Represents the poor and marginalized.|
-|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
-|[[The World/Factions/The Stone Foot Clan\|The Stone Foot Clan]]|A goblin tribe that lives in the mountain caverns of Faerun.|
-
+| Name                                                               | Description                                                                         |
+| ------------------------------------------------------------------ | ----------------------------------------------------------------------------------- |
+| [[The World/Factions/The Beggar King.md\|The Beggar King]]         | One of the ruling factions of [[The Shades]]. Represents the poor and marginalized. |
+| [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands.                                             |
+| [[The World/Factions/The Stone Foot Clan.md\|The Stone Foot Clan]] | A goblin tribe that lives in the mountain caverns of Faerun.                        |
 
 
 
