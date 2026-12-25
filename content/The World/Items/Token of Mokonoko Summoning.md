@@ -4,7 +4,7 @@ aliases:
   - Mokonoko Token
 description: When attuned, this magical coin bonds with its bearer and awakens a majestic creature known as a Mokonoko, a large, semi-magical mount with an elemental affinity. Each token is unique, determining the color, elemental affinity, and personality of the summoned creature.
 created: 2026-12-18T21:01:39.265Z
-modified: 2026-12-24T18:00:46.284Z
+modified: 2026-12-25T05:25:10.195Z
 tags:
   - wondrous-item
   - summoning

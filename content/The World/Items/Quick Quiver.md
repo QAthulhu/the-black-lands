@@ -4,7 +4,7 @@ aliases:
   - ""
 description: A bow and arrow created by [[Copernicus]].
 created: 2026-12-18T21:01:38.933Z
-modified: 2026-12-24T18:16:32.272Z
+modified: 2026-12-25T05:25:10.187Z
 ---
 
 

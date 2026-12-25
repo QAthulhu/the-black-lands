@@ -4,7 +4,7 @@ aliases:
   - ""
 description: A pair of arcane infused gauntlets created by [[Copernicus]].
 created: 2026-12-18T21:01:38.324Z
-modified: 2026-12-24T18:16:32.179Z
+modified: 2026-12-25T05:25:10.175Z
 ---
 
 > [!infobox]

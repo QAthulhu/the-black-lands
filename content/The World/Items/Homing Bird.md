@@ -4,7 +4,7 @@ aliases:
   - 
 description: A small mechanical bird capable of delivering spoken or written messages to nearly any known destination.
 created: 2026-12-18T21:01:38.624Z
-modified: 2026-12-24T18:00:46.306Z
+modified: 2026-12-25T05:25:10.204Z
 tags:
   - wondrous item
   - communication
