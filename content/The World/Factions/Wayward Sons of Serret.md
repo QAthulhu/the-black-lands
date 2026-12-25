@@ -2,7 +2,7 @@
 publish: true
 description: Rebels fighting back against the [[Kingdom of Norholt]].
 created: 2026-01-25T10:16:32.756Z
-modified: 2026-12-24T18:00:45.829Z
+modified: 2026-12-25T13:05:45.129Z
 ---
 
 > [!infobox]
@@ -32,6 +32,4 @@ Full description
 | Name                                                            | Description                                                             |
 | --------------------------------------------------------------- | ----------------------------------------------------------------------- |
 | [[The World/POI/The Serret Mountains.md\|The Serret Mountains]] | A mountain range that cuts through the island of [[Gont]], rich in ore. |
-
-
 

@@ -2,7 +2,7 @@
 publish: true
 description: One of the ruling factions of [[The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets.
 created: 2025-05-09T21:42:31.471Z
-modified: 2026-12-24T18:00:45.268Z
+modified: 2026-12-25T13:05:45.011Z
 ---
 
 
@@ -31,6 +31,4 @@ Hell 43 operates from the shadows, running the city’s black market and engagin
 | ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [[The World/Regions/Hell.md\|Hell]]                     | The Nine Hells, an outer plane where devils and demons reside.                                                                                                        |
 | [[The World/Settlements/Lower Shades.md\|Lower Shades]] | An underground maze of narrow alleys and crumbling buildings, where illicit deals, black market trades, and underworld activity thrive beneath the cover of darkness. |
-
-
 

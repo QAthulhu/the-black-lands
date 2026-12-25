@@ -2,7 +2,7 @@
 publish: true
 description: The Nazarov clan, lorekeepers and farmers in the second ring.
 created: 2026-11-24T17:54:01.194Z
-modified: 2026-12-24T18:00:45.812Z
+modified: 2026-12-25T13:05:45.062Z
 ---
 
 > [!infobox]
@@ -30,6 +30,4 @@ Full description
 | --------------------------------------------------------------- | -------------------------------------------------------------------------------- |
 | [[The World/Regions/Faerûn.md\|Faerûn]]                         | The continent of [[Faerûn]], with strong ties to the fey.                        |
 | [[The World/Regions/The Ring of Hooves.md\|The Ring of Hooves]] | The four concentric rings of [[Herds of the Heart]] at the center of [[Faerûn]]. |
-
-
 

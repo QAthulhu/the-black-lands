@@ -2,7 +2,7 @@
 publish: true
 description: Worshippers of the sun god [[Lethander]] and rulers of [[Port 8]]
 created: 2024-12-02T06:53:30.552Z
-modified: 2026-12-24T18:00:45.363Z
+modified: 2026-12-25T05:25:10.013Z
 ---
 
 
@@ -26,6 +26,6 @@ Full description
 
 |Lore|Type|Description|
 |---|---|---|
-|[[The World/Lore/The Book of the Lean Years\|The Book of the Lean Years]]|Book|A scripture of Lathander for hungry times, when the stores are carried off.|
-|[[The World/Lore/The Book of the Long Night\|The Book of the Long Night]]|Book|A scripture of Lathander for those who keep faith while darkness covers the land.|
-|[[The World/Lore/The Wanderers' Song\|The Wanderers' Song]]|Song|A scripture of Lathander for those driven from their homes.|
+|[[The World/Lore/The Book of the Lean Years\|The Book of the Lean Years]]|Religion|A scripture of Lathander for hungry times, when the stores are carried off.|
+|[[The World/Lore/The Book of the Long Night\|The Book of the Long Night]]|Religion|A scripture of Lathander for those who keep faith while darkness covers the land.|
+|[[The World/Lore/The Wanderers' Song\|The Wanderers' Song]]|Religion|A scripture of Lathander for those driven from their homes.|

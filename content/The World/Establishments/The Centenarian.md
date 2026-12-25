@@ -2,7 +2,7 @@
 publish: true
 description: A grand hotel located in [[Raven's Rest]].
 created: 2026-02-03T14:20:11.032Z
-modified: 2026-12-24T18:00:44.370Z
+modified: 2026-12-25T13:05:44.979Z
 ---
 
 
@@ -16,5 +16,3 @@ Basic overview
 	- [[The Party of Heroes]] returns to rest in [[Eloise Varok]]'s penthouse for the night and prepare for the heist
 # Services
 - Lodging
-
-

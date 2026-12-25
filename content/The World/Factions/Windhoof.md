@@ -2,7 +2,7 @@
 publish: true
 description: The Skorinov clan, messengers that hold the third ring.
 created: 2026-12-12T19:14:27.590Z
-modified: 2026-12-24T18:00:45.300Z
+modified: 2026-12-25T13:05:45.132Z
 ---
 
 > [!infobox]
@@ -37,6 +37,4 @@ The fastest of the herds. Messengers and riders who travel beyond the rings. The
 | --------------------------------------------------------------- | -------------------------------------------------------------------------------- |
 | [[The World/Regions/Faerûn.md\|Faerûn]]                         | The continent of [[Faerûn]], with strong ties to the fey.                        |
 | [[The World/Regions/The Ring of Hooves.md\|The Ring of Hooves]] | The four concentric rings of [[Herds of the Heart]] at the center of [[Faerûn]]. |
-
-
 

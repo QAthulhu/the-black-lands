@@ -2,7 +2,7 @@
 publish: true
 description: A ruling faction in [[Mischief]] favored by [[Tyche]] himself.
 created: 2026-04-05T15:02:53.130Z
-modified: 2026-12-24T18:00:45.667Z
+modified: 2026-12-25T13:05:45.027Z
 ---
 
 > [!infobox]
@@ -33,6 +33,4 @@ Full description
 | ----------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | [[The World/POI/Highgarden.md\|Highgarden]]     | [[Tyche]]'s inner sanctum accessible only to the highest ranking members of [[Mischief]]. |
 | [[The World/Settlements/Mischief.md\|Mischief]] | A moving city controlled by [[Tyche]].                                                    |
-
-
 

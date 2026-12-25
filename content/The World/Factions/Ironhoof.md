@@ -2,7 +2,7 @@
 publish: true
 description: The Rykov clan, warriors that guard the [[Feywild]] in the innermost ring.
 created: 2026-12-12T19:14:23.411Z
-modified: 2026-12-24T18:00:45.796Z
+modified: 2026-12-25T13:05:45.032Z
 ---
 
 > [!infobox]
@@ -38,6 +38,4 @@ Protectors and blacksmiths. They hold the innermost ring, closest to the Feywild
 | [[The World/Regions/Faerûn.md\|Faerûn]]                         | The continent of [[Faerûn]], with strong ties to the fey.                                         |
 | [[The World/Settlements/Rykov Hold.md\|Rykov Hold]]             | A massive wall that surrounds the [[Feywild]], with one iron gate and the Rykov homes outside it. |
 | [[The World/Regions/The Ring of Hooves.md\|The Ring of Hooves]] | The four concentric rings of [[Herds of the Heart]] at the center of [[Faerûn]].                  |
-
-
 

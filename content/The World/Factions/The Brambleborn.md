@@ -2,7 +2,7 @@
 publish: true
 description: Underground [[Virelya|Virelyan]] rebels fighting back against [[The Dusk Reavers|Dusk Reaver]] occupation.
 created: 2026-07-02T18:10:33.189Z
-modified: 2026-12-24T18:00:45.743Z
+modified: 2026-12-25T13:05:45.072Z
 ---
 
 > [!infobox]
@@ -32,6 +32,4 @@ Full description
 | Name                                          | Description                                                            |
 | --------------------------------------------- | ---------------------------------------------------------------------- |
 | [[The World/Settlements/Virelya.md\|Virelya]] | A city once ruled by [[The Dusk Reavers]] but has gained independence. |
-
-
 

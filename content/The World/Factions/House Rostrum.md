@@ -2,7 +2,7 @@
 publish: true
 description: One of the three ruling families of [[The Stalwarts]].
 created: 2026-02-03T14:20:11.054Z
-modified: 2026-12-24T18:00:46.058Z
+modified: 2026-12-25T13:05:45.017Z
 ---
 
 > [!infobox]
@@ -34,6 +34,4 @@ Full description
 | Name                                                    | Description                                                                                                   |
 | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
 | [[The World/Settlements/Raven's Rest.md\|Raven's Rest]] | The district of the elite of [[The Shades]], where wealth and military power intertwine to enforce dominance. |
-
-
 

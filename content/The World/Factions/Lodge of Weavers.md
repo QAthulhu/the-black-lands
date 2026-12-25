@@ -2,7 +2,7 @@
 publish: true
 description: One of the ruling factions of [[The Shades]]. A collective of witches and mages who manipulate magic and fate from the shadows of [[The Pinnacle]].
 created: 2024-12-02T11:56:00.303Z
-modified: 2026-12-24T18:00:45.683Z
+modified: 2026-12-25T13:05:45.035Z
 ---
 
 
@@ -31,6 +31,4 @@ They reside in [[The Pinnacle]] at the center of the city.
 | Name                                            | Description                                                                                                                                                |
 | ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [[The World/POI/The Pinnacle.md\|The Pinnacle]] | A colossal tower at the heart of [[The Shades]], governed by the enigmatic [[Lodge of Weavers]] and serving as the meeting place for the [[Council Dusk]]. |
-
-
 

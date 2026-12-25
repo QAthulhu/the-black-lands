@@ -2,7 +2,7 @@
 publish: true
 description: A group of adventures trying to solve the murder of [[King Henry Velmont]] during the Masquerade of Mysteries.
 created: 2025-01-27T17:38:25.492Z
-modified: 2026-12-24T18:00:45.378Z
+modified: 2026-12-25T13:05:45.099Z
 ---
 
 
@@ -28,6 +28,4 @@ Full description
 | Name                                            | Description                                                                       |
 | ----------------------------------------------- | --------------------------------------------------------------------------------- |
 | [[The World/POI/Velmont Keep.md\|Velmont Keep]] | The seat of power in the [[Enchanted Kingdom]] and home of King [[Henry Velmont]] |
-
-
 

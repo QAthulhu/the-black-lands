@@ -2,7 +2,7 @@
 publish: true
 description: A group of dimensional travelers.
 created: 2025-05-25T11:33:30.105Z
-modified: 2026-12-24T18:00:45.323Z
+modified: 2026-12-25T13:05:45.046Z
 ---
 
 > [!infobox]
@@ -32,6 +32,4 @@ Full description
 | Name                                                      | Description                                                          |
 | --------------------------------------------------------- | -------------------------------------------------------------------- |
 | [[The World/Regions/The Black Lands.md\|The Black Lands]] | A land ruled by [[The Gods of Destruction]] and [[The Betrayer God]] |
-
-
 

@@ -2,7 +2,7 @@
 publish: true
 description: A thieves guild that spans [[The Black Lands]].
 created: 2025-09-18T19:10:01.541Z
-modified: 2026-12-24T18:00:45.518Z
+modified: 2026-12-25T13:05:45.065Z
 ---
 
 > [!infobox]
@@ -26,6 +26,4 @@ Full description
 | --------------------------------------------------------- | -------------------------------------------------------------------- |
 | [[The World/Regions/Dis.md\|Dis]]                         | The second layer of [[Hell]].                                        |
 | [[The World/Regions/The Black Lands.md\|The Black Lands]] | A land ruled by [[The Gods of Destruction]] and [[The Betrayer God]] |
-
-
 

@@ -2,7 +2,7 @@
 publish: true
 description: The ruling body of [[The Shades]] composed of the leaders of the six major factions.
 created: 2026-03-04T19:52:49.593Z
-modified: 2026-12-24T18:00:45.428Z
+modified: 2026-12-25T13:05:45.007Z
 ---
 
 
@@ -41,5 +41,3 @@ The council operates under a majority vote system, with each member casting a si
 	- [[Lethander]] informs [[The Party of Heroes]] that the [[Council Dusk]] plan to ally with [[The Void]]
 - [[TBL - S03E09 - The Summit - 11-24-24]]
 	- With the death of [[The Beggar King]] and the looming vote on whether to ally with [[The Void]], the council stands at a critical crossroads. The absence of a clear leader for the poor and marginalized has left their voice vulnerable, while factions like [[The Stalwarts]] and [[Hell 43]] push for more aggressive stances. The upcoming vote will determine not only the city’s allegiance but also its survival, making the [[Council Dusk]] a battleground of ideals, power, and destiny.
-
-

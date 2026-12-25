@@ -2,7 +2,7 @@
 publish: true
 description: A goblin tribe that lives in the mountain caverns of Faerun.
 created: 2024-08-27T18:39:10.148Z
-modified: 2026-12-24T18:00:45.862Z
+modified: 2026-12-25T13:05:45.118Z
 ---
 
 # Overview
@@ -15,8 +15,6 @@ A small goblin tribe that lives in the mountain caverns of Faerun. Their territo
 | [[_Players and PCs/PCs/Igvar.md\|Igvar]] | Short goblin Rune Knight            |
 
 ![[z_assets/images/The Stone Foot Clan/The Stone Foot Clan-20240827014042095.webp]]
-
-
 
 # Gallery
 > [!gallery|3]
