@@ -10,7 +10,7 @@ const LABEL = "edit-suggestion"
 const MAX_URL = 7000
 // URL of the Cloudflare Worker in /worker (see worker/README.md). While empty, the editor falls
 // back to opening a prefilled GitHub issue page.
-const WORKER_URL = ""
+const WORKER_URL = "https://the-black-lands-edits.jtoplis512.workers.dev/"
 
 function rawUrl(filePath: string): string {
   return `https://raw.githubusercontent.com/${REPO}/${BRANCH}/${CONTENT_DIR}/${encodeURI(filePath)}`
