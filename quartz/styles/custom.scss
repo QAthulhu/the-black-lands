@@ -961,6 +961,14 @@ $gallery-radius: 6px;
     .backlinks {
       margin-top: 0;
     }
+
+    // notes with many backlinks: a short scrollable strip instead of a wall of links
+    .backlinks ul {
+      max-height: 5.5rem;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding-right: 0.4rem;
+    }
   }
 
   // the infobox goes full width above the text instead of squeezing it
