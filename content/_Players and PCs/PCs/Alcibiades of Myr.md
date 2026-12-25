@@ -4,7 +4,7 @@ aliases:
   - Al
 description: A changeling warlock on the hunt for [[The Lucky Sindicate]]
 created: 2026-12-18T17:10:22.833Z
-modified: 2026-12-25T05:25:10.307Z
+modified: 2026-12-25T12:36:05.329Z
 ---
 
 > [!infobox]

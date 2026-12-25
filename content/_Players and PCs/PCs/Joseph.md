@@ -4,7 +4,7 @@ aliases:
   - 
 description: A cleric of Lathander.
 created: 2026-12-23T09:26:12.762Z
-modified: 2026-12-25T05:25:10.388Z
+modified: 2026-12-25T12:36:05.978Z
 ---
 
 

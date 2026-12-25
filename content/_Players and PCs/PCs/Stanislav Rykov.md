@@ -4,7 +4,7 @@ aliases:
   - Stan
 description: Bodyguard of [[Helga Rykov]].
 created: 2026-11-25T17:48:33.837Z
-modified: 2026-12-25T05:25:10.274Z
+modified: 2026-12-25T12:36:04.909Z
 ---
 
 > [!infobox]

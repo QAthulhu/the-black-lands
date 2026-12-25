@@ -5,7 +5,7 @@ aliases:
 description: |
   An outcast on the run from his family's death.
 created: 2026-11-24T18:19:29.928Z
-modified: 2026-12-25T05:25:10.263Z
+modified: 2026-12-25T12:36:04.789Z
 ---
 
 

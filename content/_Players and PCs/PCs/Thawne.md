@@ -5,7 +5,7 @@ aliases:
 description: |
   Tiefling general of [[The Nine Scars]].
 created: 2026-06-19T15:43:27.034Z
-modified: 2026-12-25T05:25:10.444Z
+modified: 2026-12-25T12:36:06.411Z
 ---
 
 

@@ -4,7 +4,7 @@ aliases:
   - 
 description: Anger Management sponsor of [[Vladmir Rykov]] and bodyguard of [[Helga Rykov]].
 created: 2026-11-25T18:00:23.515Z
-modified: 2026-12-25T05:25:10.354Z
+modified: 2026-12-25T12:36:05.652Z
 ---
 
 > [!infobox]

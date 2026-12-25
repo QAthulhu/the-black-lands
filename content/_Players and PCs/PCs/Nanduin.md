@@ -4,7 +4,7 @@ aliases:
   - Arnand Skypus
 description: A spy for [[The Harpers]] with a smile that goes from ear to ear.
 created: 2026-08-20T13:39:04.234Z
-modified: 2026-12-25T05:25:10.229Z
+modified: 2026-12-25T12:36:04.420Z
 ---
 
 

@@ -4,7 +4,7 @@ aliases:
   - 
 description: Half-Elf druid on a search to find her destiny.
 created: 2026-12-18T17:10:23.942Z
-modified: 2026-12-25T05:25:10.279Z
+modified: 2026-12-25T12:36:04.976Z
 ---
 
 > [!infobox]

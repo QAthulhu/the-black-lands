@@ -4,7 +4,7 @@ aliases:
   - 
 description: Veteran warrior of the [[Ironhoof]] getting ready for retirement.
 created: 2026-11-25T17:23:28.431Z
-modified: 2026-12-25T05:25:10.286Z
+modified: 2026-12-25T12:36:05.082Z
 ---
 
 

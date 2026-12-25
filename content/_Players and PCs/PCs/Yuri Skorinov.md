@@ -5,7 +5,7 @@ aliases:
 description: |
   A member of the [[Windhoof Clan]] on a mission across [[Faerûn]].
 created: 2026-12-12T18:55:29.441Z
-modified: 2026-12-25T05:25:10.259Z
+modified: 2026-12-25T12:36:04.739Z
 ---
 
 
