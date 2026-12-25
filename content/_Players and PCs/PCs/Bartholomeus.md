@@ -2,7 +2,7 @@
 publish: true
 description: A strange foreign wizard in thick robes that can control the forces of gravity.
 created: 2026-12-18T17:10:23.205Z
-modified: 2026-12-24T18:00:46.903Z
+modified: 2026-12-25T05:25:10.366Z
 ---
 
 > [!infobox]

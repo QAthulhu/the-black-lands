@@ -4,7 +4,7 @@ aliases:
   - None
 description: A ranger from the party of heroes that can travel through planes.
 created: 2026-12-18T17:10:23.555Z
-modified: 2026-12-24T18:00:46.667Z
+modified: 2026-12-25T05:25:10.311Z
 ---
 
 > [!infobox]

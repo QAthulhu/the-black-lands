@@ -2,7 +2,7 @@
 publish: true
 description: A greedy pixie that got caught trying to sneak into the Masquerade of Mysteries with a counterfeit ticket.
 created: 2026-12-18T17:10:23.567Z
-modified: 2026-12-24T18:00:46.766Z
+modified: 2026-12-25T05:25:10.332Z
 ---
 
 

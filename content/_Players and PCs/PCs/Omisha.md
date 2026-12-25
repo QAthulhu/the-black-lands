@@ -2,7 +2,7 @@
 publish: true
 description: A cleric who must learn to control the power bestowed upon her by her divine lineage.
 created: 2026-12-18T17:10:25.021Z
-modified: 2026-12-24T18:00:47.172Z
+modified: 2026-12-25T05:25:10.429Z
 ---
 
 > [!infobox]

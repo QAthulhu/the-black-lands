@@ -2,7 +2,7 @@
 publish: true
 description: A construct created by [[Gizmo]] and given life by [[The Party of Heroes]]. Gave his life to save [[The Made]].
 created: 2026-12-24T08:09:14.156Z
-modified: 2026-12-24T18:00:47.088Z
+modified: 2026-12-25T05:25:10.406Z
 ---
 
 > [!infobox]

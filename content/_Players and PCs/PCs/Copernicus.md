@@ -2,7 +2,7 @@
 publish: true
 description: A traveling author on the search for the Purple Lights
 created: 2025-09-01T13:00:41.123Z
-modified: 2026-12-24T18:00:46.611Z
+modified: 2026-12-25T05:25:10.294Z
 ---
 
 

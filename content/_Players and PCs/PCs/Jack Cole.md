@@ -2,7 +2,7 @@
 publish: true
 description: A sorcerer with a burned face struggling with debts to a local gang.
 created: 2026-12-18T17:10:24.321Z
-modified: 2026-12-24T18:00:47.031Z
+modified: 2026-12-25T05:25:10.398Z
 ---
 
 

@@ -4,7 +4,7 @@ aliases:
   - 
 description: A young bodyguard and close friend of [[Helga Rykov]].
 created: 2026-11-25T18:18:16.394Z
-modified: 2026-12-24T18:00:46.872Z
+modified: 2026-12-25T05:25:10.360Z
 ---
 
 

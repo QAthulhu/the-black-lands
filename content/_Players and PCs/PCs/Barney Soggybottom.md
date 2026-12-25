@@ -5,7 +5,7 @@ aliases:
   - Swagbottom
 description: A former fisherman on the search for an actual job to pay bills.
 created: 2026-12-18T17:10:23.190Z
-modified: 2026-12-24T18:00:47.014Z
+modified: 2026-12-25T05:25:10.395Z
 ---
 
 > [!infobox]

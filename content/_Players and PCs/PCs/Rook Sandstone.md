@@ -2,7 +2,7 @@
 publish: true
 description: Earth Genasi Paladin with a love for mayonnaise.
 created: 2026-12-18T17:10:25.369Z
-modified: 2026-12-24T18:00:46.785Z
+modified: 2026-12-25T05:25:10.336Z
 ---
 
 > [!infobox]

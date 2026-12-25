@@ -5,7 +5,7 @@ aliases:
 description: |
   A former dockhand that made a deal with an entity of the depths.
 created: 2026-07-28T15:51:25.777Z
-modified: 2026-12-24T18:00:46.967Z
+modified: 2026-12-25T05:25:10.381Z
 ---
 
 

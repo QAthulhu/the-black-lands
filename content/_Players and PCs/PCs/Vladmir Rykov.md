@@ -4,7 +4,7 @@ aliases:
   - 
 description: A bodyguard with severe anger issues.
 created: 2026-11-25T17:58:37.467Z
-modified: 2026-12-24T18:00:47.117Z
+modified: 2026-12-25T05:25:10.416Z
 ---
 
 > [!infobox]

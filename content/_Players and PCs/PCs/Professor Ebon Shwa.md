@@ -2,7 +2,7 @@
 publish: true
 description: A Professor hoping to go on sabbatical
 created: 2026-12-18T17:10:25.060Z
-modified: 2026-12-24T18:00:46.676Z
+modified: 2026-12-25T05:25:10.315Z
 ---
 
 

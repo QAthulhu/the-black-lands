@@ -2,7 +2,7 @@
 publish: true
 description: Way of Shadow monk who will protect cousin at all costs
 created: 2026-12-18T17:10:24.279Z
-modified: 2026-12-24T18:00:46.839Z
+modified: 2026-12-25T05:25:10.350Z
 ---
 
 > [!infobox]

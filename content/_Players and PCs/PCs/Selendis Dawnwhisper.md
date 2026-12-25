@@ -2,7 +2,7 @@
 publish: true
 description: An eladrin ranger on a search for a cure for a child's sickness.
 created: 2026-12-18T17:10:25.423Z
-modified: 2026-12-24T18:00:47.196Z
+modified: 2026-12-25T05:25:10.433Z
 ---
 
 > [!infobox]

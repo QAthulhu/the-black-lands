@@ -9,7 +9,7 @@ aliases:
 description: |
   A cunning con-artist that will stop at nothing to raise his own status.
 created: 2026-12-18T17:10:23.934Z
-modified: 2026-12-24T18:00:46.979Z
+modified: 2026-12-25T05:25:10.386Z
 ---
 
 > [!infobox]

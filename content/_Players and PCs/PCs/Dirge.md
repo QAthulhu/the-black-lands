@@ -5,7 +5,7 @@ aliases:
 description: |
   A lieutenant of [[The Nine Scars]].
 created: 2026-12-02T16:42:34.689Z
-modified: 2026-12-24T18:00:46.920Z
+modified: 2026-12-25T05:25:10.370Z
 ---
 
 

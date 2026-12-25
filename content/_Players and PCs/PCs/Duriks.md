@@ -2,7 +2,7 @@
 publish: true
 description: A dwarven craftsman that inspires others through song.
 created: 2026-12-18T17:10:23.877Z
-modified: 2026-12-24T18:00:46.514Z
+modified: 2026-12-25T05:25:10.266Z
 ---
 
 > [!infobox]
