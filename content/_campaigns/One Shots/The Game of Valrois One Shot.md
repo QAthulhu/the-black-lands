@@ -2,7 +2,7 @@
 publish: true
 description: A wedding in [[Valrois]] is interrupted by political intrigue.
 created: 2026-12-18T16:58:15.864Z
-modified: 2026-12-18T16:58:15.864Z
+modified: 2026-12-25T12:36:06.642Z
 ---
 
 ## Overview

@@ -2,7 +2,7 @@
 publish: true
 description: Seven clerics of Lathander, the Morninglord, serve together with [[Grandpa Joe|Lil' Joe]] in the [[Enchanted Kingdom]].
 created: 2026-12-23T08:49:16.260Z
-modified: 2026-12-24T10:12:15.299Z
+modified: 2026-12-25T12:36:06.563Z
 ---
 
 ## Overview

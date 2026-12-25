@@ -2,7 +2,7 @@
 publish: true
 description: "[[Valor Strongheart]] takes on his role as mayor of [[Port 7]]."
 created: 2026-12-18T16:57:10.067Z
-modified: 2026-12-18T16:57:10.067Z
+modified: 2026-12-25T12:36:06.545Z
 ---
 
 ## Overview

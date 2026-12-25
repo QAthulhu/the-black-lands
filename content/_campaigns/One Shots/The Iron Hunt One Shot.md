@@ -2,7 +2,7 @@
 publish: true
 description: "[[Helga Rykov]] of the [[Ironhoof]] and her bodyguards investigate attacks by creatures of the [[Feywild]]s on nearby villages."
 created: 2026-12-18T16:59:37.019Z
-modified: 2026-12-18T16:59:37.019Z
+modified: 2026-12-25T12:36:06.659Z
 ---
 
 ## Overview

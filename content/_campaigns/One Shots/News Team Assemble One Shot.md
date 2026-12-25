@@ -2,7 +2,7 @@
 publish: true
 description: The [[BBC]] assembles its news team under [[Fenny Fae]].
 created: 2026-12-18T16:57:10.395Z
-modified: 2026-12-18T16:57:10.395Z
+modified: 2026-12-25T12:36:06.583Z
 ---
 
 ## Overview

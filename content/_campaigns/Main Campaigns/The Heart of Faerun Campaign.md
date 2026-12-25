@@ -2,7 +2,7 @@
 publish: true
 description: "[[Remy LeBlanc]] employs [[The Tidemother's Table Crew]] on his quest to find the [[Heart of Faerun]]."
 created: 2026-12-18T16:57:10.057Z
-modified: 2026-12-18T16:57:10.057Z
+modified: 2026-12-25T12:36:06.749Z
 ---
 
 ## Overview
