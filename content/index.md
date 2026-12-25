@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-12-18T17:06:13.727Z
-modified: 2026-12-23T09:50:37.190Z
+modified: 2026-12-25T12:35:53.107Z
 ---
 
  
@@ -57,18 +57,18 @@ modified: 2026-12-23T09:50:37.190Z
 _Session lists last updated December 25, 2026_
  
 ## 📜 Featured Character
-**[[_Players and PCs/PCs/Exorian|Exorian]]**
+**[[_Players and PCs/PCs/Franklyn Woo|Franklyn Woo]]**
 
 |Basic Information||
 |---|---|
-|Race|Leonin|
-|Class|Accursed|
+|Race|[[z_assets/CLI/races/human\|Human]]|
+|Class|[[z_assets/CLI/classes/ranger-swarmkeeper-tce\|Swarmkeeper]] [[z_assets/CLI/classes/ranger\|Ranger]]|
 |Gender|Male|
-|Occupation|Adventurer|
-|Home||
-|Current Location|[[The World/Regions/Pazunia\|Pazunia]]|
+|Occupation|Mailman|
+|Home|[[The World/Regions/Faerûn\|Faerûn]]|
+|Current Location|[[The World/Settlements/Port 7\|Port 7]]|
 
-A leonin cursed with eternal fire.
+A courier of the [[Woo Clan|Woo Clan]] with a penchant for breaking shins.
 
 _Featured on December 25, 2026_
  
