@@ -2,7 +2,7 @@
 publish: true
 title: The Merchant at the Crossroads
 created: 2025-08-17
-modified: 2026-12-23T09:47:12.779Z
+modified: 2026-12-25T12:36:08.166Z
 ---
 
 

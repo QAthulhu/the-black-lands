@@ -2,7 +2,7 @@
 publish: true
 title: Anointing
 created: 2026-12-20
-modified: 2026-12-23T10:27:50.362Z
+modified: 2026-12-25T12:36:09.437Z
 ---
 
 ## Player Characters

@@ -2,7 +2,7 @@
 publish: true
 title: Who is the Monster and Who is the Man?
 created: 2024-12-08
-modified: 2026-12-23T09:47:12.817Z
+modified: 2026-12-25T12:36:08.874Z
 ---
 
 

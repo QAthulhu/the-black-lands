@@ -2,7 +2,7 @@
 publish: true
 title: En Garde!
 created: 2025-04-27
-modified: 2026-12-23T09:47:12.775Z
+modified: 2026-12-25T12:36:08.137Z
 ---
 
 

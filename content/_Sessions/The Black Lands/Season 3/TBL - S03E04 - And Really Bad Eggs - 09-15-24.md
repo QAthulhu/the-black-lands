@@ -2,7 +2,7 @@
 publish: true
 title: And Really Bad Eggs
 created: 2024-09-15
-modified: 2026-12-23T09:47:12.813Z
+modified: 2026-12-25T12:36:08.809Z
 ---
 
 

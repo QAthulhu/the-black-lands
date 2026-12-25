@@ -2,7 +2,7 @@
 publish: true
 title: The Summit
 created: 2024-11-24
-modified: 2026-12-23T09:47:12.797Z
+modified: 2026-12-25T12:36:08.560Z
 ---
 
 

@@ -2,7 +2,7 @@
 publish: true
 title: Epilogue
 created: 2024-08-25
-modified: 2026-12-23T09:47:12.763Z
+modified: 2026-12-25T12:36:07.951Z
 ---
 
 ## Recap

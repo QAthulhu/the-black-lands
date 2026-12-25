@@ -2,7 +2,7 @@
 publish: true
 title: The Ship, The Tree, And The Goblin
 created: 2025-06-21
-modified: 2026-12-23T09:47:12.768Z
+modified: 2026-12-25T12:36:08.020Z
 ---
 
 

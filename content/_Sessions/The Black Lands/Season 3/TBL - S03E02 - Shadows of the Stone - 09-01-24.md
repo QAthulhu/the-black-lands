@@ -2,7 +2,7 @@
 publish: true
 title: Shadows of the Stone
 created: 2024-09-01
-modified: 2026-12-23T09:47:12.835Z
+modified: 2026-12-25T12:36:09.244Z
 ---
 
 ## Previously On

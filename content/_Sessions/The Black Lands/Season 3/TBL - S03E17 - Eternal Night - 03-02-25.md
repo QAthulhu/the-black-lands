@@ -2,7 +2,7 @@
 publish: true
 title: Eternal Night
 created: 2025-03-02
-modified: 2026-12-23T09:47:12.804Z
+modified: 2026-12-25T12:36:08.683Z
 ---
 
 
