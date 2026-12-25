@@ -2,7 +2,7 @@
 publish: true
 description: A maze of constantly changing tunnels beneath [[The Shades]]
 created: 2024-12-09T16:00:31.937Z
-modified: 2026-12-24T18:00:45.038Z
+modified: 2026-12-25T13:05:46.014Z
 ---
 
 
@@ -17,5 +17,3 @@ modified: 2026-12-24T18:00:45.038Z
 
 # Description
 A maze of constantly changing tunnels beneath [[The Shades]]
-
-

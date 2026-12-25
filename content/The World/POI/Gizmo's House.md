@@ -2,7 +2,7 @@
 publish: true
 description: "[[Gizmo]]'s house in [[Port 7]]."
 created: 2025-06-16T18:28:26.241Z
-modified: 2026-12-24T18:00:45.051Z
+modified: 2026-12-25T13:05:45.925Z
 ---
 
 
@@ -19,5 +19,3 @@ modified: 2026-12-24T18:00:45.051Z
 [[Gizmo]]'s house in [[Port 7]].
 # Involvement
 - Outline of events involving this character
-
-

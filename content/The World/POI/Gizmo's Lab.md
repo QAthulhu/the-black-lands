@@ -2,7 +2,7 @@
 publish: true
 description: A multi-level underground laboratory hidden beneath [[Gizmo's House]].
 created: 2025-06-16T18:20:43.353Z
-modified: 2026-12-24T18:00:45.047Z
+modified: 2026-12-25T13:05:45.929Z
 ---
 
 
@@ -19,5 +19,3 @@ modified: 2026-12-24T18:00:45.047Z
 A multi-level underground laboratory hidden beneath [[Gizmo's House]].
 # Involvement
 - Outline of events involving this character
-
-

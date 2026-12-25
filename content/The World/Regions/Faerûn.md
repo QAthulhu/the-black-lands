@@ -2,7 +2,7 @@
 publish: true
 description: The continent of [[Faerûn]], with strong ties to the fey.
 created: 2026-12-12T19:34:36.782Z
-modified: 2026-12-24T18:00:44.325Z
+modified: 2026-12-25T13:05:46.065Z
 ---
 
 > [!infobox]
@@ -88,15 +88,13 @@ Basic overview
 # Factions
 |Name|Description|
 |---|---|
-|[[The World/Factions/Clergy of Lathander\|Clergy of Lathander]]|The clergy of Lathander in [[Enchanted Kingdom\|Enchanted Kingdom]].|
-|[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
 |[[The World/Factions/Shadowhoof\|Shadowhoof]]|The Temnikov clan, merchants that hold the outermost ring.|
 |[[The World/Factions/Spirithoof\|Spirithoof]]|The Nazarov clan, lorekeepers and farmers in the second ring.|
 |[[The World/Factions/The Brambleborn\|The Brambleborn]]|Underground [[Virelya\|Virelyan]] rebels fighting back against [[The Dusk Reavers\|Dusk Reaver]] occupation.|
+|[[The World/Factions/Ironhoof\|Ironhoof]]|The Rykov clan, warriors that guard the [[Feywild\|Feywild]] in the innermost ring.|
+|[[The World/Factions/Clergy of Lathander\|Clergy of Lathander]]|The clergy of Lathander in [[Enchanted Kingdom\|Enchanted Kingdom]].|
 |[[The World/Factions/The Masquerade Investigators\|The Masquerade Investigators]]|A group of adventures trying to solve the murder of [[King Henry Velmont\|King Henry Velmont]] during the Masquerade of Mysteries.|
 |[[The World/Factions/The Scidgiam Clan\|The Scidgiam Clan]]|The family that rules [[Astrazaelia\|Astrazaelia]].|
 |[[The World/Factions/Windhoof\|Windhoof]]|The Skorinov clan, messengers that hold the third ring.|
 |[[The World/Factions/Woo Clan\|Woo Clan]]|An information brokerage under the guise of a courier service.|
 |[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
-
-

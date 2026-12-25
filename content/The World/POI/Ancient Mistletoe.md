@@ -2,7 +2,7 @@
 publish: true
 description: An ancient mistletoe tree growing in the central plaza of [[Crossed Mistletoe]].
 created: 2024-12-02T04:02:16.621Z
-modified: 2026-12-24T18:00:45.036Z
+modified: 2026-12-25T13:05:45.912Z
 ---
 
 
@@ -17,5 +17,3 @@ modified: 2026-12-24T18:00:45.036Z
 
 # Description
 An ancient mistletoe tree growing in the central plaza of [[Crossed Mistletoe]].
-
-

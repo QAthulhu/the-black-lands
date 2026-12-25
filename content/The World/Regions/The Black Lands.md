@@ -2,7 +2,7 @@
 publish: true
 description: A land ruled by [[The Gods of Destruction]] and [[The Betrayer God]]
 created: 2026-12-12T19:34:36.803Z
-modified: 2026-12-24T18:00:44.341Z
+modified: 2026-12-25T13:05:46.115Z
 ---
 
 > [!infobox]
@@ -92,5 +92,3 @@ Basic overview
 |Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Duncantown\|Duncantown]]|City|A mining town rich in [[brumestone\|brumestone]] on [[The Gate\|The Gate]].||-|
-
-

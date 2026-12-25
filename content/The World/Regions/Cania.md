@@ -2,7 +2,7 @@
 publish: true
 description: The eighth layer of [[Hell]] made of ice and snow.
 created: 2026-12-12T19:34:36.775Z
-modified: 2026-12-24T18:00:44.344Z
+modified: 2026-12-25T13:05:46.043Z
 ---
 
 
@@ -38,6 +38,4 @@ Basic overview
 
 
 # Factions
-
-
 

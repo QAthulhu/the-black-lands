@@ -2,7 +2,7 @@
 publish: true
 description: The fifth layer of [[Hell]]; a barren, frozen wasteland and battleground of [[The Blood Wars]]
 created: 2026-12-12T19:34:36.797Z
-modified: 2026-12-24T18:00:44.330Z
+modified: 2026-12-25T13:05:46.107Z
 ---
 
 
@@ -28,13 +28,11 @@ modified: 2026-12-24T18:00:44.330Z
 Basic overview
 
 # Points of Interest
-| Name                                                   | Description | Type  |
-| ------------------------------------------------------ | ----------- | ----- |
-| [[The World/Lore/Blood War.md\|Blood War]]             | \-          | Event |
-| [[The World/Vehicles/The Sovereign.md\|The Sovereign]] |             | Ship  |
+| Name                                                   | Description | Type    |
+| ------------------------------------------------------ | ----------- | ------- |
+| [[The World/Lore/Blood War.md\|Blood War]]             |             | Culture |
+| [[The World/Vehicles/The Sovereign.md\|The Sovereign]] |             | Ship    |
 
 
 # Factions
-
-
 

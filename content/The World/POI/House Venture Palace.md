@@ -2,7 +2,7 @@
 publish: true
 description: The palace of [[House Venture]] located in [[Raven's Rest]].
 created: 2026-02-03T14:20:11.236Z
-modified: 2026-12-24T18:00:45.068Z
+modified: 2026-12-25T13:05:45.946Z
 ---
 
 
@@ -27,6 +27,4 @@ The palace of [[House Venture]] located in [[Raven's Rest]].
 | Name                                                          | Description                                                                                                  | Type  |
 | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ | ----- |
 | [[The World/POI/House Venture Vault.md\|House Venture Vault]] | A massive vault located within the [[House Venture Palace]] said to contain [[The Pact of Gold and Thread]]. | Vault |
-
-
 

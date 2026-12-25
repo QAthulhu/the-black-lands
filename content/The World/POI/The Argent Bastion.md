@@ -2,7 +2,7 @@
 publish: true
 description: A fortress-monastery and headquarters of [[The Silver Dawn]].
 created: 2025-03-19T13:57:44.840Z
-modified: 2026-12-24T18:00:45.071Z
+modified: 2026-12-25T13:05:45.991Z
 ---
 
 
@@ -19,5 +19,3 @@ modified: 2026-12-24T18:00:45.071Z
 A fortress-monastery and headquarters of [[The Silver Dawn]].
 # Involvement
 - Outline of events involving this character
-
-

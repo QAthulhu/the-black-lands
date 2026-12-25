@@ -2,7 +2,7 @@
 publish: true
 description: The southern region of [[The Black Lands]].
 created: 2026-12-12T19:34:36.805Z
-modified: 2026-12-24T18:00:44.322Z
+modified: 2026-12-25T13:05:46.119Z
 ---
 
 
@@ -63,6 +63,4 @@ Basic overview
 
 
 # Factions
-
-
 

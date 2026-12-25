@@ -2,7 +2,7 @@
 publish: true
 description: The sea off the coast of [[Port Meridian]] full of Moon Krill, giving off a shiny hue.
 created: 2026-06-12T17:03:53.505Z
-modified: 2026-12-24T18:00:45.170Z
+modified: 2026-12-25T13:05:45.932Z
 ---
 
 
@@ -19,5 +19,3 @@ modified: 2026-12-24T18:00:45.170Z
 The sea off the coast of [[Port Meridian]] full of Moon Krill, giving off a shiny hue.
 # Involvement
 - Outline of events involving this character
-
-

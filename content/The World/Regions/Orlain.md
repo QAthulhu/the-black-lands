@@ -2,7 +2,7 @@
 publish: true
 description: The western region of [[Gont]].
 created: 2026-12-12T19:34:36.793Z
-modified: 2026-12-24T18:00:44.285Z
+modified: 2026-12-25T13:05:46.093Z
 ---
 
 
@@ -38,6 +38,4 @@ Basic overview
 
 
 # Factions
-
-
 

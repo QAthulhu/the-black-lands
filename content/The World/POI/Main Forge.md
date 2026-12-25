@@ -2,7 +2,7 @@
 publish: true
 description: A massive forge at the center of [[Ace's Foundry]] billowing out blue smoke from its chimney
 created: 2024-12-02T05:49:37.906Z
-modified: 2026-12-24T18:00:45.096Z
+modified: 2026-12-25T13:05:45.956Z
 ---
 
 
@@ -27,6 +27,4 @@ A massive forge at the center of [[Ace's Foundry]] billowing out blue smoke from
 | Name                                                                        | Description                                                                          | Type  |
 | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ----- |
 | [[The World/POI/Shard of the Eternal Ember.md\|Shard of the Eternal Ember]] | A massive blue fire that is slowly going out, fragmented from the [[Eternal Ember]]. | Flame |
-
-
 

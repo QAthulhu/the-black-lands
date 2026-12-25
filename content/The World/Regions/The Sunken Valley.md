@@ -2,7 +2,7 @@
 publish: true
 description: A rocky region of barren desserts, rocky savannahs, and fiery landscapes ruled by [[Kagutsuchi]].
 created: 2026-12-12T19:34:36.810Z
-modified: 2026-12-24T18:00:44.336Z
+modified: 2026-12-25T13:05:46.131Z
 ---
 
 
@@ -47,6 +47,4 @@ Basic overview
 
 
 # Factions
-
-
 

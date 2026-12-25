@@ -2,7 +2,7 @@
 publish: true
 description: A massive vault located within the [[House Venture Palace]] said to contain [[The Pact of Gold and Thread]].
 created: 2025-03-03T17:45:33.518Z
-modified: 2026-12-24T18:00:45.091Z
+modified: 2026-12-25T13:05:45.949Z
 ---
 
 
@@ -17,5 +17,3 @@ modified: 2026-12-24T18:00:45.091Z
 
 # Description
 A massive vault located within the [[House Venture Palace]] said to contain [[The Pact of Gold and Thread]].
-
-

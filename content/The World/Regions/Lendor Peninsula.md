@@ -2,7 +2,7 @@
 publish: true
 description: A region of [[The Black Lands]] separated by the [[Arreat Mountain Range]]
 created: 2026-12-12T19:34:36.788Z
-modified: 2026-12-24T18:00:44.338Z
+modified: 2026-12-25T13:05:46.080Z
 ---
 
 
@@ -66,10 +66,10 @@ However, their unity was short-lived. A devastating civil war erupted among the 
 |---|---|
 |[[The World/Factions/Daughters of Lethander\|Daughters of Lethander]]|Worshippers of the sun god [[Lethander\|Lethander]] and rulers of [[Port 8\|Port 8]]|
 |[[The World/Factions/Council Dusk\|Council Dusk]]|The ruling body of [[The Shades\|The Shades]] composed of the leaders of the six major factions.|
-|[[The World/Factions/House Venture\|House Venture]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
 |[[The World/Factions/House Rostrum\|House Rostrum]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
-|[[The World/Factions/House Sturgil\|House Sturgil]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
 |[[The World/Factions/Hell 43\|Hell 43]]|One of the ruling factions of [[The Shades\|The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets.|
+|[[The World/Factions/House Sturgil\|House Sturgil]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
+|[[The World/Factions/House Venture\|House Venture]]|One of the three ruling families of [[The Stalwarts\|The Stalwarts]].|
 |[[The World/Factions/Lodge of Weavers\|Lodge of Weavers]]|One of the ruling factions of [[The Shades\|The Shades]]. A collective of witches and mages who manipulate magic and fate from the shadows of [[The Pinnacle\|The Pinnacle]].|
 |[[The World/Factions/Red Cloaks\|Red Cloaks]]|The military arm of [[The Shades\|The Shades]] and controlled by [[The Stalwarts\|The Stalwarts]].|
 |[[The World/Factions/The Beggar King\|The Beggar King]]|One of the ruling factions of [[The Shades\|The Shades]]. Represents the poor and marginalized.|
@@ -78,5 +78,3 @@ However, their unity was short-lived. A devastating civil war erupted among the 
 |[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
 |[[The World/Factions/The Stalwarts\|The Stalwarts]]|One of the ruling factions of [[The Shades\|The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion.|
 |[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
-
-

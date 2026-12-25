@@ -2,7 +2,7 @@
 publish: true
 description: A temple in the mountains devoted to [[Lliira]] and quiet contemplation for the dead.
 created: 2026-11-25T18:44:43.768Z
-modified: 2026-12-24T18:00:45.060Z
+modified: 2026-12-25T13:05:45.963Z
 ---
 
 
@@ -20,5 +20,3 @@ A temple in the mountains devoted to [[Lliira]] and quiet contemplation for the 
 # Involvement
 - [[BLO - E04 - Luvie Origins - A Candle in the Rain- 06-01-25]]
 	- [[Luvie|Ulvirra]] and [[The Nine Scars]] bury it in an avalanche
-
-

@@ -2,7 +2,7 @@
 publish: true
 description: West of [[Faerûn]]
 created: 2026-12-12T19:34:36.811Z
-modified: 2026-12-24T18:00:44.282Z
+modified: 2026-12-25T13:05:46.136Z
 ---
 
 
@@ -60,5 +60,3 @@ Basic overview
 |---|---|
 |[[The World/Factions/The Brambleborn\|The Brambleborn]]|Underground [[Virelya\|Virelyan]] rebels fighting back against [[The Dusk Reavers\|Dusk Reaver]] occupation.|
 |[[The World/Factions/The Dusk Reavers\|The Dusk Reavers]]|The largest mercenary group in The Black Lands that worships demons led by [[Maliketh\|Maliketh]].|
-
-

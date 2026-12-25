@@ -2,7 +2,7 @@
 publish: true
 description: The eastern region of [[The Black Lands]].
 created: 2026-12-12T19:34:36.800Z
-modified: 2026-12-24T18:00:44.315Z
+modified: 2026-12-25T13:05:46.111Z
 ---
 
 
@@ -34,8 +34,8 @@ Basic overview
 |Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
 |[[The World/Settlements/Chimera\|Chimera]]|City|A city in the deserts of [[The Black Lands\|The Black Lands]]|-|-|
-|[[The World/Settlements/Port 6\|Port 6]]|City|A formerly prosperous city that has become a haven of criminal activity.|[[The World/NPCs/Valiant Ultraheart\|Valiant Ultraheart]]|Mayoral|
 |[[The World/Settlements/Port 7\|Port 7]]|City|A small town in The Black Lands where [[The Party of Heroes\|The Party of Heroes]] are headquartered.|-|Mayoral|
+|[[The World/Settlements/Port 6\|Port 6]]|City|A formerly prosperous city that has become a haven of criminal activity.|[[The World/NPCs/Valiant Ultraheart\|Valiant Ultraheart]]|Mayoral|
 |[[The World/Settlements/Tenerife\|Tenerife]]|Kingdom|An independent city in [[The Black Lands\|The Black Lands]] that worships the moon.||-|
 ## Settlements
 #### [[The World/Regions/The Black East|The Black East]]
@@ -44,8 +44,8 @@ Basic overview
 |---|---|---|---|---|
 |[[The World/Settlements/Chimera\|Chimera]]|City|A city in the deserts of [[The Black Lands\|The Black Lands]]|-|-|
 |[[The World/Settlements/Fairmeadow\|Fairmeadow]]|Village|A quaint little village in [[The Black Lands\|The Black Lands]].||-|
-|[[The World/Settlements/Port 6\|Port 6]]|City|A formerly prosperous city that has become a haven of criminal activity.|[[The World/NPCs/Valiant Ultraheart\|Valiant Ultraheart]]|Mayoral|
 |[[The World/Settlements/Port 7\|Port 7]]|City|A small town in The Black Lands where [[The Party of Heroes\|The Party of Heroes]] are headquartered.|-|Mayoral|
+|[[The World/Settlements/Port 6\|Port 6]]|City|A formerly prosperous city that has become a haven of criminal activity.|[[The World/NPCs/Valiant Ultraheart\|Valiant Ultraheart]]|Mayoral|
 # Points of Interest
 | Name                                                | Description                                                                      | Type    |
 | --------------------------------------------------- | -------------------------------------------------------------------------------- | ------- |
@@ -64,5 +64,3 @@ Basic overview
 |[[The World/Factions/Sandstone Sentinels\|Sandstone Sentinels]]|The town guard of [[Port 7\|Port 7]].|
 |[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
 |[[The World/Factions/Titanium Tarrasques\|Titanium Tarrasques]]|The elite grudgby team of [[Port 6\|Port 6]].|
-
-

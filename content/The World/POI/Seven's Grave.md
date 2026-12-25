@@ -2,7 +2,7 @@
 publish: true
 description: The grave of the hero, [[Seven Solemn Sun Fells The Mountain]]
 created: 2024-08-28T14:59:10.999Z
-modified: 2026-12-24T18:00:45.088Z
+modified: 2026-12-25T13:05:45.980Z
 ---
 
 > [!infobox]
@@ -16,8 +16,6 @@ modified: 2026-12-24T18:00:45.088Z
 
 # Description
 The grave of the hero, [[Seven Solemn Sun Fells The Mountain]]
-
-
 
 # Gallery
 > [!gallery|3]

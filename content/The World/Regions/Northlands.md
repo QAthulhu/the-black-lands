@@ -2,7 +2,7 @@
 publish: true
 description: North of [[Faerûn]]
 created: 2026-12-12T19:34:36.790Z
-modified: 2026-12-24T18:00:44.332Z
+modified: 2026-12-25T13:05:46.088Z
 ---
 
 
@@ -39,6 +39,4 @@ Basic overview
 
 
 # Factions
-
-
 
