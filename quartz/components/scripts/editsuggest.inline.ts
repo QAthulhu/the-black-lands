@@ -284,7 +284,7 @@ async function openEditor(entry: Entry) {
   const note = el("input", {
     class: "es-note",
     type: "text",
-    placeholder: "Optional: tell the author why (shown in the issue)",
+    placeholder: "Optional note to the author",
   })
   const save = el("button", {
     class: "es-btn es-primary",
@@ -349,8 +349,9 @@ async function openEditor(entry: Entry) {
       ]),
       el("p", {
         class: "es-help",
-        textContent:
-          "Edit the text below, then save. This opens a GitHub issue with your changes for the author to review. You need a GitHub account to submit it.",
+        textContent: WORKER_URL
+          ? "Edit the text below, then send it. Your changes go to the author to review."
+          : "Edit the text below, then save. This opens a GitHub issue with your changes for the author to review. You need a GitHub account to submit it.",
       }),
       el("div", { class: "es-tabs" }, [tabEdit, tabPrev]),
       status,
@@ -377,7 +378,9 @@ async function openEditor(entry: Entry) {
     ta.disabled = false
     save.disabled = false
     status.remove()
-    ta.focus()
+    ta.focus({ preventScroll: true })
+    ta.setSelectionRange(0, 0)
+    ta.scrollTop = 0
   } catch (err) {
     status.textContent = "Could not load the page source (" + (err as Error).message + ")."
     return
@@ -439,7 +442,9 @@ async function mount() {
     id: BTN_ID,
     class: "es-fab",
     title: "Suggest an edit to this page",
-    textContent: "✏️ Suggest an edit",
+    ariaLabel: "Suggest an edit to this page",
+    innerHTML:
+      '<span aria-hidden="true">✏️</span><span class="es-fab-label"> Suggest an edit</span>',
     onclick: () => openEditor(entry),
   })
   document.body.append(btn)
