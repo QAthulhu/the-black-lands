@@ -2,18 +2,21 @@
 publish: true
 title: Trans-Temporal Goblinic Causal Mechanics and Chrono-Spatiotemporal Event Determinism
 created: 2026-12-18T21:01:37.947Z
-modified: 2026-12-25T05:25:09.769Z
+modified: 2026-12-25T13:34:44.802Z
 ---
 
 
 > [!infobox]
 > # Trans-Temporal Goblinic Causal Mechanics and Chrono-Spatiotemporal Event Determinism
+> ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Category | Science | 
-> Event Date |  |
+> Category | Culture |
+> Origin |  |
+> Date |  |
 > Location |  |
+> Participants |  |
 
 # Overview 
 _“Goblins not make time travel. Time make goblins travel. Also rats.”_ – **Vortiggan the Lost**
@@ -375,4 +378,7 @@ Goblins **revere** these figures not as myths, but as **absolute scientific cert
 - **The Goblin Chrono-Industrial Complex (n.)**  
     The **nonexistent** but widely feared system in which all goblins are convinced time travel **has already been invented and is being hoarded** by an elite few.
 
+# Related
+| Name | Description |
+| ---- | ----------- |
 

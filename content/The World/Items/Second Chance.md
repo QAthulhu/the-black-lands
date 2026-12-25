@@ -4,7 +4,7 @@ aliases:
   - ""
 description: A pair of boots infused with arcane energy created by [[Copernicus]].
 created: 2026-12-18T21:01:39.038Z
-modified: 2026-12-25T05:25:10.191Z
+modified: 2026-12-25T13:05:45.158Z
 ---
 
 
@@ -32,5 +32,3 @@ modified: 2026-12-25T05:25:10.191Z
 
 ### Ascension (Level 9+ Artificer). 
 The bearer can take the Dash or Disengage action as a Bonus Action.
-
-

@@ -2,17 +2,21 @@
 publish: true
 title: A Song of Bard and Friend
 created: 2026-12-18T21:01:35.878Z
-modified: 2026-12-25T05:25:09.779Z
+modified: 2026-12-25T13:34:44.721Z
 ---
 
 
 > [!infobox]
 > # A Song of Bard and Friend
+> ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Subtype | Song |
-> Creator | [[_Players and PCs/PCs/Duriks.md|Duriks]] |
+> Category | Song |
+> Composer | [[_Players and PCs/PCs/Duriks.md|Duriks]] |
+> Performed By |  |
+> Language |  |
+> Origin |  |
 > Location |  |
 
 # Overview
@@ -48,7 +52,7 @@ End Garde En Garde It’s not so bad
 For the Bard has his best friend to wander the land
 
 # Related
+| Name                                       | Description                                            |
+| ------------------------------------------ | ------------------------------------------------------ |
+| [[_Players and PCs/PCs/Duriks.md\|Duriks]] | A dwarven craftsman that inspires others through song. |
 
-|Name|Type|Description|
-|---|---|---|
-|[[_Players and PCs/PCs/Duriks\|Duriks]]|player-character|A dwarven craftsman that inspires others through song.|

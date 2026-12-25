@@ -4,7 +4,7 @@ aliases:
   - ""
 description: An potent alcoholic beverage of black liquid.
 created: 2026-12-18T21:01:38.242Z
-modified: 2026-12-25T05:25:10.171Z
+modified: 2026-12-25T13:05:45.136Z
 ---
 
 
@@ -24,7 +24,3 @@ modified: 2026-12-25T05:25:10.171Z
 >
 
 # Overview
-
-
-
-

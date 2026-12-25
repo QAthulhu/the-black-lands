@@ -3,17 +3,20 @@ publish: true
 title: The Wanderers' Song
 description: A scripture of Lathander for those driven from their homes.
 created: 2026-12-23T10:18:38.807Z
-modified: 2026-12-25T05:25:09.749Z
+modified: 2026-12-25T13:34:44.805Z
 ---
 
 
 > [!infobox]
 > # The Wanderers' Song
+> ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Subtype | Song |
-> Creator | [[The World/Factions/Clergy of Lathander.md|Clergy of Lathander]] |
+> Category | Religion |
+> Deity |  |
+> Author | [[The World/Factions/Clergy of Lathander.md|Clergy of Lathander]] |
+> Language |  |
 > Location | [[The World/Settlements/Enchanted Kingdom.md|Enchanted Kingdom]] |
 
 # Overview
@@ -33,9 +36,8 @@ Pray for the kings who wronged you, and for the sick ones too. The dawn rises on
 The sun does not ask where you came from.
 
 # Related
+| Name                                                                     | Description                                                       |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------- |
+| [[The World/Factions/Clergy of Lathander.md\|Clergy of Lathander]]       | The clergy of Lathander in [[Enchanted Kingdom]].                 |
+| [[The World/Factions/Daughters of Lethander.md\|Daughters of Lethander]] | Worshippers of the sun god [[Lethander]] and rulers of [[Port 8]] |
 
-|Name|Type|Description|
-|---|---|---|
-|[[Lathander\|Lathander]]|||
-|[[The World/Factions/Clergy of Lathander\|Clergy of Lathander]]|faction|The clergy of Lathander in [[Enchanted Kingdom\|Enchanted Kingdom]].|
-|[[The World/Factions/Daughters of Lethander\|Daughters of Lethander]]|faction|Worshippers of the sun god [[Lethander\|Lethander]] and rulers of [[Port 8\|Port 8]]|

@@ -1,18 +1,24 @@
 ---
 publish: true
 title: Primordial Crystals
+description: The three crystals used to seal away [[The Void]].
 created: 2026-12-18T21:01:37.171Z
-modified: 2026-12-25T05:25:09.753Z
+modified: 2026-12-25T13:34:44.760Z
 ---
 
 
 > [!infobox]
 > # Primordial Crystals
+> ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Category | Item | 
-> Event Date |  |
+> Category | Object |
+> Origin |  |
+> Material |  |
+> Rarity |  |
+> Powers |  |
+> Owner |  |
 > Location |  |
 
 # Overview 
@@ -25,7 +31,8 @@ Three crystals used to seal away [[The Void]]
 Mention **scholars, theorists, rulers, or key individuals** involved. 
 
 # Related
+| Name                                                                 | Description                                                                         |
+| -------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| [[The World/NPCs/Ashaatar the Scattered.md\|Ashaatar the Scattered]] | A God of Destruction whose only known information is its name.                      |
+| [[The World/NPCs/The Void.md\|The Void]]                             | Perfect Emptiness. The endless, hungry nothingness that exists outside of creation. |
 
-|Name|Type|Description|
-|---|---|---|
-|[[The World/NPCs/The Void\|The Void]]|Primordial God|Perfect Emptiness. The endless, hungry nothingness that exists outside of creation.|

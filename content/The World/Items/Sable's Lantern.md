@@ -4,7 +4,7 @@ aliases:
   - ""
 description: A lantern of stained glass, blessed by [[Istishia]]'s light.
 created: 2026-12-18T21:01:38.956Z
-modified: 2026-12-25T05:25:10.184Z
+modified: 2026-12-25T13:05:45.155Z
 ---
 
 
@@ -24,8 +24,6 @@ modified: 2026-12-25T05:25:10.184Z
 >
 
 # Overview
-
-
 
 # Gallery
 > [!gallery|3]

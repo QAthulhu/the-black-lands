@@ -2,18 +2,22 @@
 publish: true
 title: Rigel Ahavok's Goodbye Letter
 created: 2026-12-18T21:01:37.271Z
-modified: 2026-12-25T05:25:09.799Z
+modified: 2026-12-25T13:34:44.763Z
 ---
 
 
 > [!infobox]
 > # Rigel Ahavok's Goodbye Letter
+> ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Subtype | Letter |
-> Creator | [[The World/NPCs/Rigel Ahavok.md|Rigel Ahavok]] |
-> Year |  |
+> Category | Document |
+> Author | [[The World/NPCs/Rigel Ahavok.md|Rigel Ahavok]] |
+> Recipient |  |
+> Parties |  |
+> Written |  |
+> Status |  |
 > Location | [[The World/POI/The Pinnacle.md|The Pinnacle]] |
 
 # Overview
@@ -36,4 +40,7 @@ Be brave, my loves. Be strong. And never, ever, let the light of our craft dim.
 
 Forever with you, High Matriarch Rigel Ahavok
 
+# Related
+| Name | Description |
+| ---- | ----------- |
 

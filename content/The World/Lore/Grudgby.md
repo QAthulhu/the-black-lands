@@ -3,18 +3,21 @@ publish: true
 title: Grudgby
 description: A magic sport played in [[The Black Lands]].
 created: 2026-12-18T21:01:36.555Z
-modified: 2026-12-25T05:25:09.792Z
+modified: 2026-12-25T13:34:44.735Z
 ---
 
 
 > [!infobox]
 > # Grudgby
+> ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Category | Sport | 
-> Event Date |  |
+> Category | Culture |
+> Origin |  |
+> Date |  |
 > Location |  |
+> Participants |  |
 
 # Overview 
 Provide a brief overview of this knowledge, event, or festival—its **origin, significance, or impact**. 
@@ -88,4 +91,7 @@ After seeing a roll (but before result), they may:
 - The [[Port 6]] [[Titanium Tarrasques]]
 
 
+# Related
+| Name | Description |
+| ---- | ----------- |
 

@@ -2,18 +2,20 @@
 publish: true
 title: The Book of Ages
 description: The story detailing the creation of the world.
-created: 2026-12-18T21:01:37.626Z
-modified: 2026-12-25T05:25:09.762Z
+created: 2026-12-25T13:18:28.600Z
+modified: 2026-12-25T13:34:44.779Z
 ---
 
 > [!infobox]
 > # The Book of Ages
+> ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Subtype | Oral Tradition |
-> Creator |  |
-> Year |  |
+> Category | Story |
+> Teller |  |
+> Origin |  |
+> Form |  |
 > Location | The Book of Ages |
 
 # Overview
@@ -56,10 +58,10 @@ So in a final act of singularity, An Luthia committed cosmic suicide and in doin
 "Their love was pure, but so was it tremendous and deep. Two infinities collided and brought form to more forms. Their pairing brought life to the first gods."
 
 # Related
+| Name                                       | Description                                                                         |
+| ------------------------------------------ | ----------------------------------------------------------------------------------- |
+| [[The World/NPCs/An Luthia.md\|An Luthia]] | The primordial creator of all life.                                                 |
+| [[The World/NPCs/Aya.md\|Aya]]             | The white flame and creator of the heavens.                                         |
+| [[The World/NPCs/The Void.md\|The Void]]   | Perfect Emptiness. The endless, hungry nothingness that exists outside of creation. |
+| [[The World/NPCs/Un.md\|Un]]               | The black flame and creator of the hells.                                           |
 
-|Name|Type|Description|
-|---|---|---|
-|[[The World/NPCs/An Luthia\|An Luthia]]|Primordial God|The primordial creator of all life.|
-|[[The World/NPCs/The Void\|The Void]]|Primordial God|Perfect Emptiness. The endless, hungry nothingness that exists outside of creation.|
-|[[The World/NPCs/Aya\|Aya]]|Primordial God|The white flame and creator of the heavens.|
-|[[The World/NPCs/Un\|Un]]|Primordial God|The black flame and creator of the hells.|

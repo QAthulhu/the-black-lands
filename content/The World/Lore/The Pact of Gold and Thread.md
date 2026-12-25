@@ -2,17 +2,22 @@
 publish: true
 title: The Pact of Gold and Thread
 created: 2026-12-18T21:01:37.905Z
-modified: 2026-12-25T05:25:09.823Z
+modified: 2026-12-25T13:34:44.794Z
 ---
 
 
 > [!infobox]
 > # The Pact of Gold and Thread
+> ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Subtype | Contract |
-> Creator | [[The Stalwarts]] and the [[Lodge of Weavers]] |
+> Category | Document |
+> Author |  |
+> Recipient |  |
+> Parties | [[The Stalwarts]] and the [[Lodge of Weavers]] |
+> Written |  |
+> Status |  |
 > Location | [[The Pinnacle]] (half),Unknown (half) |
 
 # Overview
@@ -23,4 +28,7 @@ This document is considered one of the most significant political and magical ag
 # Content
 Include some content, lyrics, or excerpts from the book or song.
 
+# Related
+| Name | Description |
+| ---- | ----------- |
 

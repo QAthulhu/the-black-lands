@@ -3,17 +3,20 @@ publish: true
 title: The Book of the Long Night
 description: A scripture of Lathander for those who keep faith while darkness covers the land.
 created: 2026-12-23T10:18:38.805Z
-modified: 2026-12-25T05:25:09.836Z
+modified: 2026-12-25T13:34:44.789Z
 ---
 
 
 > [!infobox]
 > # The Book of the Long Night
+> ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Subtype | Book |
-> Creator | [[The World/Factions/Clergy of Lathander.md|Clergy of Lathander]] |
+> Category | Religion |
+> Deity |  |
+> Author | [[The World/Factions/Clergy of Lathander.md|Clergy of Lathander]] |
+> Language |  |
 > Location | [[The World/Settlements/Enchanted Kingdom.md|Enchanted Kingdom]] |
 
 # Overview
@@ -35,9 +38,8 @@ A cracked window still lets in the sun.
 Every night ends. Every single one.
 
 # Related
+| Name                                                                     | Description                                                       |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------- |
+| [[The World/Factions/Clergy of Lathander.md\|Clergy of Lathander]]       | The clergy of Lathander in [[Enchanted Kingdom]].                 |
+| [[The World/Factions/Daughters of Lethander.md\|Daughters of Lethander]] | Worshippers of the sun god [[Lethander]] and rulers of [[Port 8]] |
 
-|Name|Type|Description|
-|---|---|---|
-|[[Lathander\|Lathander]]|||
-|[[The World/Factions/Clergy of Lathander\|Clergy of Lathander]]|faction|The clergy of Lathander in [[Enchanted Kingdom\|Enchanted Kingdom]].|
-|[[The World/Factions/Daughters of Lethander\|Daughters of Lethander]]|faction|Worshippers of the sun god [[Lethander\|Lethander]] and rulers of [[Port 8\|Port 8]]|

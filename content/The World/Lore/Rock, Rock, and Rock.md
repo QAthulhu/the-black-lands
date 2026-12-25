@@ -2,18 +2,21 @@
 publish: true
 title: Rock, Rock, and Rock
 created: 2026-12-18T21:01:37.528Z
-modified: 2026-12-25T05:25:09.818Z
+modified: 2026-12-25T13:34:44.767Z
 ---
 
 
 > [!infobox]
 > # Rock, Rock, and Rock
+> ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > ###### Details
 > Type | Stat |
 > ---|---|
-> Category | Sport | 
-> Event Date |  |
+> Category | Culture |
+> Origin |  |
+> Date |  |
 > Location |  |
+> Participants |  |
 
 # Overview 
 Goblins aren’t known for their creativity when naming things, which is why their most beloved game is simply called **“Rock, Rock, and Rock.”** It’s a game of skill, deception, and, of course, rocks.
@@ -80,4 +83,7 @@ To this day, goblins argue about who _really_ won the Great Roc-Koff of 1342. Th
 
 > **"Nobody won. But a lotta goblins lost."**
 
+# Related
+| Name | Description |
+| ---- | ----------- |
 

@@ -4,7 +4,7 @@ aliases:
   - 
 description: A small mechanical bird capable of delivering spoken or written messages to nearly any known destination.
 created: 2026-12-18T21:01:38.624Z
-modified: 2026-12-25T05:25:10.204Z
+modified: 2026-12-25T13:05:45.148Z
 tags:
   - wondrous item
   - communication
@@ -56,5 +56,3 @@ All true Homing Birds bear Gizmo’s maker’s mark hidden beneath one wing:
 a small gear resting in a bird’s nest.
 
 In Port 7, the sight of one circling overhead still turns heads.
-
-
