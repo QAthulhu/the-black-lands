@@ -3,7 +3,7 @@ publish: true
 title: Moonpoppy
 description: A poppy plant that is harvested to make [[Pixie Dust]].
 created: 2026-12-23T10:18:38.800Z
-modified: 2026-12-24T21:07:59.830Z
+modified: 2026-12-25T05:25:09.808Z
 ---
 
 

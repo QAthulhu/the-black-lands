@@ -3,7 +3,7 @@ publish: true
 title: The Book of the Lean Years
 description: A scripture of Lathander for hungry times, when the stores are carried off.
 created: 2026-12-23T10:18:38.809Z
-modified: 2026-12-24T21:02:06.211Z
+modified: 2026-12-25T05:25:09.814Z
 ---
 
 

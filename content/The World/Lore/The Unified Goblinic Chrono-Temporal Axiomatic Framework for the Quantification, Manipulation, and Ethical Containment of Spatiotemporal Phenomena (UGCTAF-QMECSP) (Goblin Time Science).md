@@ -2,7 +2,7 @@
 publish: true
 title: Trans-Temporal Goblinic Causal Mechanics and Chrono-Spatiotemporal Event Determinism
 created: 2026-12-18T21:01:37.947Z
-modified: 2026-12-24T21:07:59.748Z
+modified: 2026-12-25T05:25:09.769Z
 ---
 
 

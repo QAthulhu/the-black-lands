@@ -3,7 +3,7 @@ publish: true
 title: The Wanderers' Song
 description: A scripture of Lathander for those driven from their homes.
 created: 2026-12-23T10:18:38.807Z
-modified: 2026-12-24T21:02:06.358Z
+modified: 2026-12-25T05:25:09.749Z
 ---
 
 

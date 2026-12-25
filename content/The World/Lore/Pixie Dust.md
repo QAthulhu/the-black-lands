@@ -3,7 +3,7 @@ publish: true
 title: Pixie Dust
 description: An opioid drug powder made from [[Moonpoppy|moonpoppy]].
 created: 2026-12-23T10:18:38.803Z
-modified: 2026-12-24T21:07:59.819Z
+modified: 2026-12-25T05:25:09.804Z
 ---
 
 

@@ -3,7 +3,7 @@ publish: true
 title: Sunmaize
 description: A special corn native to the [[Enchanted Kingdom]] that glows in the sun.
 created: 2026-12-23T10:18:49.617Z
-modified: 2026-12-24T21:07:59.895Z
+modified: 2026-12-25T05:25:09.840Z
 ---
 
 

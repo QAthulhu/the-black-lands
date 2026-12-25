@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-03-04T17:21:54.513Z
-modified: 2026-12-24T07:16:43.816Z
+modified: 2026-12-25T05:25:10.161Z
 ---
 
 
@@ -23,3 +23,5 @@ A brief description
 	- [[Agahnim]] hires a group of adventurers to retrieve [[The Sovereign]] from [[Stygia]]
 
 # Images
+
+

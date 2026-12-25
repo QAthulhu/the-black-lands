@@ -3,7 +3,7 @@ publish: true
 title: The Book of the Long Night
 description: A scripture of Lathander for those who keep faith while darkness covers the land.
 created: 2026-12-23T10:18:38.805Z
-modified: 2026-12-24T21:02:06.227Z
+modified: 2026-12-25T05:25:09.836Z
 ---
 
 

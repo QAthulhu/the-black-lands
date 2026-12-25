@@ -2,7 +2,7 @@
 publish: true
 title: A Song of Bard and Friend
 created: 2026-12-18T21:01:35.878Z
-modified: 2026-12-24T21:02:05.789Z
+modified: 2026-12-25T05:25:09.779Z
 ---
 
 
