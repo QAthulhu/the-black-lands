@@ -54,23 +54,23 @@ modified: 2026-12-25T12:35:53.107Z
 |[[_campaigns/One Shots/The Masquerade of Mysteries One Shot\|The Masquerade of Mysteries]]|Lucky citizens of [[Enchanted Kingdom\|Enchanted Kingdom]] recieve an invitation the eccentric king's Masquerade.|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E01 - The Masquerade - 01-27-25\|The Masquerade]]|[[_Sessions/One Shots/The Masquerade of Mysteries/TMOM - E02 - The Masquerade Unveiled - 02-02-25\|The Masquerade Unveiled]]|2|
 |[[_campaigns/One Shots/To Hell And Back Again One Shot\|To Hell And Back Again]]|[[Gizmo Rockstein\|Gizmo Rockstein]] hires adventurers to dive into [[Hell\|Hell]] in search of what he has lost.|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|[[_Sessions/One Shots/To Hell And Back Again/THABA - E01 - Riverbound- 03-16-25\|Riverbound]]|1|
 
-_Session lists last updated December 25, 2026_
+_Session lists last updated December 26, 2026_
  
 ## 📜 Featured Character
-**[[_Players and PCs/PCs/Franklyn Woo|Franklyn Woo]]**
+**[[_Players and PCs/PCs/Hana of the Hidden Valley|Hana of the Hidden Valley]]**
 
 |Basic Information||
 |---|---|
-|Race|[[z_assets/CLI/races/human\|Human]]|
-|Class|[[z_assets/CLI/classes/ranger-swarmkeeper-tce\|Swarmkeeper]] [[z_assets/CLI/classes/ranger\|Ranger]]|
-|Gender|Male|
-|Occupation|Mailman|
-|Home|[[The World/Regions/Faerûn\|Faerûn]]|
+|Race|[[z_assets/CLI/races/half-elf\|Half-Elf]]|
+|Class|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|
+|Gender|Female|
+|Occupation|Adventurer|
+|Home|[[The World/Settlements/The Hidden Valley\|The Hidden Valley]]|
 |Current Location|[[The World/Settlements/Port 7\|Port 7]]|
 
-A courier of the [[Woo Clan|Woo Clan]] with a penchant for breaking shins.
+Half-Elf druid on a search to find her destiny.
 
-_Featured on December 25, 2026_
+_Featured on December 26, 2026_
  
 <img src="x" style="display:none" onerror="(function(){function bp(){var b=document.body.getAttribute('data-basepath')||'';return location.origin+b.replace(/\/+$/,'')+'/';}function ab(v,fallback){if(!v){return v;}if(/^([a-z]+:|\/\/|#|mailto:)/i.test(v)){return v;}return bp()+v.replace(/^(\.\.?\/)+/,'');}function el(tag,cls,txt){var e=document.createElement(tag);if(cls){e.className=cls;}if(txt){e.textContent=txt;}return e;}function fix(root){[].forEach.call(root.querySelectorAll('[src]'),function(e){e.setAttribute('src',ab(e.getAttribute('src')));});[].forEach.call(root.querySelectorAll('[href]'),function(e){e.setAttribute('href',ab(e.getAttribute('href')));});}window.fcPick=function(){var h=[].filter.call(document.querySelectorAll('h1,h2'),function(x){return /Featured Character/.test(x.textContent);})[0];if(!h){console.warn('fcPick: heading not found');return;}fetch(bp()+'static/contentIndex.json',{cache:'no-cache'}).then(function(x){return x.json();}).then(function(d){var k=Object.keys(d).filter(function(p){return /^(the-world\/npcs|_players-and-pcs\/pcs)\/[^\/]+$/.test(p)&&!/\/index$/.test(p);});if(!k.length){console.warn('fcPick: no character pages found');return;}var slug=k[Math.floor(Math.random()*k.length)];var url=bp()+slug;return fetch(url).then(function(x){return x.text();}).then(function(html){var doc=new DOMParser().parseFromString(html,'text/html');var ib=doc.querySelector('.callout[data-callout^=infobox]');if(!ib){console.warn('fcPick: no infobox on '+url);return;}var vals={};[].forEach.call(ib.querySelectorAll('tbody tr'),function(tr){var c=tr.children;if(c.length>1){vals[c[0].textContent.trim()]=c[1].innerHTML;}});var card=el('div','fc-card');var t=el('h3');var a=el('a');a.href=url;a.textContent=d[slug].title||slug;t.appendChild(a);card.appendChild(t);var grid=el('div','fc-grid');card.appendChild(grid);var imgs=[].slice.call(ib.querySelectorAll('img'));var img=imgs.filter(function(i){return /z_assets\/images/i.test(i.getAttribute('src')||'');})[0]||imgs[0];if(img&&img.getAttribute('src')){var left=el('div','fc-img');var im=document.createElement('img');im.onerror=function(){console.warn('fcPick: portrait failed at '+im.src);grid.classList.add('fc-noimg');left.remove();};im.alt=img.getAttribute('alt')||'';im.src=ab(img.getAttribute('src'));left.appendChild(im);grid.appendChild(left);}else{grid.classList.add('fc-noimg');}var info=el('div','fc-info');info.appendChild(el('div','fc-head','Basic Information'));var cls=((vals['Subclass']||'')+' '+(vals['Class']||'')).trim();[['Race',vals['Race']],['Class',cls],['Gender',vals['Gender']],['Occupation',vals['Occupation']],['Home',vals['Home']],['Current Location',vals['Current Location']]].forEach(function(p){var row=el('div','fc-row');row.appendChild(el('div','fc-label',p[0]));var v=el('div','fc-value');v.innerHTML=p[1]||'';fix(v);row.appendChild(v);info.appendChild(row);});grid.appendChild(info);var desc='';var ps=[].filter.call(ib.querySelectorAll('p'),function(p){return !p.closest('.callout-title');});for(var i=0;i<ps.length;i++){if(ps[i].querySelector('img')&&!ps[i].textContent.trim()){continue;}var parts=ps[i].innerHTML.split(/\x3cbr\s*\/?\x3e/i);if(/^\s*(\x3cstrong\x3e)?\s*Player:/i.test(parts[0])){parts.shift();}var rest=parts.join('\x3cbr\x3e').trim();if(rest&&rest.replace(/\x3c[^\x3e]*\x3e/g,'').trim()){desc=rest;break;}}if(desc){var dd=el('div','fc-desc');dd.innerHTML=desc;fix(dd);card.appendChild(dd);}var n=h.nextElementSibling;var old=[];while(n&&!/^H[12]$/.test(n.tagName)){if(!n.querySelector('button')){old.push(n);}n=n.nextElementSibling;}old.forEach(function(e){e.remove();});h.insertAdjacentElement('afterend',card);});}).catch(function(e){console.error('fcPick failed:',e);});};window.fcPick();})();">
  

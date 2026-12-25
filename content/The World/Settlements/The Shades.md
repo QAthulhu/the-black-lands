@@ -2,31 +2,37 @@
 publish: true
 description: A large, independent city ruled by the [[Council Dusk]] and in a geopolitical rivalry with [[Port 8]].
 created: 2026-12-12T19:34:36.892Z
-modified: 2026-12-25T13:05:46.316Z
+modified: 2026-12-25T14:23:35.136Z
 ---
 
-> [!infobox]
+> [!infobox|right]
 > # The Shades
 > ![[z_assets/images/The Shades/The Shades-20241202143337761.webp|The Shades-20241202143337761.webp]]
+> # Theme
+> <div>
+> <iframe width="100%" height="220" src="https://www.youtube.com/embed/_RsnVOK6Fdg?controls=1&modestbranding=1&rel=0" frameborder="0" allowfullscreen></iframe>
+> </div>
+> 
 > ###### Geography
-> Type |  Stat |
-> ---|---|
-> Type | City |
-> Region | [[The World/Regions/Lendor Peninsula.md|Lendor Peninsula]] |
+>
+> | Type | Stat |
+> | --- | --- |
+> | Type | City |
+> | Region | [[The World/Regions/Lendor Peninsula.md\|Lendor Peninsula]] |
+>
 > ###### Politics
-> Type |  Stat |
-> ---|---|
-> Govt Type | Council Republic |
-> Ruler | [[The World/Factions/Council Dusk.md|Council Dusk]] |
+>
+> | Type | Stat |
+> | --- | --- |
+> | Govt Type | Council Republic |
 >
 > |Position|Official|
 > |---|---|
-> |-|-|
-> |-|-|
-> |-|-|
+> |Ruler|[[The World/Factions/Council Dusk\|Council Dusk]]|
+> |Military|[[The World/Factions/Red Cloaks\|Red Cloaks]]|
+> |Guards|[[The World/Factions/The Medicant Knights\|The Medicant Knights]]|
 
 # Overview
-<iframe width="560" height="315" src="https://www.youtube.com/embed/_RsnVOK6Fdg?si=PXNes-9ev9cl_DMF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 The city of [[The Shades]] is a sprawling, shadowy metropolis governed by the enigmatic [[Council Dusk]], composed of leaders from six powerful factions. Divided into four main districts and an underground labyrinth of crime and squalor, the city thrives on tension, intrigue, and fragile alliances. At its heart, the towering structure of [[The Pinnacle]] looms as a symbol of authority and power, while the undercity, known as the [[Lower Shades]], festers with lawlessness and despair.
 
@@ -61,7 +67,7 @@ Amid the growing prosperity, however, inequality festered. A man of humble origi
 |[[The World/POI/Ancient Mistletoe\|Ancient Mistletoe]]|An ancient mistletoe tree growing in the central plaza of [[Crossed Mistletoe\|Crossed Mistletoe]].|Tree|
 |[[The World/POI/Eternal Ember\|Eternal Ember]]|An ever-burning mystical blue flame used by [[The Tinkers\|The Tinkers]] to create [[The Made\|The Made]].|Flame|
 |[[The World/POI/Eternal Furnace\|Eternal Furnace]]|The central forge of [[The Tinkers\|The Tinkers]] that housed the [[Eternal Ember\|Eternal Ember]] until it was torn down and replaced by [[The All-Mind\|The All-Mind]] when [[The Made\|The Made]] rose up.|Forge|
-|[[The World/Establishments/House of Em's\|House of Em's]]|A modest tavern in [[Crossed Mistletoe\|Crossed Mistletoe]].|- Tavern|
+|[[The World/Establishments/House of Em's\|House of Em's]]|A modest tavern in [[Crossed Mistletoe\|Crossed Mistletoe]].|Tavern|
 |[[The World/POI/House Venture Palace\|House Venture Palace]]|The palace of [[House Venture\|House Venture]] located in [[Raven's Rest\|Raven's Rest]].|Palace|
 |[[The World/POI/House Venture Vault\|House Venture Vault]]|A massive vault located within the [[House Venture Palace\|House Venture Palace]] said to contain [[The Pact of Gold and Thread\|The Pact of Gold and Thread]].|Vault|
 |[[The World/POI/Main Forge\|Main Forge]]|A massive forge at the center of [[Ace's Foundry\|Ace's Foundry]] billowing out blue smoke from its chimney|Forge|
@@ -69,10 +75,10 @@ Amid the growing prosperity, however, inequality festered. A man of humble origi
 |[[The World/POI/The All-Mind\|The All-Mind]]|A massive sphere surrounded by tubes and wires in [[The Hive\|The Hive]], serving as the nexus of [[The Made\|The Made]]’s collective consciousness built from the former [[Eternal Furnace\|Eternal Furnace]].|Building|
 |[[The World/Establishments/The Broken Arrow\|The Broken Arrow]]|An old, closed-down tavern in [[Raven's Rest\|Raven's Rest]].|Tavern|
 |[[The World/Establishments/The Centenarian\|The Centenarian]]|A grand hotel located in [[Raven's Rest\|Raven's Rest]].|Hotel|
-|[[The World/Establishments/The First Drop\|The First Drop]]|A tavern in [[Crossed Mistletoe\|Crossed Mistletoe]].|- Tavern|
+|[[The World/Establishments/The First Drop\|The First Drop]]|A tavern in [[Crossed Mistletoe\|Crossed Mistletoe]].|Tavern|
 |[[The World/POI/The Pinnacle\|The Pinnacle]]|A colossal tower at the heart of [[The Shades\|The Shades]], governed by the enigmatic [[Lodge of Weavers\|Lodge of Weavers]] and serving as the meeting place for the [[Council Dusk\|Council Dusk]].|Tower|
 |[[The World/POI/The Shades Sewers\|The Shades Sewers]]|A maze of constantly changing tunnels beneath [[The Shades\|The Shades]]|Sewers|
-|[[The World/Establishments/The World's End\|The World's End]]|A traveling tavern found in the [[Lower Shades\|Lower Shades]]|- Tavern|
+|[[The World/Establishments/The World's End\|The World's End]]|A traveling tavern found in the [[Lower Shades\|Lower Shades]]|Tavern|
 
 # Factions
 

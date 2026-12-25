@@ -44,7 +44,7 @@ There are many routes to get to the Lower Shades, most of which are equal parts 
 
 |Name|Description|Type|
 |---|---|---|
-|[[The World/Establishments/The World's End\|The World's End]]|A traveling tavern found in the [[Lower Shades\|Lower Shades]]|- Tavern|
+|[[The World/Establishments/The World's End\|The World's End]]|A traveling tavern found in the [[Lower Shades\|Lower Shades]]|Tavern|
 
 # Factions
 

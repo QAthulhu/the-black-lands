@@ -46,8 +46,8 @@ Crossed Mistletoe is a dense and lively district filled with narrow streets and 
 |Name|Description|Type|
 |---|---|---|
 |[[The World/POI/Ancient Mistletoe\|Ancient Mistletoe]]|An ancient mistletoe tree growing in the central plaza of [[Crossed Mistletoe\|Crossed Mistletoe]].|Tree|
-|[[The World/Establishments/House of Em's\|House of Em's]]|A modest tavern in [[Crossed Mistletoe\|Crossed Mistletoe]].|- Tavern|
-|[[The World/Establishments/The First Drop\|The First Drop]]|A tavern in [[Crossed Mistletoe\|Crossed Mistletoe]].|- Tavern|
+|[[The World/Establishments/House of Em's\|House of Em's]]|A modest tavern in [[Crossed Mistletoe\|Crossed Mistletoe]].|Tavern|
+|[[The World/Establishments/The First Drop\|The First Drop]]|A tavern in [[Crossed Mistletoe\|Crossed Mistletoe]].|Tavern|
 
 # Factions
 

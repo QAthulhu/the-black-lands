@@ -43,7 +43,7 @@ However, their unity was short-lived. A devastating civil war erupted among the 
 |---|---|---|---|---|
 |[[The World/Settlements/Bridgertown\|Bridgertown]]|Town|A small, bustling town of trade and commerce located on a bridge on the [[Noon River\|Noon River]]||-|
 |[[The World/Settlements/Port 8\|Port 8]]|City|A large port city ruled by the [[Daughters of Lethander\|Daughters of Lethander]] and in a rivalry with [[The Shades\|The Shades]]|[[The World/NPCs/Mother Ludmilla\|Mother Ludmilla]]|Theocratic|
-|[[The World/Settlements/The Shades\|The Shades]]|City|A large, independent city ruled by the [[Council Dusk\|Council Dusk]] and in a geopolitical rivalry with [[Port 8\|Port 8]].|[[The World/Factions/Council Dusk\|Council Dusk]]|Council Republic|
+|[[The World/Settlements/The Shades\|The Shades]]|City|A large, independent city ruled by the [[Council Dusk\|Council Dusk]] and in a geopolitical rivalry with [[Port 8\|Port 8]].|-|Council Republic|
 ## Settlements
 |Settlement|Type|Description|Leader|Government|
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ However, their unity was short-lived. A devastating civil war erupted among the 
 |[[The World/Settlements/Port 8\|Port 8]]|City|A large port city ruled by the [[Daughters of Lethander\|Daughters of Lethander]] and in a rivalry with [[The Shades\|The Shades]]|[[The World/NPCs/Mother Ludmilla\|Mother Ludmilla]]|Theocratic|
 |[[The World/Settlements/Raven's Rest\|Raven's Rest]]|District|The district of the elite of [[The Shades\|The Shades]], where wealth and military power intertwine to enforce dominance.||-|
 |[[The World/Settlements/The Hive\|The Hive]]|District|The district of order and mechanical precision of [[The Shades\|The Shades]] and ruled by [[The Made\|The Made]].|[[The World/Factions/The Made\|The Made]]|Consensus Democracy|
-|[[The World/Settlements/The Shades\|The Shades]]|City|A large, independent city ruled by the [[Council Dusk\|Council Dusk]] and in a geopolitical rivalry with [[Port 8\|Port 8]].|[[The World/Factions/Council Dusk\|Council Dusk]]|Council Republic|
+|[[The World/Settlements/The Shades\|The Shades]]|City|A large, independent city ruled by the [[Council Dusk\|Council Dusk]] and in a geopolitical rivalry with [[Port 8\|Port 8]].|-|Council Republic|
 # Points of Interest
 | Name                                        | Description                                                                        | Type  |
 | ------------------------------------------- | ---------------------------------------------------------------------------------- | ----- |

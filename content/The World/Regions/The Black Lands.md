@@ -64,7 +64,7 @@ Basic overview
 |---|---|---|---|---|
 |[[The World/Settlements/Bridgertown\|Bridgertown]]|Town|A small, bustling town of trade and commerce located on a bridge on the [[Noon River\|Noon River]]||-|
 |[[The World/Settlements/Port 8\|Port 8]]|City|A large port city ruled by the [[Daughters of Lethander\|Daughters of Lethander]] and in a rivalry with [[The Shades\|The Shades]]|[[The World/NPCs/Mother Ludmilla\|Mother Ludmilla]]|Theocratic|
-|[[The World/Settlements/The Shades\|The Shades]]|City|A large, independent city ruled by the [[Council Dusk\|Council Dusk]] and in a geopolitical rivalry with [[Port 8\|Port 8]].|[[The World/Factions/Council Dusk\|Council Dusk]]|Council Republic|
+|[[The World/Settlements/The Shades\|The Shades]]|City|A large, independent city ruled by the [[Council Dusk\|Council Dusk]] and in a geopolitical rivalry with [[Port 8\|Port 8]].|-|Council Republic|
 
 #### [[The World/Regions/The Black East|The Black East]]
 
