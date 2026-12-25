@@ -14,6 +14,9 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: "unified"
         update-types: ["version-update:semver-major"]
+      # Pinned at 6.8.2: 6.8.4 drops inline onclick/onerror code from the HTML, which breaks
+      # the maps, galleries and home page button.
+      - dependency-name: "preact-render-to-string"
     groups:
       # Separated so a risky third-party major cannot block ecosystem updates.
       quartz-ecosystem:
