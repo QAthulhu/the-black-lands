@@ -84,14 +84,14 @@ Amid the growing prosperity, however, inequality festered. A man of humble origi
 
 |Name|Description|
 |---|---|
-|[[The World/Factions/Council Dusk\|Council Dusk]]|The ruling body of [[The Shades\|The Shades]] composed of the leaders of the six major factions.|
 |[[The World/Factions/Hell 43\|Hell 43]]|One of the ruling factions of [[The Shades\|The Shades]]. A shadowy network of criminals who thrive in chaos and profit from the city’s darkest secrets.|
+|[[The World/Factions/Council Dusk\|Council Dusk]]|The ruling body of [[The Shades\|The Shades]] composed of the leaders of the six major factions.|
 |[[The World/Factions/Lodge of Weavers\|Lodge of Weavers]]|One of the ruling factions of [[The Shades\|The Shades]]. A collective of witches and mages who manipulate magic and fate from the shadows of [[The Pinnacle\|The Pinnacle]].|
 |[[The World/Factions/The Beggar King\|The Beggar King]]|One of the ruling factions of [[The Shades\|The Shades]]. Represents the poor and marginalized.|
 |[[The World/Factions/The Made\|The Made]]|A former ruling faction of [[The Shades\|The Shades]], now defunct.|
-|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
 |[[The World/Factions/The Stalwarts\|The Stalwarts]]|One of the ruling factions of [[The Shades\|The Shades]] made up of nobles and military leaders who prioritize wealth, power, and expansion.|
 |[[The World/Factions/The Tinkers\|The Tinkers]]|One of the ruling factions of [[The Shades\|The Shades]], driving innovation and technological advancement.|
+|[[The World/Factions/The Party of Heroes\|The Party of Heroes]]|The party of heroes of The Black Lands.|
 
 # Gallery
 > [!gallery|3]

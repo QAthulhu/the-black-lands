@@ -34,8 +34,8 @@ Crossed Mistletoe is a dense and lively district filled with narrow streets and 
 |Name|Description|Occupation|Current Location|
 |---|---|---|---|
 |[[The World/NPCs/Arvo\|Arvo]]|A former [[The Medicant Knights\|Medicant Knight]] that spends his days drinking at [[The First Drop\|The First Drop]]|Former member of [[The Medicant Knights\|The Medicant Knights]].|[[The World/Settlements/Crossed Mistletoe\|Crossed Mistletoe]]|
-|[[The World/NPCs/Eskel\|Eskel]]|Representative of [[The Beggar King\|The Beggar King]] and brother of [[Eska\|Eska]]|Representative of [[The Beggar King\|The Beggar King]]|[[The World/Settlements/Crossed Mistletoe\|Crossed Mistletoe]]|
 |[[The World/NPCs/Eska\|Eska]]|Representative of [[The Beggar King\|The Beggar King]] and sister of [[Eskel\|Eskel]]|Representative of [[The Beggar King\|The Beggar King]]|[[The World/Settlements/Lower Shades\|Lower Shades]]|
+|[[The World/NPCs/Eskel\|Eskel]]|Representative of [[The Beggar King\|The Beggar King]] and brother of [[Eska\|Eska]]|Representative of [[The Beggar King\|The Beggar King]]|[[The World/Settlements/Crossed Mistletoe\|Crossed Mistletoe]]|
 #### Visitors
 |Name|Description|Occupation|Home|
 |---|---|---|---|
