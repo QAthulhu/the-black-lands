@@ -1,13 +1,15 @@
 ---
 publish: true
-description: Way of Shadow monk who will protect cousin at all costs
+aliases:
+  - Jacerion Zeisar Ludwig Berenger
+description: A monk in love with his cousin [[Hana of the Hidden Valley]].
 created: 2026-12-18T17:10:24.279Z
-modified: 2026-12-25T13:10:50.871Z
+modified: 2026-12-31T12:09:27.425Z
 ---
 
 > [!infobox]
 > # Jace of the Hidden Valley
-> ![[z_assets/images/Jace of the Hidden Valley/Jace of the Hidden Valley-20240828192101469.webp]]
+> ![[z_assets/images/Jace of the Hidden Valley/IMG-Jace of the Hidden Valley-20261231194918006.webp|cover hsmall]]
 > ###### Basic Information
 > Type | Stat |
 > ---|---|
@@ -50,7 +52,3 @@ modified: 2026-12-25T13:10:50.871Z
 | ------------------------------------------------------------------ | --------------------------------------- |
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Jace of the Hidden Valley/Jace of the Hidden Valley-20240828192101469.webp]]

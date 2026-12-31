@@ -2,7 +2,7 @@
 publish: true
 description: Member of [[The Grey Vicars]] specializing in information gathering.
 created: 2026-02-03T14:19:38.740Z
-modified: 2026-12-25T13:10:50.234Z
+modified: 2026-12-31T12:09:52.875Z
 ---
 
 
@@ -28,7 +28,7 @@ Bedlam Kane is an imposing figure, towering with a heavy-set frame and a distinc
 
 # Involvement
 - [[TBL - S03E09 - The Summit - 11-24-24]]
-	- Met [[The Party of Heroes]] at [[Bartholomeus]]' tower
+	- Met [[The Party of Heroes]] at [[Bartholomeus Aroviste II]]' tower
 	- Questioned them on their motivations and actions regarding the dimensional activity that happens around them
 
 # Factions

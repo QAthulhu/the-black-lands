@@ -59,15 +59,15 @@ modified: 2026-12-25T12:36:06.725Z
 |[[_Players and PCs/PCs/Alcibiades of Myr\|Alcibiades of Myr]]|Jib|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|[[z_assets/CLI/classes/warlock\|Warlock]]|9||21|
 |[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|TJ|[[z_assets/CLI/races/halfling\|Halfling]]|[[z_assets/CLI/classes/bard-college-of-eloquence-tce\|College of Eloquence]] [[z_assets/CLI/classes/bard\|Bard]]|9||20|
 |[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|Pando|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|[[z_assets/CLI/classes/ranger-horizon-walker-xge\|Horizon Walker]] [[z_assets/CLI/classes/ranger\|Ranger]]|8||18|
-|[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|Igi|Unknown|Graviturgy [[z_assets/CLI/classes/wizard\|Wizard]]|9||16|
+|[[_Players and PCs/PCs/Bartholomeus Aroviste II\|Bartholomeus Aroviste II]]|Igi|Unknown|Graviturgy [[wizard\|Wizard]] / [[rogue-soulknife-tce\|Soulknife]] [[rogue\|Rogue]]|9||16|
 |[[_Players and PCs/PCs/Robo-Brocc\|Robo-Brocc]]|TJ|Construct|[[paladin\|Paladin]]-[[sorcerer\|Sorcerer]]|9||14|
 |[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|Leo|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/rogue-arcane-trickster\|Arcane Trickster]] [[z_assets/CLI/classes/rogue\|Rogue]]|10||13|
 |[[_Players and PCs/PCs/Ovo\|Ovo]]|Thorr|Owlin|[[z_assets/CLI/classes/ranger-fey-wanderer-tce\|Fey Wanderer]] [[z_assets/CLI/classes/ranger\|Ranger]]|10|Alive|12|
 |[[_Players and PCs/PCs/Duriks\|Duriks]]|Gab|[[z_assets/CLI/races/dwarf\|Dwarf]]|[[z_assets/CLI/classes/bard\|Bard]]|2||9|
-|[[_Players and PCs/PCs/Jace of the Hidden Valley\|Jace of the Hidden Valley]]|Igi|[[z_assets/CLI/races/half-elf\|Half-Elf]]|[[z_assets/CLI/classes/monk-way-of-shadow\|Way of Shadow]] [[z_assets/CLI/classes/monk\|Monk]]|9||7|
+|[[_Players and PCs/PCs/Jace of the Hidden Valley\|Jace of the Hidden Valley]]|Igi|[[z_assets/CLI/races/half-elf\|Half-Elf]]|[[z_assets/CLI/classes/monk-way-of-shadow\|Way of Shadow]] [[z_assets/CLI/classes/monk\|Monk]]|9|Alive|7|
 |[[_Players and PCs/PCs/Omisha\|Omisha]]|DQ|[[z_assets/CLI/races/aasimar-mpmm\|Aasimar]]|[[z_assets/CLI/classes/cleric-grave-domain-xge\|Grave Domain]] [[z_assets/CLI/classes/cleric\|Cleric]]|9||4|
 |[[Slick Rick\|Slick Rick]]||||||2|
-|[[_Players and PCs/PCs/Rook Sandstone\|Rook Sandstone]]|Igi|[[z_assets/CLI/races/genasi-earth-mpmm\|Earth Genasi]]|[[z_assets/CLI/classes/paladin\|Paladin]]|8||1|
+|[[_Players and PCs/PCs/Rook Sandstone\|Rook Sandstone]]|Igi|[[z_assets/CLI/races/genasi-earth-mpmm\|Earth Genasi]]|[[z_assets/CLI/classes/paladin-oath-of-redemption-xge\|Oath of Redemption]] [[z_assets/CLI/classes/paladin\|Paladin]]|8|Dead|1|
 |[[_Players and PCs/PCs/Valor Strongheart\|Valor Strongheart]]|Toplis|[[z_assets/CLI/races/human\|Human]]|[[z_assets/CLI/classes/fighter-cavalier-xge\|Cavalier]] [[z_assets/CLI/classes/fighter\|Fighter]]|8|Alive|1|
 |[[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain\|Seven Solemn Sun Fells The Mountain]]|Leo|[[z_assets/CLI/races/dragonborn\|Dragonborn]]|[[z_assets/CLI/classes/cleric\|Cleric]]|8||1|
 

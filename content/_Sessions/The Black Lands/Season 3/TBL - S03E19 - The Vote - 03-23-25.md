@@ -2,7 +2,7 @@
 publish: true
 title: The Vote
 created: 2025-03-23
-modified: 2026-12-25T12:36:08.907Z
+modified: 2026-12-31T12:09:53.120Z
 ---
 
 
@@ -12,7 +12,7 @@ modified: 2026-12-25T12:36:08.907Z
 ## Player Characters
 |File|Class|Race|Description|Player|
 |---|---|---|---|---|
-|[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|Graviturgy [[z_assets/CLI/classes/wizard\|Wizard]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
+|[[_Players and PCs/PCs/Bartholomeus Aroviste II\|Bartholomeus Aroviste II]]|Graviturgy [[wizard\|Wizard]] / [[rogue-soulknife-tce\|Soulknife]] [[rogue\|Rogue]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
 |[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|[[z_assets/CLI/classes/ranger-horizon-walker-xge\|Horizon Walker]] [[z_assets/CLI/classes/ranger\|Ranger]]|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|A ranger from the party of heroes that can travel through planes.|Pando|
 |[[_Players and PCs/PCs/Duriks\|Duriks]]|[[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/dwarf\|Dwarf]]|A dwarven craftsman that inspires others through song.|Gab|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|

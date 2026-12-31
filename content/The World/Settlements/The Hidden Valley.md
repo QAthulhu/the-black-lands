@@ -29,7 +29,7 @@ Basic overview
 |Name|Description|Occupation|Home|Current Location|
 |---|---|---|---|---|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|Half-Elf druid on a search to find her destiny.|Adventurer|[[The World/Settlements/The Hidden Valley\|The Hidden Valley]]|[[The World/Settlements/Port 7\|Port 7]]|
-|[[_Players and PCs/PCs/Jace of the Hidden Valley\|Jace of the Hidden Valley]]|Way of Shadow monk who will protect cousin at all costs|Adventurer|[[The World/Settlements/The Hidden Valley\|The Hidden Valley]]|[[The World/Settlements/Port 8\|Port 8]]|
+|[[_Players and PCs/PCs/Jace of the Hidden Valley\|Jace of the Hidden Valley]]|A monk in love with his cousin [[Hana of the Hidden Valley\|Hana of the Hidden Valley]].|Adventurer|[[The World/Settlements/The Hidden Valley\|The Hidden Valley]]|[[The World/Settlements/Port 8\|Port 8]]|
 |[[The World/NPCs/Nobu\|Nobu]]|Uncle of [[Hana of the Hidden Valley\|Hana]] and [[Jace of the Hidden Valley\|Jace]] and the Herald of [[The Void\|The Void]].|Herald of [[The Void\|The Void]]|[[The World/Settlements/The Hidden Valley\|The Hidden Valley]]|Unknown|
 #### Visitors
 

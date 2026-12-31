@@ -36,13 +36,13 @@ Home of the Rykovs of the [[Ironhoof]]. A wall miles long that faces the forest,
 |Name|Description|Occupation|Home|Current Location|
 |---|---|---|---|---|
 |[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Adventurer|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Port 7\|Port 7]]|
-|[[_Players and PCs/PCs/Tatiana Rykov\|Tatiana Rykov]]|A young bodyguard and close friend of [[Helga Rykov\|Helga Rykov]].|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
 |[[_Players and PCs/PCs/Sergey Rykov\|Sergey Rykov]]|Anger Management sponsor of [[Vladmir Rykov\|Vladmir Rykov]] and bodyguard of [[Helga Rykov\|Helga Rykov]].|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
 |[[_Players and PCs/PCs/Stanislav Rykov\|Stanislav Rykov]]|Bodyguard of [[Helga Rykov\|Helga Rykov]].|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
-|[[_Players and PCs/PCs/Vladmir Rykov\|Vladmir Rykov]]|A bodyguard with severe anger issues.|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
 |[[_Players and PCs/PCs/Volgin Rykov\|Volgin Rykov]]|Veteran warrior of the [[Ironhoof\|Ironhoof]] getting ready for retirement.|Warrior|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
-|[[The World/NPCs/Irina Rykov\|Irina Rykov]]|Herdmother of the [[Ironhoof\|Ironhoof]] and mother of [[Helga Rykov\|Helga Rykov]]|Herdmother|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
+|[[_Players and PCs/PCs/Tatiana Rykov\|Tatiana Rykov]]|A young bodyguard and close friend of [[Helga Rykov\|Helga Rykov]].|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
+|[[_Players and PCs/PCs/Vladmir Rykov\|Vladmir Rykov]]|A bodyguard with severe anger issues.|Bodyguard|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
 |[[The World/NPCs/Igor Rykov\|Igor Rykov]]|Warrior of the [[Ironhoof\|Ironhoof]] and father of [[Helga Rykov\|Helga Rykov]].|Warrior|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Port 7\|Port 7]]|
+|[[The World/NPCs/Irina Rykov\|Irina Rykov]]|Herdmother of the [[Ironhoof\|Ironhoof]] and mother of [[Helga Rykov\|Helga Rykov]]|Herdmother|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|[[The World/Settlements/Rykov Hold\|Rykov Hold]]|
 #### Visitors
 
 

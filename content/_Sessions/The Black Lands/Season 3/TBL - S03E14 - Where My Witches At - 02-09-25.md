@@ -2,7 +2,7 @@
 publish: true
 title: Where My Witches At?
 created: 2025-02-09
-modified: 2026-12-25T12:36:08.998Z
+modified: 2026-12-31T12:09:53.068Z
 ---
 
 
@@ -13,7 +13,7 @@ modified: 2026-12-25T12:36:08.998Z
 |File|Class|Race|Description|Player|
 |---|---|---|---|---|
 |[[_Players and PCs/PCs/Alcibiades of Myr\|Alcibiades of Myr]]|[[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|A changeling warlock on the hunt for [[The Lucky Sindicate\|The Lucky Sindicate]]|Jib|
-|[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|Graviturgy [[z_assets/CLI/classes/wizard\|Wizard]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
+|[[_Players and PCs/PCs/Bartholomeus Aroviste II\|Bartholomeus Aroviste II]]|Graviturgy [[wizard\|Wizard]] / [[rogue-soulknife-tce\|Soulknife]] [[rogue\|Rogue]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
 |[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|[[z_assets/CLI/classes/ranger-horizon-walker-xge\|Horizon Walker]] [[z_assets/CLI/classes/ranger\|Ranger]]|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|A ranger from the party of heroes that can travel through planes.|Pando|
 |[[_Players and PCs/PCs/Duriks\|Duriks]]|[[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/dwarf\|Dwarf]]|A dwarven craftsman that inspires others through song.|Gab|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
@@ -47,7 +47,7 @@ modified: 2026-12-25T12:36:08.998Z
 
 
 ## Summary
-[[Cassiopeia]] challenges the party to The Oldest Game, which they manage to win. [[Sister Frieda]] reveals herself to be [[Ursa]]'s lover, further complicating their negotiations with the [[Lodge of Weavers]]. The Lodge offers to lend [[The Party of Heroes]] their vote in exchange for The Heart of Faerun, but the party refuses, uncertain of what would happen to [[Helga Rykov]] if they surrendered her heart. [[Ursa]], unwilling to accept their refusal, declares that she will take it by force and engages the party in combat while the rest of the [[Lodge of Weavers]] stand by, observing. In an attempt to create a distraction,[[Remy LeBlanc]] tries to kill [[Sister Frieda]] but is instead killed himself. Meanwhile, [[Bartholomeus]] and [[Cad Cloudpaw]] investigate the site where the [[TBL - S03E02 - Shadows of the Stone - 09-01-24|Negelfar crashed into the Pinnacle]] and discover an iron rod, realizing it was used as a component for the Hold Person spell. They take this as evidence of [[The Party of Heroes]]' innocence but are ambushed by [[Mr Blue]]. Barely escaping into [[Crossed Mistletoe]], they manage to remove his mask before fleeing. Seeking to preserve the memory of the evidence, [[Bartholomeus]] visits a magic shop to store it and unexpectedly encounters [[Duriks]]. ^summary
+[[Cassiopeia]] challenges the party to The Oldest Game, which they manage to win. [[Sister Frieda]] reveals herself to be [[Ursa]]'s lover, further complicating their negotiations with the [[Lodge of Weavers]]. The Lodge offers to lend [[The Party of Heroes]] their vote in exchange for The Heart of Faerun, but the party refuses, uncertain of what would happen to [[Helga Rykov]] if they surrendered her heart. [[Ursa]], unwilling to accept their refusal, declares that she will take it by force and engages the party in combat while the rest of the [[Lodge of Weavers]] stand by, observing. In an attempt to create a distraction,[[Remy LeBlanc]] tries to kill [[Sister Frieda]] but is instead killed himself. Meanwhile, [[Bartholomeus Aroviste II]] and [[Cad Cloudpaw]] investigate the site where the [[TBL - S03E02 - Shadows of the Stone - 09-01-24|Negelfar crashed into the Pinnacle]] and discover an iron rod, realizing it was used as a component for the Hold Person spell. They take this as evidence of [[The Party of Heroes]]' innocence but are ambushed by [[Mr Blue]]. Barely escaping into [[Crossed Mistletoe]], they manage to remove his mask before fleeing. Seeking to preserve the memory of the evidence, [[Bartholomeus Aroviste II]] visits a magic shop to store it and unexpectedly encounters [[Duriks]]. ^summary
 
 ## Outline
 - [[Cassiopeia]] challenges the party to The Oldest Game, which they win
@@ -57,10 +57,10 @@ modified: 2026-12-25T12:36:08.998Z
 - [[Ursa]] demands that if they do not give it, she will take it by force and engages the party in combat
 - The rest of the [[Lodge of Weavers]] stand back and watch
 - In an attempt to distract [[Ursa]], [[Remy LeBlanc]] tries to kill [[Sister Frieda]], resulting in his death
-- Meanwhile, [[Bartholomeus]] and [[Cad Cloudpaw]] investigate the scene where [[TBL - S03E02 - Shadows of the Stone - 09-01-24|the Negelfar crashed into the Pinnacle]] and discover an iron rod and learn that it was used as a component of the Hold Person spell
+- Meanwhile, [[Bartholomeus Aroviste II]] and [[Cad Cloudpaw]] investigate the scene where [[TBL - S03E02 - Shadows of the Stone - 09-01-24|the Negelfar crashed into the Pinnacle]] and discover an iron rod and learn that it was used as a component of the Hold Person spell
 - They take this evidence as proof of [[The Party of Heroes]]'s innocence but are attacked by [[Mr Blue]]
 - They manage to remove his mask as they escape into [[Crossed Mistletoe]]
-- [[Bartholomeus]] finds a magic shop to store the memory of the evidence in and runs into [[Duriks]]
+- [[Bartholomeus Aroviste II]] finds a magic shop to store the memory of the evidence in and runs into [[Duriks]]
 
 ## Key Events
 - Description of any important information that the party learned.

@@ -2,7 +2,7 @@
 publish: true
 title: En Garde!
 created: 2025-04-27
-modified: 2026-12-25T12:36:08.137Z
+modified: 2026-12-31T12:09:53.144Z
 ---
 
 
@@ -16,7 +16,7 @@ modified: 2026-12-25T12:36:08.137Z
 |File|Class|Race|Description|Player|
 |---|---|---|---|---|
 |[[_Players and PCs/PCs/Alcibiades of Myr\|Alcibiades of Myr]]|[[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|A changeling warlock on the hunt for [[The Lucky Sindicate\|The Lucky Sindicate]]|Jib|
-|[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|Graviturgy [[z_assets/CLI/classes/wizard\|Wizard]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
+|[[_Players and PCs/PCs/Bartholomeus Aroviste II\|Bartholomeus Aroviste II]]|Graviturgy [[wizard\|Wizard]] / [[rogue-soulknife-tce\|Soulknife]] [[rogue\|Rogue]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
 |[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|[[z_assets/CLI/classes/ranger-horizon-walker-xge\|Horizon Walker]] [[z_assets/CLI/classes/ranger\|Ranger]]|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|A ranger from the party of heroes that can travel through planes.|Pando|
 |[[_Players and PCs/PCs/Duriks\|Duriks]]|[[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/dwarf\|Dwarf]]|A dwarven craftsman that inspires others through song.|Gab|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|

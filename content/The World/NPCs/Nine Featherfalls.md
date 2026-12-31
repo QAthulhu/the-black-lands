@@ -2,12 +2,12 @@
 publish: true
 description: The local cleric of [[Port 7]] and tavern owner of [[The Solemn Sphere]]
 created: 2026-11-24T16:45:56.738Z
-modified: 2026-12-25T13:05:46.794Z
+modified: 2026-12-31T11:48:03.228Z
 ---
 
 > [!infobox]
 > # Nine Featherfalls
-> ![[z_assets/images/Nine Featherfalls/Nine-20240827041220752.webp]]
+> ![[z_assets/images/Nine Featherfalls/Nine-20240827041220752.webp|cover hsmall]]
 > ###### Basic Information
 > Type | Stat |
 > ---|---|

@@ -10,10 +10,10 @@ modified: 2026-12-25T13:05:45.086Z
 A mysterious order dedicated to preventing travelers and entities from other dimensions from entering the physical plane.
 
 # Members
-| Name                                                   | Description                                                                     |
-| ------------------------------------------------------ | ------------------------------------------------------------------------------- |
-| [[_Players and PCs/PCs/Bartholomeus.md\|Bartholomeus]] | A strange foreign wizard in thick robes that can control the forces of gravity. |
-| [[The World/NPCs/Bedlam Kain.md\|Bedlam Kain]]         | Member of [[The Grey Vicars]] specializing in information gathering.            |
+| Name                                                                           | Description                                                                     |
+| ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------- |
+| [[_Players and PCs/PCs/Bartholomeus Aroviste II.md\|Bartholomeus Aroviste II]] | A strange foreign wizard in thick robes that can control the forces of gravity. |
+| [[The World/NPCs/Bedlam Kain.md\|Bedlam Kain]]                                 | Member of [[The Grey Vicars]] specializing in information gathering.            |
 
 # Locations
 | Name                                                      | Description                                                          |

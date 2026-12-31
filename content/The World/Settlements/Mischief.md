@@ -56,8 +56,8 @@ Basic overview
 |Name|Description|Occupation|Home|Current Location|
 |---|---|---|---|---|
 |[[The World/NPCs/Ajax\|Ajax]]|Ruler of [[Diamond City\|Diamond City]] and manager of the [[Diamond Tower\|Diamond Tower]] casino.|Mayor|[[The World/Settlements/Diamond City\|Diamond City]]|[[The World/Settlements/Diamond City\|Diamond City]]|
-|[[The World/NPCs/Auron tiefling\|Auron tiefling]]|Host of [[The Devil's in the Details\|The Devil's in the Details]].|Talk Show Host|[[The World/Settlements/Mischief\|Mischief]]|[[The World/Settlements/Mischief\|Mischief]]|
 |[[The World/NPCs/Axel Rockson\|Axel Rockson]]|The Rusy Hag of [[Kaynamen's Drop\|Kaynamen's Drop]]|Artificer|[[The World/Settlements/Kaynamen's Drop\|Kaynamen's Drop]]|[[The World/Settlements/Kaynamen's Drop\|Kaynamen's Drop]]|
+|[[The World/NPCs/Auron tiefling\|Auron tiefling]]|Host of [[The Devil's in the Details\|The Devil's in the Details]].|Talk Show Host|[[The World/Settlements/Mischief\|Mischief]]|[[The World/Settlements/Mischief\|Mischief]]|
 |[[The World/NPCs/Laredo\|Laredo]]|A member of [[The Lucky Syndicate\|The Lucky Syndicate]].|Mercenary|[[The World/Settlements/Mischief\|Mischief]]|[[The World/Settlements/Mischief\|Mischief]]|
 |[[The World/NPCs/Rowlatt\|Rowlatt]]|A quick and nimble member of the [[House of Hearts\|House of Hearts]].|Jack of the [[House of Hearts\|House of Hearts]]|[[The World/Settlements/Mischief\|Mischief]]|[[The World/Settlements/Mischief\|Mischief]]|
 |[[The World/NPCs/Sojiro\|Sojiro]]|A member of [[The Lucky Syndicate\|The Lucky Syndicate]] with a personal code.|Mercenary|[[The World/Settlements/Mischief\|Mischief]]|[[The World/Settlements/Mischief\|Mischief]]|

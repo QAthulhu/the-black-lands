@@ -4,12 +4,12 @@ aliases:
   - Giz
 description: A gnome artificer that is more than meets the eye.
 created: 2026-11-24T16:47:06.681Z
-modified: 2026-12-25T13:05:46.705Z
+modified: 2026-12-31T11:48:03.208Z
 ---
 
 > [!infobox]
 > # Gizmo Rockstein
-> ![[z_assets/images/Gizmo Rockstein/IMG-Gizmo Rockstein-20260628223205748.webp]]
+> ![[z_assets/images/Gizmo Rockstein/IMG-Gizmo Rockstein-20260628223205748.webp|cover hsmall]]
 > ###### Basic Information
 > Type | Stat |
 > ---|---|

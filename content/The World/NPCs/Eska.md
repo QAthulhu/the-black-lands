@@ -2,7 +2,7 @@
 publish: true
 description: Representative of [[The Beggar King]] and sister of [[Eskel]]
 created: 2026-03-04T19:52:49.706Z
-modified: 2026-12-25T13:10:50.512Z
+modified: 2026-12-31T12:09:52.904Z
 ---
 
 
@@ -31,7 +31,7 @@ A brief description
 	- Attended the summit at [[The Pinnacle]]
 	- Stormed out with half of [[The Beggar King]] members in attendance when [[Alcibiades of Myr]] said they seek to repair what has been broken
 - [[TBL - S03E10 - Secrets of The Shades - 12-01-24]]
-	- Encountered [[Alcibiades of Myr]], [[Bartholomeus]], and [[Igvar]] in the [[Lower Shades]]
+	- Encountered [[Alcibiades of Myr]], [[Bartholomeus Aroviste II]], and [[Igvar]] in the [[Lower Shades]]
 - [[TBL - S03E19 - The Vote - 03-23-25]]
 	- Represents [[The Beggar King]] at [[The Pinnacle]]
 

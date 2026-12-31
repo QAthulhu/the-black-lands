@@ -1,8 +1,8 @@
 ---
 publish: true
-description: The former [[Mr Blue]], now an imp bound by servitude to [[Bartholomeus]].
+description: The former [[Mr Blue]], now an imp bound by servitude to [[Bartholomeus Aroviste II|Bartholomeus]].
 created: 2025-02-18T17:13:12.107Z
-modified: 2026-12-25T13:10:50.636Z
+modified: 2026-12-31T12:10:40.755Z
 ---
 
 

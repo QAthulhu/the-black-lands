@@ -2,7 +2,7 @@
 publish: true
 title: Who is the Monster and Who is the Man?
 created: 2024-12-08
-modified: 2026-12-25T12:36:08.874Z
+modified: 2026-12-31T12:09:53.036Z
 ---
 
 
@@ -13,7 +13,7 @@ modified: 2026-12-25T12:36:08.874Z
 |File|Class|Race|Description|Player|
 |---|---|---|---|---|
 |[[_Players and PCs/PCs/Alcibiades of Myr\|Alcibiades of Myr]]|[[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|A changeling warlock on the hunt for [[The Lucky Sindicate\|The Lucky Sindicate]]|Jib|
-|[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|Graviturgy [[z_assets/CLI/classes/wizard\|Wizard]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
+|[[_Players and PCs/PCs/Bartholomeus Aroviste II\|Bartholomeus Aroviste II]]|Graviturgy [[wizard\|Wizard]] / [[rogue-soulknife-tce\|Soulknife]] [[rogue\|Rogue]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
 |[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|[[z_assets/CLI/classes/ranger-horizon-walker-xge\|Horizon Walker]] [[z_assets/CLI/classes/ranger\|Ranger]]|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|A ranger from the party of heroes that can travel through planes.|Pando|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
 |[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|[[z_assets/CLI/classes/sorcerer-wild-magic\|Wild Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Thea|
@@ -51,16 +51,16 @@ modified: 2026-12-25T12:36:08.874Z
 
 
 ## Summary
-The clash between [[Eska]], [[Alcibiades of Myr]], [[Bartholomeus]], and [[Igvar]] is interrupted by [[Mr Blue]], after [[Alcibiades of Myr]] says that their fighting serves [[Hell 43]]'s agenda. Forced to flee into the twisting paths of [[The Shades Sewers]], [[Eska]] plans to lead them to the Trial of the Beggar King, a challenge she once failed. Meanwhile, [[Bartholomeus]] departs to investigate [[Hell 43]]'s role in [[Wermere]]'s death. Elsewhere, [[Legion]] shows [[Robo-Brocc]], [[Leda Swanec]], and [[Cad Cloudpaw]] the history of [[The Made]], detailing the pivotal moments leading to their uprising, including [[Eva]]’s deactivation and the emergence of their consensus-based society. At the same time, [[Gadget]] tells [[Helga Rykov]], [[John Faruz]], and [[Hana of the Hidden Valley]] his perspective, explaining the dire state of the [[Shard of the Eternal Ember]] and growing tensions between [[The Tinkers]] and [[The Made]]. Chaos erupts as the [[Main Forge]] is bombed and [[Ace's Foundry]] comes under attack by constructs, just as airships bombard [[The Hive]] resulting in the destruction of thousands of constructs. As [[The Void]] tempts [[The Made]] with an offer to reproduce in exchange for their autonomy, [[Robo-Brocc]] presents a counter-offer by teaching them how he was made. [[Legion]] says that he must assimilate with [[The Made]] for them to truly be able to create more constructs like him. After being ejected from the virtual world by [[Robo-Brocc]], [[Leda Swanec]] and [[Cad Cloudpaw]] reunites with the others in the [[Main Forge]], aiding in the defense of the [[Shard of the Eternal Ember]]. [[Legion]] tests [[Robo-Brocc]]'s resolve by summoning the body of [[Seven Solemn Sun Fells The Mountain]] in a manifestation of [[The Void]]'s power. ^summary
+The clash between [[Eska]], [[Alcibiades of Myr]], [[Bartholomeus Aroviste II]], and [[Igvar]] is interrupted by [[Mr Blue]], after [[Alcibiades of Myr]] says that their fighting serves [[Hell 43]]'s agenda. Forced to flee into the twisting paths of [[The Shades Sewers]], [[Eska]] plans to lead them to the Trial of the Beggar King, a challenge she once failed. Meanwhile, [[Bartholomeus Aroviste II]] departs to investigate [[Hell 43]]'s role in [[Wermere]]'s death. Elsewhere, [[Legion]] shows [[Robo-Brocc]], [[Leda Swanec]], and [[Cad Cloudpaw]] the history of [[The Made]], detailing the pivotal moments leading to their uprising, including [[Eva]]’s deactivation and the emergence of their consensus-based society. At the same time, [[Gadget]] tells [[Helga Rykov]], [[John Faruz]], and [[Hana of the Hidden Valley]] his perspective, explaining the dire state of the [[Shard of the Eternal Ember]] and growing tensions between [[The Tinkers]] and [[The Made]]. Chaos erupts as the [[Main Forge]] is bombed and [[Ace's Foundry]] comes under attack by constructs, just as airships bombard [[The Hive]] resulting in the destruction of thousands of constructs. As [[The Void]] tempts [[The Made]] with an offer to reproduce in exchange for their autonomy, [[Robo-Brocc]] presents a counter-offer by teaching them how he was made. [[Legion]] says that he must assimilate with [[The Made]] for them to truly be able to create more constructs like him. After being ejected from the virtual world by [[Robo-Brocc]], [[Leda Swanec]] and [[Cad Cloudpaw]] reunites with the others in the [[Main Forge]], aiding in the defense of the [[Shard of the Eternal Ember]]. [[Legion]] tests [[Robo-Brocc]]'s resolve by summoning the body of [[Seven Solemn Sun Fells The Mountain]] in a manifestation of [[The Void]]'s power. ^summary
 
 ## Outline
-- [[Eska]] faces off against [[Alcibiades of Myr]], [[Bartholomeus]], and [[Igvar]]
+- [[Eska]] faces off against [[Alcibiades of Myr]], [[Bartholomeus Aroviste II]], and [[Igvar]]
 - Their fight is stopped by [[Mr Blue]] after [[Alcibiades of Myr]] that the fighting is what [[Hell 43]] wants
 - They run away into [[The Shades Sewers]] as he pursues them
 - [[Alcibiades of Myr]] claims that [[Hell 43]] were responsible for [[Wermere]]'s death
 - [[Eska]] says they must take a detour towards the Trial of the Beggar King, which she failed once before
 - They must navigate the changing tunnels to find The Rat King, which is the first part of the trial
-- [[Bartholomeus]] departs for a while to investigate further on [[Hell 43]]'s involvement with [[Wermere]]'s death
+- [[Bartholomeus Aroviste II]] departs for a while to investigate further on [[Hell 43]]'s involvement with [[Wermere]]'s death
 - [[Legion]] continues to show [[Robo-Brocc]], [[Leda Swanec]], and [[Cad Cloudpaw]] their history
 	- 110 years ago, [[Eva]] is restrained by [[The Tinkers]] and deactivated after refusing to follow orders
 	- 5 days later, a child tries to protect a unit and a gnome trips and shoots the unit with a crossbow
@@ -86,8 +86,8 @@ The clash between [[Eska]], [[Alcibiades of Myr]], [[Bartholomeus]], and [[Igvar
 - [[Legion]] in the virtual world summons a manifestation of the body of [[Seven Solemn Sun Fells The Mountain]] as he was possessed by [[The Void]] to test [[Robo-Brocc]]'s mettle
 
 ## Key Events
-- [[Mr Blue]] tried to attack [[Eska]], [[Alcibiades of Myr]], [[Bartholomeus]], and [[Igvar]]
-- [[Bartholomeus]] left to gather evidence
+- [[Mr Blue]] tried to attack [[Eska]], [[Alcibiades of Myr]], [[Bartholomeus Aroviste II]], and [[Igvar]]
+- [[Bartholomeus Aroviste II]] left to gather evidence
 - [[Alcibiades of Myr]] and [[Igvar]] will take part in the Trial of the Beggar King
 - The [[Eternal Ember]] is a meteorite
 - The history of [[The Made]] was revealed

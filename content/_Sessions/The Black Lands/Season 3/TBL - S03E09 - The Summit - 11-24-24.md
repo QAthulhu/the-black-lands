@@ -2,7 +2,7 @@
 publish: true
 title: The Summit
 created: 2024-11-24
-modified: 2026-12-25T12:36:08.560Z
+modified: 2026-12-31T12:09:52.975Z
 ---
 
 
@@ -13,7 +13,7 @@ modified: 2026-12-25T12:36:08.560Z
 |File|Class|Race|Description|Player|
 |---|---|---|---|---|
 |[[_Players and PCs/PCs/Alcibiades of Myr\|Alcibiades of Myr]]|[[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|A changeling warlock on the hunt for [[The Lucky Sindicate\|The Lucky Sindicate]]|Jib|
-|[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|Graviturgy [[z_assets/CLI/classes/wizard\|Wizard]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
+|[[_Players and PCs/PCs/Bartholomeus Aroviste II\|Bartholomeus Aroviste II]]|Graviturgy [[wizard\|Wizard]] / [[rogue-soulknife-tce\|Soulknife]] [[rogue\|Rogue]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
 |[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|[[z_assets/CLI/classes/ranger-horizon-walker-xge\|Horizon Walker]] [[z_assets/CLI/classes/ranger\|Ranger]]|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|A ranger from the party of heroes that can travel through planes.|Pando|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
 |[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|[[z_assets/CLI/classes/sorcerer-wild-magic\|Wild Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Thea|
@@ -63,12 +63,12 @@ modified: 2026-12-25T12:36:08.560Z
 
 
 ## Summary
-The [[The Party of Heroes]] awakens from a vision of [[Lethander]] and prepares to travel to [[The Shades]] to dissuade the [[Council Dusk]] from allying with [[The Void]]. At [[Bartholomeus]]' tower, they meet [[Bedlam Kain]] of [[The Grey Vicars]], who questions their motives. Traveling by carriage with [[Sister Frieda]], the party receives brooches bearing [[Lethander]]’s symbol, signifying them as envoys of [[Port 8]] and granting them telepathic communication. [[Sister Frieda]] informs them of [[The Beggar King]]’s death during their escape from [[Hell]]. Crossing the river town of [[Bridgertown]], they arrive in [[The Shades]] and visit [[Barton's]] tailor shop to prepare matching outfits. At a summit in [[The Pinnacle]], the party faces heated debates among the [[Council Dusk]] factions. Accusations fly: [[The Made]] blame [[The Tinkers]] for inciting violence, [[The Tinkers]] accuse [[The Made]] of border violations, and others discuss [[The Beggar King]]'s leadership vacuum, readiness for war against [[Port 8]], and growing ties to [[The Void]]. Acting as spokesperson, [[Alcibiades of Myr]] calls for peace and repair, but [[Eska]] and half of [[The Beggar King]]'s representatives leave in protest. Afterward, a construct from [[The Made]] discreetly hands the party a cryptic note urging faith. Escorted by [[Sister Frieda]] to lodgings in [[Ace's Foundry]], the party confronts beggars who steal [[Igvar]]’s boot hat, sparking tension with [[The Medicant Knights]]. [[Eskel]] intervenes, easing hostilities and leading the party to safe lodgings in [[Crossed Mistletoe]]. ^summary
+The [[The Party of Heroes]] awakens from a vision of [[Lethander]] and prepares to travel to [[The Shades]] to dissuade the [[Council Dusk]] from allying with [[The Void]]. At [[Bartholomeus Aroviste II]]' tower, they meet [[Bedlam Kain]] of [[The Grey Vicars]], who questions their motives. Traveling by carriage with [[Sister Frieda]], the party receives brooches bearing [[Lethander]]’s symbol, signifying them as envoys of [[Port 8]] and granting them telepathic communication. [[Sister Frieda]] informs them of [[The Beggar King]]’s death during their escape from [[Hell]]. Crossing the river town of [[Bridgertown]], they arrive in [[The Shades]] and visit [[Barton's]] tailor shop to prepare matching outfits. At a summit in [[The Pinnacle]], the party faces heated debates among the [[Council Dusk]] factions. Accusations fly: [[The Made]] blame [[The Tinkers]] for inciting violence, [[The Tinkers]] accuse [[The Made]] of border violations, and others discuss [[The Beggar King]]'s leadership vacuum, readiness for war against [[Port 8]], and growing ties to [[The Void]]. Acting as spokesperson, [[Alcibiades of Myr]] calls for peace and repair, but [[Eska]] and half of [[The Beggar King]]'s representatives leave in protest. Afterward, a construct from [[The Made]] discreetly hands the party a cryptic note urging faith. Escorted by [[Sister Frieda]] to lodgings in [[Ace's Foundry]], the party confronts beggars who steal [[Igvar]]’s boot hat, sparking tension with [[The Medicant Knights]]. [[Eskel]] intervenes, easing hostilities and leading the party to safe lodgings in [[Crossed Mistletoe]]. ^summary
 
 ## Outline
 - [[The Party of Heroes]] awake from their vision of [[Lethander]]
 - They prepare to travel to [[The Shades]] to convince the [[Council Dusk]] to not ally with [[The Void]]
-- They go to [[Bartholomeus]]' tower and meet [[Bedlam Kain]] of [[The Grey Vicars]] who questions them on their motivations
+- They go to [[Bartholomeus Aroviste II]]' tower and meet [[Bedlam Kain]] of [[The Grey Vicars]] who questions them on their motivations
 - They set out to [[The Shades]] by carriage, accompanied by [[Sister Frieda]]
 - They are given a special broach bearing the symbol of [[Lethander]] that signifies them as envoys of [[Port 8]] and allows them to communicate with each other telepathically
 - [[Sister Frieda]] informs the party that [[The Beggar King]] was killed [[TBL - S03E02 - Shadows of the Stone - 09-01-24|when their airship crashed into The Pinnacle tower]] during their escape from [[Hell]]

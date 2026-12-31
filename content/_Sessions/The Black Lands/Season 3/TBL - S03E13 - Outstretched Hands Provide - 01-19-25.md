@@ -2,7 +2,7 @@
 publish: true
 title: Outstretched Hands Provide
 created: 2025-01-19
-modified: 2026-12-25T12:36:08.529Z
+modified: 2026-12-31T12:09:53.060Z
 ---
 
 
@@ -13,7 +13,7 @@ modified: 2026-12-25T12:36:08.529Z
 |File|Class|Race|Description|Player|
 |---|---|---|---|---|
 |[[_Players and PCs/PCs/Alcibiades of Myr\|Alcibiades of Myr]]|[[z_assets/CLI/classes/warlock\|Warlock]]|[[z_assets/CLI/races/changeling-mpmm\|Changeling]]|A changeling warlock on the hunt for [[The Lucky Sindicate\|The Lucky Sindicate]]|Jib|
-|[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|Graviturgy [[z_assets/CLI/classes/wizard\|Wizard]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
+|[[_Players and PCs/PCs/Bartholomeus Aroviste II\|Bartholomeus Aroviste II]]|Graviturgy [[wizard\|Wizard]] / [[rogue-soulknife-tce\|Soulknife]] [[rogue\|Rogue]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
 |[[_Players and PCs/PCs/Helga Rykov\|Helga Rykov]]|[[z_assets/CLI/classes/sorcerer-wild-magic\|Wild Magic]] [[z_assets/CLI/classes/sorcerer\|Sorcerer]]|[[z_assets/CLI/races/centaur-mpmm\|Centaur]]|Centaur Sorcerer whose courage and strength is only beaten by her heart.|Thea|
 |[[_Players and PCs/PCs/Igvar\|Igvar]]|[[z_assets/CLI/classes/fighter-rune-knight-tce\|Rune Knight]] [[z_assets/CLI/classes/fighter\|Fighter]]|[[z_assets/CLI/races/goblin-mpmm\|Goblin]]|Short goblin Rune Knight|Toplis|
@@ -53,7 +53,7 @@ modified: 2026-12-25T12:36:08.529Z
 ## Summary
 [[Alcibiades of Myr]] has a vision of himself in his old village with [[Al's Mother]] when an army of black knights led by a man with white hair arrives, rounding up the townspeople into the town hall. They attempt to burn [[Al's Mother]] at the pyre, but [[Alcibiades of Myr]] saves her and tries to rescue the others. As he fights, he sees [[The Raven Queen]], who tells him that she abandoned him many times to lead him to where he needs to be. [[The Rat King]] offers [[Alcibiades of Myr]] the chance to live in his visions forever or return to the real world—he rejects the offer. Emerging from beneath the [[Ancient Mistletoe]] in the [[Crossed Mistletoe]], [[Alcibiades of Myr]] finds two seared coin scars on his palms.
 Meanwhile, [[Igvar]] and [[Mikkelangrimo]] continue deeper into the mountain caves until they reach a massive cavern where a large green crystal is being mined by goblin slaves. [[Mikkelangrimo]] warns that if the goblins continue, the entire mountain will collapse. [[Igvar]] fights the orc slave masters, inspiring the goblins to revolt. [[The Rat King]] then asks [[Igvar]] what he thinks of rats, to which he responds that rats, like goblins and himself, are dirty and unwanted—but unlike goblins, they have a sense of community. [[Igvar]] emerges from beneath the [[Ancient Mistletoe]] in the [[Crossed Mistletoe]] with two holes in his palms, crowned the new leader of [[The Beggar King]]. He gains the ability to control rats but can no longer hold money or any wealth.
-At the same time, [[Helga Rykov]], [[John Faruz]], [[Hana of the Hidden Valley]], and [[Leda Swanec]] contact the rest of the party to meet them at a hotel in [[Ace's Foundry]] as they prepare for a dinner at [[The Pinnacle]] after being invited by the [[Lodge of Weavers]]. [[Gadget]] reveals that the [[Takers Guild]] has [[Fabio]], while [[Bartholomeus]] returns from his investigations with no findings. [[Igvar]] arrives, eager to tell [[The Party of Heroes]] and [[Robo-Brocc]] about his new position as [[The Beggar King]], but is devastated upon learning of his sacrifice. The next day, [[The Party of Heroes]] heads to [[The Pinnacle]] to meet with the [[Lodge of Weavers]], where at the banquet, they see [[Sister Frieda]] with [[Ursa]]. ^summary
+At the same time, [[Helga Rykov]], [[John Faruz]], [[Hana of the Hidden Valley]], and [[Leda Swanec]] contact the rest of the party to meet them at a hotel in [[Ace's Foundry]] as they prepare for a dinner at [[The Pinnacle]] after being invited by the [[Lodge of Weavers]]. [[Gadget]] reveals that the [[Takers Guild]] has [[Fabio]], while [[Bartholomeus Aroviste II]] returns from his investigations with no findings. [[Igvar]] arrives, eager to tell [[The Party of Heroes]] and [[Robo-Brocc]] about his new position as [[The Beggar King]], but is devastated upon learning of his sacrifice. The next day, [[The Party of Heroes]] heads to [[The Pinnacle]] to meet with the [[Lodge of Weavers]], where at the banquet, they see [[Sister Frieda]] with [[Ursa]]. ^summary
 
 ## Outline
 - [[Alcibiades of Myr]] has a vision of himself in his old village and [[Al's Mother]]
@@ -69,7 +69,7 @@ At the same time, [[Helga Rykov]], [[John Faruz]], [[Hana of the Hidden Valley]]
 - [[Igvar]] emerges from beneath the [[Ancient Mistletoe]] in the [[Crossed Mistletoe]] and has two holes on his palms and is crowned the new leader of [[The Beggar King]]. He can now control rats wherever he goes but can no longer hold money or any wealth
 - [[Helga Rykov]], [[John Faruz]], [[Hana of the Hidden Valley]] and [[Leda Swanec]] contact the rest of the party to meet them at a hotel in [[Ace's Foundry]] as they prepare for a dinner at [[The Pinnacle]] after being invited by the [[Lodge of Weavers]].
 - [[Gadget]] mentions that the [[Takers Guild]] have [[Fabio]]
-- [[Bartholomeus]] returns from his investigations with no findings
+- [[Bartholomeus Aroviste II]] returns from his investigations with no findings
 - [[Igvar]] arrives eager to tell [[The Party of Heroes]] and [[Robo-Brocc]] about his position as [[The Beggar King]] but is distraught after learning of his sacrifice
 - The next day [[The Party of Heroes]] go to [[The Pinnacle]] to meet with the [[Lodge of Weavers]]
 - At the banquet, the party sees [[Sister Frieda]] with [[Ursa]]

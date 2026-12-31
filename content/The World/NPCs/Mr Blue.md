@@ -2,7 +2,7 @@
 publish: true
 description: A large devil in a black jacket and blue tengu mask
 created: 2026-02-03T14:19:51.065Z
-modified: 2026-12-25T13:10:50.680Z
+modified: 2026-12-31T12:09:52.907Z
 ---
 
 
@@ -30,7 +30,7 @@ A brief description
 - [[TBL - S03E09 - The Summit - 11-24-24]]
 	- Told the summit that [[The Prisoner]] was in active talks with [[The Void]]
 - [[TBL - S03E11 - Who is the Monster and Who is the Man - 12-08-24]]
-	- Broke up the fight between [[Eska]] and [[Alcibiades of Myr]], [[Bartholomeus]], and [[Igvar]]
+	- Broke up the fight between [[Eska]] and [[Alcibiades of Myr]], [[Bartholomeus Aroviste II]], and [[Igvar]]
 	- Chased them out of the [[Lower Shades]] and into [[The Shades Sewers]]
 
 # Factions

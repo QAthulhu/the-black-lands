@@ -17,13 +17,13 @@ Hell 43 operates from the shadows, running the city’s black market and engagin
     - **[[Lodge of Weavers]]:** Complex; rumors suggest some members of the Lodge engage in forbidden trades with Hell 43.
 
 # Members
-| Name                                                                                 | Description                                                                |
-| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
-| [[The World/NPCs/Dorian Velmont (impostor).md\|Dorian Velmont (impostor)]]           | Impostor working with [[Hell 43]] to take over the [[Enchanted Kingdom]].  |
-| [[The World/NPCs/Lazarus.md\|Lazarus]]                                               | The former [[Mr Blue]], now an imp bound by servitude to [[Bartholomeus]]. |
-| [[The World/NPCs/Mr Blue.md\|Mr Blue]]                                               | A large devil in a black jacket and blue tengu mask                        |
-| [[The World/NPCs/The Prisoner.md\|The Prisoner]]                                     | A devil trapped in the [[Lower Shades]]                                    |
-| [[The World/NPCs/Elyndra Velmont (Doppelganger).md\|Elyndra Velmont (Doppelganger)]] | A doppelganger impersonating the queen of the [[Enchanted Kingdom]].       |
+| Name                                                                                 | Description                                                                                          |
+| ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- |
+| [[The World/NPCs/Dorian Velmont (impostor).md\|Dorian Velmont (impostor)]]           | Impostor working with [[Hell 43]] to take over the [[Enchanted Kingdom]].                            |
+| [[The World/NPCs/Lazarus.md\|Lazarus]]                                               | The former [[Mr Blue]], now an imp bound by servitude to [[Bartholomeus Aroviste II\|Bartholomeus]]. |
+| [[The World/NPCs/Mr Blue.md\|Mr Blue]]                                               | A large devil in a black jacket and blue tengu mask                                                  |
+| [[The World/NPCs/The Prisoner.md\|The Prisoner]]                                     | A devil trapped in the [[Lower Shades]]                                                              |
+| [[The World/NPCs/Elyndra Velmont (Doppelganger).md\|Elyndra Velmont (Doppelganger)]] | A doppelganger impersonating the queen of the [[Enchanted Kingdom]].                                 |
 
 
 # Locations

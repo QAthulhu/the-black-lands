@@ -2,7 +2,7 @@
 publish: true
 title: We Meet Again
 created: 2025-04-20
-modified: 2026-12-25T12:36:08.285Z
+modified: 2026-12-31T12:09:53.135Z
 ---
 
 
@@ -12,7 +12,7 @@ modified: 2026-12-25T12:36:08.285Z
 ## Player Characters
 |File|Class|Race|Description|Player|
 |---|---|---|---|---|
-|[[_Players and PCs/PCs/Bartholomeus\|Bartholomeus]]|Graviturgy [[z_assets/CLI/classes/wizard\|Wizard]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
+|[[_Players and PCs/PCs/Bartholomeus Aroviste II\|Bartholomeus Aroviste II]]|Graviturgy [[wizard\|Wizard]] / [[rogue-soulknife-tce\|Soulknife]] [[rogue\|Rogue]]|Unknown|A strange foreign wizard in thick robes that can control the forces of gravity.|Igi|
 |[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|[[z_assets/CLI/classes/ranger-horizon-walker-xge\|Horizon Walker]] [[z_assets/CLI/classes/ranger\|Ranger]]|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|A ranger from the party of heroes that can travel through planes.|Pando|
 |[[_Players and PCs/PCs/Duriks\|Duriks]]|[[z_assets/CLI/classes/bard\|Bard]]|[[z_assets/CLI/races/dwarf\|Dwarf]]|A dwarven craftsman that inspires others through song.|Gab|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|[[z_assets/CLI/classes/druid-circle-of-the-moon\|Circle of the Moon]] [[z_assets/CLI/classes/druid\|Druid]]|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Half-Elf druid on a search to find her destiny.|Mia|
@@ -53,7 +53,7 @@ modified: 2026-12-25T12:36:08.285Z
 
 
 ## Summary
-[[Leda Swanec]] dreams of [[Luvie|Luvie]], who finally confesses her love before being stabbed in the heart at the gates of [[Hell]]. In the aftermath of [[TBL - S03E20 - Light and Shadows - 03-30-25|the battle]], [[Bridgertown]] lies in ruins, with refugee camps and triage centers established to care for the wounded. [[Sister Maria]] and [[Sister Adelhyde]] tend to [[The Party of Heroes]], while [[Duriks]] successfully seduces [[Cassiopeia]]. A mysterious [[Ashaatar the Scattered|lizardfolk]] in a green cloak is spotted near the camp. [[Hana of the Hidden Valley]] encounters [[Gasket]] assisting with reconstruction efforts, and [[Leda Swanec]] contacts her sister [[Swanec middle child]] via Sending, learning she has become an adventurer. [[Cad Cloudpaw]] briefly phases into the ethereal plane, where he sees the [[Solfrid|a strange girl in the ethereal plane]] observing the camp. [[Bedlam Kain]] confronts [[Bartholomeus]] for becoming entangled in this conflict, reminding him of larger priorities. Though [[Bartholomeus]] is ready to leave and continue his work, he offers [[Cad Cloudpaw]] a place in [[The Grey Vicars]]. [[Cad Cloudpaw]], now the last of the [[Planar Vanguards]] aside from [[Baelor]], declines but appreciates the gesture. [[Bartholomeus]] gives him his first mask and asks that he inform the others of his departure. Meanwhile, [[Igvar]] visits [[The Beggar King]] and receives a green cloak from [[Eska]]. [[Mother Ludmilla]] summons [[Leda Swanec]], [[Remy LeBlanc]], [[Hana of the Hidden Valley]], and [[Helga Rykov]] to reveal the existence of the [[Primordial Crystals]], ancient relics once used to imprison [[The Void]]. One crystal, representing the sun, is held by the [[Daughters of Lethander]], another is lost to time, and the third, representing the moon, is located in [[Tenerife]]. Suddenly, [[The Void]], possessing the body of [[Seven Solemn Sun Fells The Mountain]], appears and kills [[Mother Ludmilla]], stealing the [[Primordial Crystals|Sun Crystal]]. [[The Party of Heroes]] prepare for battle as chaos erupts and civilians flee. [[Ashaatar the Scattered]] reveals himself and steals the Sun Crystal before escaping as Luvie arrives to hold back [[The Void]] while she opens a portal to [[Hell]], allowing [[The Party of Heroes]] to escape. They encounter [[Kinch na Shannach]] in [[Dis]], the 2nd layer of Hell and they seek shelter in [[John Faruz]]'s Galder's Tower. [[Leda Swanec]] and [[Helga Rykov]] lament their relationship problems but have faith that all will work out in the end. ^summary
+[[Leda Swanec]] dreams of [[Luvie|Luvie]], who finally confesses her love before being stabbed in the heart at the gates of [[Hell]]. In the aftermath of [[TBL - S03E20 - Light and Shadows - 03-30-25|the battle]], [[Bridgertown]] lies in ruins, with refugee camps and triage centers established to care for the wounded. [[Sister Maria]] and [[Sister Adelhyde]] tend to [[The Party of Heroes]], while [[Duriks]] successfully seduces [[Cassiopeia]]. A mysterious [[Ashaatar the Scattered|lizardfolk]] in a green cloak is spotted near the camp. [[Hana of the Hidden Valley]] encounters [[Gasket]] assisting with reconstruction efforts, and [[Leda Swanec]] contacts her sister [[Swanec middle child]] via Sending, learning she has become an adventurer. [[Cad Cloudpaw]] briefly phases into the ethereal plane, where he sees the [[Solfrid|a strange girl in the ethereal plane]] observing the camp. [[Bedlam Kain]] confronts [[Bartholomeus Aroviste II]] for becoming entangled in this conflict, reminding him of larger priorities. Though [[Bartholomeus Aroviste II]] is ready to leave and continue his work, he offers [[Cad Cloudpaw]] a place in [[The Grey Vicars]]. [[Cad Cloudpaw]], now the last of the [[Planar Vanguards]] aside from [[Baelor]], declines but appreciates the gesture. [[Bartholomeus Aroviste II]] gives him his first mask and asks that he inform the others of his departure. Meanwhile, [[Igvar]] visits [[The Beggar King]] and receives a green cloak from [[Eska]]. [[Mother Ludmilla]] summons [[Leda Swanec]], [[Remy LeBlanc]], [[Hana of the Hidden Valley]], and [[Helga Rykov]] to reveal the existence of the [[Primordial Crystals]], ancient relics once used to imprison [[The Void]]. One crystal, representing the sun, is held by the [[Daughters of Lethander]], another is lost to time, and the third, representing the moon, is located in [[Tenerife]]. Suddenly, [[The Void]], possessing the body of [[Seven Solemn Sun Fells The Mountain]], appears and kills [[Mother Ludmilla]], stealing the [[Primordial Crystals|Sun Crystal]]. [[The Party of Heroes]] prepare for battle as chaos erupts and civilians flee. [[Ashaatar the Scattered]] reveals himself and steals the Sun Crystal before escaping as Luvie arrives to hold back [[The Void]] while she opens a portal to [[Hell]], allowing [[The Party of Heroes]] to escape. They encounter [[Kinch na Shannach]] in [[Dis]], the 2nd layer of Hell and they seek shelter in [[John Faruz]]'s Galder's Tower. [[Leda Swanec]] and [[Helga Rykov]] lament their relationship problems but have faith that all will work out in the end. ^summary
 
 ## Outline
 - [[Leda Swanec]] has a dream about [[Luvie|Luvie]] where she finally tells [[Leda Swanec]] she loves her but as she looks in the distance, she sees the gates of [[Hell]] and is stabbed in the heart
@@ -64,9 +64,9 @@ modified: 2026-12-25T12:36:08.285Z
 - [[Hana of the Hidden Valley]] meets [[Gasket]] as he helps in the rebuilding effort
 - [[Leda Swanec]] sends a Sending to her sister [[Swanec middle child]] and learns that she is now an adventurer
 - Meanwhile, [[Cad Cloudpaw]] briefly flickers into the ethereal plane and sees [[Solfrid|a strange girl in the ethereal plane]] looking around the camp
-- [[Bedlam Kain]] meets with [[Bartholomeus]] and scolds him for getting involved in this fight since there are better and more important things to do
-- [[Bartholomeus]] is set to leave and continue his work, but asks [[Cad Cloudpaw]] if he would like to join [[The Grey Vicars]]
-- [[Cad Cloudpaw]] is the last member of [[Planar Vanguards]] other than [[Baelor]] and he seeks to rebuild it, though he thanks [[Bartholomeus]] for the offer
+- [[Bedlam Kain]] meets with [[Bartholomeus Aroviste II]] and scolds him for getting involved in this fight since there are better and more important things to do
+- [[Bartholomeus Aroviste II]] is set to leave and continue his work, but asks [[Cad Cloudpaw]] if he would like to join [[The Grey Vicars]]
+- [[Cad Cloudpaw]] is the last member of [[Planar Vanguards]] other than [[Baelor]] and he seeks to rebuild it, though he thanks [[Bartholomeus Aroviste II]] for the offer
 - Before leaving, he gives [[Cad Cloudpaw]] his first mask and asks for him to tell the others that he left
 - [[Igvar]] visits the [[The Beggar King]] and [[Eska]] gives him a green cloak
 - [[Mother Ludmilla]] asks to speak to [[Leda Swanec]], [[Remy LeBlanc]], [[Hana of the Hidden Valley]], and [[Helga Rykov]]
@@ -86,7 +86,7 @@ modified: 2026-12-25T12:36:08.285Z
 - [[Leda Swanec]] and [[Helga Rykov]] discuss their similar situations with their lovers and have faith that all will lead to a happy ending
 
 ## Key Events
-- [[Bartholomeus]] leaves the party for now
+- [[Bartholomeus Aroviste II]] leaves the party for now
 - The [[Primordial Crystals]] were used to seal [[The Void]]
 - [[Mother Ludmilla]] has been killed by [[The Void]]
 - [[Ashaatar the Scattered]] has the [[Primordial Crystals|Sun Crystal]]

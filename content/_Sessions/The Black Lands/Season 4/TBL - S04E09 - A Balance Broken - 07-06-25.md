@@ -2,7 +2,7 @@
 publish: true
 title: A Balance Broken
 created: 2025-07-06
-modified: 2026-12-25T12:36:08.470Z
+modified: 2026-12-31T12:09:53.152Z
 ---
 
 
@@ -55,7 +55,7 @@ Brief session summary. ^summary
 - The party agrees and he gives them special medallions that will prevent [[Kagutsuchi]] from learning of their presence when they enter [[The Sunken Valley]]
 - They leave and explore the rest of [[Droskyn]] 
 - Among [[Dong Yue]]'s things, the party sees a scouter. He says it belonged to the only mortal to wound him and escape, [[Brocc|a short, stout man with purple eyes]]
-- As they explore [[Droskyn]], the party visits [[Bartholomeus]]' house to find his caretaker [[Jebediah]]. Remy uses [[modify-memory|Modify Memory]] to make him believe they are best friends and invites him to join them aboard [[The Gizmo]] as the new caretaker
+- As they explore [[Droskyn]], the party visits [[Bartholomeus Aroviste II]]' house to find his caretaker [[Jebediah]]. Remy uses [[modify-memory|Modify Memory]] to make him believe they are best friends and invites him to join them aboard [[The Gizmo]] as the new caretaker
 
 ## Key Events
 - [[The Cosmic Balance]] dictates there must always be five [[The Gods of Destruction]]

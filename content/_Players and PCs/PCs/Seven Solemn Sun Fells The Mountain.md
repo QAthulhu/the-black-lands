@@ -2,12 +2,12 @@
 publish: true
 description: A dragonborn cleric that saved the world.
 created: 2026-12-18T17:10:25.466Z
-modified: 2026-12-25T13:10:50.966Z
+modified: 2026-12-31T11:48:03.246Z
 ---
 
 > [!infobox]
 > # Seven Solemn Sun Fells The Mountain
-> ![[z_assets/images/Seven Solemn Sun Fells The Mountain/Seven Solemn Sun Fells The Mountain-20240828000634932.webp]]
+> ![[z_assets/images/Seven Solemn Sun Fells The Mountain/Seven Solemn Sun Fells The Mountain-20240828000634932.webp|cover hsmall]]
 > ###### Basic Information
 > Type | Stat |
 > ---|---|
