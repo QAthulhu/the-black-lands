@@ -635,7 +635,8 @@ h2:has(+ .statblock-plugin-parent) {
 }
 
 // ---------------------------------------------------------------------------
-// Gallery:  > [!gallery|3]  followed by image embeds  (3 = number of columns)
+// Gallery:  > [!gallery|3]  (or  > [!gallery|wiki 3])  followed by image embeds.
+// One style: a grid of uniform square tiles. The number is the column count.
 // ---------------------------------------------------------------------------
 $gallery-gap: 8px;
 $gallery-radius: 6px;
@@ -652,37 +653,22 @@ $gallery-radius: 6px;
   }
 
   > .callout-content {
-    display: block; // the theme makes callouts a grid, which would block the columns
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: $gallery-gap;
     padding: 0;
 
-    // the columns live on the paragraph that holds the images (columns inside a
-    // "display: contents" wrapper are unreliable in some browsers)
     p {
-      display: block;
-      margin: 0;
-      column-count: 3;
-      column-gap: $gallery-gap;
+      display: contents; // the images are the grid items
     }
 
     br {
       display: none;
     }
 
-    img {
-      display: block;
-      width: 100%;
-      height: auto;
-      margin: 0 0 $gallery-gap;
-      border-radius: $gallery-radius;
-      break-inside: avoid;
-    }
-
     // each picture sits in a figure so it can carry its caption
     .gl-fig {
-      margin: 0 0 $gallery-gap;
-      break-inside: avoid;
-
-      img { margin: 0; }
+      margin: 0;
 
       figcaption {
         padding: 4px 2px 0;
@@ -692,46 +678,29 @@ $gallery-radius: 6px;
         color: $text;
       }
     }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+      object-fit: cover;
+      margin: 0;
+      border-radius: $gallery-radius;
+      cursor: zoom-in;
+      transition: transform 0.15s, box-shadow 0.15s;
+
+      &:hover {
+        transform: scale(1.03);
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+      }
+    }
   }
 
   @for $n from 1 through 6 {
-    &[data-callout-metadata~="#{$n}"] > .callout-content p {
-      column-count: $n;
+    &[data-callout-metadata~="#{$n}"] > .callout-content {
+      grid-template-columns: repeat($n, 1fr);
     }
-  }
-}
-
-// Wiki-style gallery:  > [!gallery|wiki 4]  (uniform square thumbnails in a grid)
-.callout[data-callout="gallery"][data-callout-metadata~="wiki"] > .callout-content {
-  display: grid;
-  column-count: auto;
-  grid-template-columns: repeat(4, 1fr);
-  gap: $gallery-gap;
-
-  p {
-    display: contents; // the images are the grid items
-    column-count: auto;
-  }
-
-  .gl-fig { margin: 0; }
-
-  img {
-    aspect-ratio: 1;
-    object-fit: cover;
-    margin: 0;
-    cursor: zoom-in;
-    transition: transform 0.15s, box-shadow 0.15s;
-
-    &:hover {
-      transform: scale(1.03);
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
-    }
-  }
-}
-
-@for $n from 1 through 6 {
-  .callout[data-callout="gallery"][data-callout-metadata~="wiki"][data-callout-metadata~="#{$n}"] > .callout-content {
-    grid-template-columns: repeat($n, 1fr);
   }
 }
 
@@ -1023,12 +992,7 @@ $gallery-radius: 6px;
   }
 
   // galleries: two columns at most
-  .callout[data-callout="gallery"] > .callout-content p {
-    column-count: 2;
-  }
-
-  .callout[data-callout="gallery"][data-callout-metadata~="wiki"] > .callout-content {
-    column-count: auto;
+  .callout[data-callout="gallery"] > .callout-content {
     grid-template-columns: repeat(2, 1fr);
   }
 
