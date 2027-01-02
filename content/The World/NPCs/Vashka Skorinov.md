@@ -4,7 +4,7 @@ aliases:
   - 
 description: A Windhoof elder with kind, sad eyes. Speaks for his clan at the Herdcall.
 created: 2026-11-24T19:44:12.729Z
-modified: 2026-12-25T13:10:50.776Z
+modified: 2027-01-02T07:13:40.362Z
 ---
 
 > [!infobox]
@@ -50,7 +50,3 @@ A brief description
 | -------------------------------------------- | ------------------------------------------------------- |
 | [[The World/Factions/Windhoof.md\|Windhoof]] | The Skorinov clan, messengers that hold the third ring. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Vashka/IMG-Vashka-20261125004939587.webp]]

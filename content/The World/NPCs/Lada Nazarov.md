@@ -4,7 +4,7 @@ aliases:
   - 
 description: A young seer who knows every verse of the Long Song. Speaks for her clan at the Herdcall.
 created: 2026-11-24T19:43:17.079Z
-modified: 2026-12-25T13:10:50.623Z
+modified: 2027-01-02T07:13:40.429Z
 ---
 
 > [!infobox]
@@ -50,7 +50,3 @@ A brief description
 | ------------------------------------------------ | ------------------------------------------------------------- |
 | [[The World/Factions/Spirithoof.md\|Spirithoof]] | The Nazarov clan, lorekeepers and farmers in the second ring. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Lada Nazarov/IMG-Lada Nazarov-20261125034303636.webp]]

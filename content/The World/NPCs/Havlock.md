@@ -2,7 +2,7 @@
 publish: true
 description: A war mongering official of [[The Tinkers]]
 created: 2026-02-03T14:19:53.846Z
-modified: 2026-12-25T13:10:50.576Z
+modified: 2027-01-02T07:13:40.400Z
 ---
 
 
@@ -40,7 +40,3 @@ A brief description
 | -------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
 | [[The World/Factions/The Tinkers.md\|The Tinkers]] | One of the ruling factions of [[The Shades]], driving innovation and technological advancement. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Havlock/Havlock-20241216160155106.webp]]

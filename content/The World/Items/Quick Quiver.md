@@ -4,7 +4,7 @@ aliases:
   - ""
 description: A bow and arrow created by [[Copernicus]].
 created: 2026-12-18T21:01:38.933Z
-modified: 2026-12-31T11:48:22.092Z
+modified: 2027-01-02T07:13:40.454Z
 ---
 
 
@@ -30,7 +30,3 @@ modified: 2026-12-31T11:48:22.092Z
 - This extended attack ignores cover up to half cover.
 - Once you use this feature, you can’t use it again until the start of your next turn.
 - When you hit a creature or object with the extended attack, you can choose to reel yourself toward the target (similar to grappling hook mechanics). You move in a straight line toward the creature, up to 30 feet, without provoking opportunity attacks. DC for hitting an object is set as follows: (10 + 1 for every 10 feet moved)
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Quick Quiver/IMG-Quick Quiver-20261231194812140.webp]]

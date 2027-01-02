@@ -4,7 +4,7 @@ aliases:
   - 
 description: Veteran warrior of the [[Ironhoof]] getting ready for retirement.
 created: 2026-11-25T17:23:28.431Z
-modified: 2026-12-25T13:10:50.990Z
+modified: 2027-01-02T07:13:40.321Z
 ---
 
 
@@ -52,7 +52,3 @@ A brief description
 | -------------------------------------------- | -------------------------------------------------------------------------- |
 | [[The World/Factions/Ironhoof.md\|Ironhoof]] | The Rykov clan, warriors that guard the [[Feywild]] in the innermost ring. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Volgin Rykov/IMG-Volgin Rykov-20261126012159801.webp]]

@@ -4,7 +4,7 @@ aliases:
   - 
 description: Herdmother of the [[Spirithoof]] and keeper of the [[Long Song]].
 created: 2026-11-24T19:31:12.372Z
-modified: 2026-12-25T13:10:50.495Z
+modified: 2027-01-02T07:13:40.359Z
 ---
 
 > [!infobox]
@@ -50,7 +50,3 @@ A brief description
 | ------------------------------------------------ | ------------------------------------------------------------- |
 | [[The World/Factions/Spirithoof.md\|Spirithoof]] | The Nazarov clan, lorekeepers and farmers in the second ring. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Dusha Nazarov/IMG-Dusha Nazarov-20261125033109123.webp]]

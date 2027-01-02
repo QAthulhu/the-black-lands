@@ -5,7 +5,7 @@ aliases:
 description: |
   A former dockhand that made a deal with an entity of the depths.
 created: 2026-07-28T15:51:25.777Z
-modified: 2026-12-25T13:10:50.832Z
+modified: 2027-01-02T07:13:40.345Z
 ---
 
 
@@ -54,7 +54,3 @@ A brief description
 | Name | Description |
 | ---- | ----------- |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Dakresh/Dakresh-20260520001249139.webp]]

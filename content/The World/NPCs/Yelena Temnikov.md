@@ -4,7 +4,7 @@ aliases:
   - The Night Mare
 description: "[[The Herdmother]] of the [[Shadowhoof]], known as the cleverest centaur alive."
 created: 2026-12-04T18:13:37.242Z
-modified: 2026-12-25T13:10:50.790Z
+modified: 2027-01-02T07:13:40.398Z
 ---
 
 > [!infobox]
@@ -50,7 +50,3 @@ Leader of all four [[Herds of the Heart]], and the judge at every Herdcall. Know
 | ------------------------------------------------ | ---------------------------------------------------------- |
 | [[The World/Factions/Shadowhoof.md\|Shadowhoof]] | The Temnikov clan, merchants that hold the outermost ring. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Yelena Temnikov/IMG-Yelena Temnikov-20261125020316653.webp]]

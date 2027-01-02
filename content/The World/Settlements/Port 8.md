@@ -43,8 +43,8 @@ The governance of Port 8 is theocratic, overseen by the [[Daughters of Lethander
 |---|---|---|---|---|
 |[[_Players and PCs/PCs/Jace of the Hidden Valley\|Jace of the Hidden Valley]]|A monk in love with his cousin [[Hana of the Hidden Valley\|Hana of the Hidden Valley]].|Adventurer|[[The World/Settlements/The Hidden Valley\|The Hidden Valley]]|[[The World/Settlements/Port 8\|Port 8]]|
 |[[_Players and PCs/PCs/Omisha\|Omisha]]|A cleric who must learn to control the power bestowed upon her by her divine lineage.|Adventurer|Unknown|[[The World/Settlements/Port 8\|Port 8]]|
-|[[The World/NPCs/Bedlam Kain\|Bedlam Kain]]|Member of [[The Grey Vicars\|The Grey Vicars]] specializing in information gathering.|Information gatherer|Unknown|[[The World/Settlements/Port 8\|Port 8]]|
 |[[The World/NPCs/Bluebeard\|Bluebeard]]|An intellectual and philosophical pirate|Pirate|Unknown|[[The World/Settlements/Port 8\|Port 8]]|
+|[[The World/NPCs/Bedlam Kain\|Bedlam Kain]]|Member of [[The Grey Vicars\|The Grey Vicars]] specializing in information gathering.|Information gatherer|Unknown|[[The World/Settlements/Port 8\|Port 8]]|
 |[[The World/NPCs/Emilio\|Emilio]]|A goliath magic shop owner from [[City of Diamond Ores\|CDO]]|Shopkeeper|[[The World/Settlements/City of Diamond Ores\|City of Diamond Ores]]|[[The World/Settlements/Port 8\|Port 8]]|
 
 # Points of Interest

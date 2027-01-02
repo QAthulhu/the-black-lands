@@ -4,7 +4,7 @@ aliases:
   - 
 description: The head distiller of the [[Virelya Distillery]] and secret leader of the [[Brambleborn]].
 created: 2026-07-02T18:09:29.364Z
-modified: 2026-12-25T13:10:50.712Z
+modified: 2027-01-02T07:13:40.374Z
 ---
 
 
@@ -54,7 +54,3 @@ A brief description
 
 
 # Images
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Rowan Bramblebottom/Rowan-20260628193732378.webp]]

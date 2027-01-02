@@ -4,7 +4,7 @@ aliases:
   - Ulvirra
 description: "[[Leda Swanec]]'s lover and general of the armies of [[Hell]]."
 created: 2026-06-29T16:25:11.872Z
-modified: 2026-12-25T13:05:46.761Z
+modified: 2027-01-02T07:13:40.420Z
 ---
 
 
@@ -38,7 +38,3 @@ A brief description
 	- Reveals that she cursed [[Leda Swanec]] to become a swan to spare her life
 	- Assigned by her patron [[Loviatar]] to assassinate [[Leda Swanec]] for she was to be the head cleric of her rival god [[Lliira]]
 	- Will be fighting as a general in [[The Void]]'s demon army
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Luvie/Luvie-20250915215427384.webp]]

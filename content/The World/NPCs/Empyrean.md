@@ -4,7 +4,7 @@ aliases:
   - 
 description: Son of the [[Stormfather]] and [[elder-tempest-mpmm|Elder Tempest]] and popular figure in [[Tempest]].
 created: 2025-10-23T15:23:33.336Z
-modified: 2026-12-25T13:05:46.687Z
+modified: 2027-01-02T07:13:40.384Z
 ---
 
 
@@ -33,7 +33,3 @@ A brief description
 - Outline of events involving this character
 
 # Images
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Empyrean/Empyrean-20251023232021574.webp]]

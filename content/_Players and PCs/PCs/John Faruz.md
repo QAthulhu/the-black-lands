@@ -4,7 +4,7 @@ aliases:
   - None
 description: A prodigous wizard with limitless imagination and potential.
 created: 2026-12-18T17:12:42.796Z
-modified: 2026-12-25T13:10:50.883Z
+modified: 2027-01-02T07:13:40.334Z
 ---
 
 > [!infobox]
@@ -59,7 +59,3 @@ A brief description
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
 | [[The World/Factions/The Scidgiam Clan.md\|The Scidgiam Clan]]     | The family that rules [[Astrazaelia]].  |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/John Faruz/John Faruz-20240828040105061.webp]]

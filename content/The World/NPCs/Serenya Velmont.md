@@ -2,7 +2,7 @@
 publish: true
 description: The beautiful princess of the [[Enchanted Kingdom]]
 created: 2025-01-27T17:49:15.743Z
-modified: 2026-12-25T13:05:46.825Z
+modified: 2027-01-02T07:13:40.432Z
 ---
 
 
@@ -28,7 +28,3 @@ A brief description
 
 # Involvement
 - Outline of events involving this character
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Serenya Velmont/Princess-20250128014913902.webp]]

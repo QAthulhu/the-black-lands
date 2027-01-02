@@ -4,7 +4,7 @@ aliases:
   - 
 description: Owner and head chef of [[The Kraken's Pit]].
 created: 2026-06-12T16:14:52.046Z
-modified: 2026-12-25T13:05:46.661Z
+modified: 2027-01-02T07:13:40.371Z
 ---
 
 
@@ -48,7 +48,3 @@ A brief description
 - Outline of events involving this character
 
 # Images
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Captain Marrow/Captain Marrow-20260613001325292.webp]]

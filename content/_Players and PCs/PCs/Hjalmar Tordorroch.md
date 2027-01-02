@@ -2,7 +2,7 @@
 publish: true
 description: A writer and musician working as chief storyteller and head curator of the [[Hall of Heroes]]
 created: 2026-12-18T17:10:24.220Z
-modified: 2026-12-25T13:10:50.863Z
+modified: 2027-01-02T07:13:40.343Z
 ---
 
 
@@ -35,7 +35,3 @@ A brief description
 | -------------------------------------------------------------------- | ---------------------------------------- |
 | [[The World/Factions/Mithril Stronghearts.md\|Mithril Stronghearts]] | The official grudgby team of [[Port 7]]. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Hjalmar Tordorroch/Hjalmar Tordorroch-20250616231623998.webp]]

@@ -4,7 +4,7 @@ aliases:
   - 
 description: Young, quick and charming. Speaks for his clan at the Herdcall.
 created: 2026-11-24T19:43:32.202Z
-modified: 2026-12-25T13:10:50.615Z
+modified: 2027-01-02T07:13:40.422Z
 ---
 
 > [!infobox]
@@ -50,7 +50,3 @@ A brief description
 | ------------------------------------------------ | ---------------------------------------------------------- |
 | [[The World/Factions/Shadowhoof.md\|Shadowhoof]] | The Temnikov clan, merchants that hold the outermost ring. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Kirill Temnikov/IMG-Kirill Temnikov-20261125034329298.webp]]

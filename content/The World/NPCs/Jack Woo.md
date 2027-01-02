@@ -4,7 +4,7 @@ aliases:
   - 
 description: The [[Dai Lo]] of the [[Woo Clan]]
 created: 2026-06-19T16:00:51.560Z
-modified: 2026-12-25T13:10:50.601Z
+modified: 2027-01-02T07:13:40.379Z
 ---
 
 
@@ -54,7 +54,3 @@ A brief description
 
 
 # Images
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Jack Woo/Jack Woo-20260619230039248.webp]]

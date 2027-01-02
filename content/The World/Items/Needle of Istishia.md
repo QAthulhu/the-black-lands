@@ -4,7 +4,7 @@ aliases:
   - ""
 description: A compass made of water, enchanted by [[Istishia]] to point to what the holder wants most.
 created: 2026-12-18T21:01:38.712Z
-modified: 2026-12-25T13:05:45.151Z
+modified: 2027-01-02T07:13:40.449Z
 ---
 
 
@@ -24,7 +24,3 @@ modified: 2026-12-25T13:05:45.151Z
 >
 
 # Overview
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Needle of Istishia/Needle of Istisha-20260607140637756.webp]]

@@ -2,7 +2,7 @@
 publish: true
 description: A massive tree of flesh that can consume memories and infests [[Faerûn]].
 created: 2026-06-19T16:46:51.968Z
-modified: 2026-12-25T13:05:46.710Z
+modified: 2027-01-02T07:13:40.417Z
 ---
 
 
@@ -37,7 +37,3 @@ A brief description
 	- Tricks [[Igvar]] into releasing it from the underground caverns
 
 # Images
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Heart Tree/Heart Tree-20251023234225696.webp]]

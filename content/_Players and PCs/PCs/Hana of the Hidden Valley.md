@@ -4,7 +4,7 @@ aliases:
   - 
 description: Half-Elf druid on a search to find her destiny.
 created: 2026-12-18T17:10:23.942Z
-modified: 2026-12-25T13:10:50.854Z
+modified: 2027-01-02T07:13:40.317Z
 ---
 
 > [!infobox]
@@ -63,7 +63,3 @@ A brief description
 | ------------------------------------------------------------------ | --------------------------------------- |
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Hana of the Hidden Valley/Hana of the Hidden Valley-20251024025454496.webp]]

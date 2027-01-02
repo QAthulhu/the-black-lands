@@ -2,7 +2,7 @@
 publish: true
 description: A eunuch and the advisor to [[King Henry Velmont]]
 created: 2025-02-04T13:29:40.010Z
-modified: 2026-12-25T13:05:46.804Z
+modified: 2027-01-02T07:13:40.395Z
 ---
 
 
@@ -28,7 +28,3 @@ A brief description
 
 # Involvement
 - Outline of events involving this character
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Orlin Caid/Chancellor Eunuch-20250128015843235.webp]]

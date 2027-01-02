@@ -48,8 +48,8 @@ Basic overview
 #### Visitors
 |Name|Description|Occupation|Home|Current Location|
 |---|---|---|---|---|
-|[[_Players and PCs/PCs/Dakresh\|Dakresh]]|A former dockhand that made a deal with an entity of the depths.|Dockhand|Unknown|[[The World/Settlements/Port Meridian\|Port Meridian]]|
 |[[_Players and PCs/PCs/Alyx Featherpaw\|Alyx Featherpaw]]|A tabaxi thief on the search for her parents.|Adventurer|[[The World/Settlements/Enchanted Kingdom\|Enchanted Kingdom]]|[[The World/Settlements/Port Meridian\|Port Meridian]]|
+|[[_Players and PCs/PCs/Dakresh\|Dakresh]]|A former dockhand that made a deal with an entity of the depths.|Dockhand|Unknown|[[The World/Settlements/Port Meridian\|Port Meridian]]|
 |[[_Players and PCs/PCs/Manny the Manotaur\|Manny the Manotaur]]|An outcast of the [[Windhoof\|Windhoof]], he seeks to bring home a trophy to earn his place.|Adventurer|[[The World/Regions/The Ring of Hooves\|The Ring of Hooves]]|[[The World/Settlements/Port Meridian\|Port Meridian]]|
 |[[_Players and PCs/PCs/Maya intra Meti\|Maya intra Meti]]|A Scribe Wizard in search of purpose and knowledge.|Mercenary|Unknown|[[The World/Settlements/Port Meridian\|Port Meridian]]|
 |[[_Players and PCs/PCs/Petal Bramblefoot\|Petal Bramblefoot]]|A former pit fighter-turned florist and part-time grudgby player.|Florist|[[The World/Settlements/Virelya\|Virelya]]|[[The World/Settlements/Port Meridian\|Port Meridian]]|

@@ -103,9 +103,9 @@ view:
 |[[_Players and PCs/PCs/Valor Strongheart\|Valor Strongheart]]|A retired adventurer and the current mayor of [[Port 7\|Port 7]].|[[z_assets/CLI/races/human\|Human]]|Mayor|
 |[[The World/NPCs/Coach Meatgrip\|Coach Meatgrip]]|Retired grudgby player and coach for the [[Mithril Stronghearts\|Mithril Stronghearts]].|Dwarf|Grudgby Coach|
 |[[The World/NPCs/Fabio\|Fabio]]|The majestic Fabio.|Horse|Horse|
+|[[The World/NPCs/Gizmo Rockstein\|Gizmo Rockstein]]|A gnome artificer that is more than meets the eye.|[[z_assets/CLI/races/gnome\|Gnome]]|Artificer|
 |[[The World/NPCs/Grease\|Grease]]|[[Gizmo\|Gizmo]]'s former assisstant and mechanic of [[The Gizmo\|The Gizmo]]|[[z_assets/CLI/races/half-orc\|Half-Orc]]|Mechanic|
 |[[The World/NPCs/Greg Hashimoto\|Greg Hashimoto]]|Captain of the [[Sandstone Sentinels\|Sandstone Sentinels]] in [[Port 7\|Port 7]].|Human|Guard Captain|
-|[[The World/NPCs/Gizmo Rockstein\|Gizmo Rockstein]]|A gnome artificer that is more than meets the eye.|[[z_assets/CLI/races/gnome\|Gnome]]|Artificer|
 |[[The World/NPCs/Hot Pockets\|Hot Pockets]]|An enterprising merchant and businessman.|Gnome|Merchant|
 |[[The World/NPCs/Jason\|Jason]]|A bright young boy.|Human|Ship Hand|
 |[[The World/NPCs/Kiki the Mokonoko\|Kiki the Mokonoko]]|An orange mokonoko with a parrot head and affinity to fire. It is proud and bold, always leading when walking.|Mokonoko|Mount|
@@ -120,7 +120,9 @@ view:
 #### Visitors
 |Name|Description|Race|Occupation|
 |---|---|---|---|
+|[[_Players and PCs/PCs/Bartholomeus Aroviste II\|Bartholomeus Aroviste II]]|A strange foreign wizard in thick robes that can control the forces of gravity.|Unknown|Archeologist|
 |[[_Players and PCs/PCs/Cad Cloudpaw\|Cad Cloudpaw]]|A ranger from the party of heroes that can travel through planes.|[[z_assets/CLI/races/harengon-mpmm\|Harengon]]|Adventurer|
+|[[_Players and PCs/PCs/Copernicus Silversaint\|Copernicus Silversaint]]|A traveling author on the search for the Purple Lights|[[z_assets/CLI/races/gnome-forest\|Gnome (Forest)]]|Author|
 |[[_Players and PCs/PCs/Duriks\|Duriks]]|A dwarven craftsman that inspires others through song.|[[z_assets/CLI/races/dwarf\|Dwarf]]|Craftsman|
 |[[_Players and PCs/PCs/Franklyn Woo\|Franklyn Woo]]|A courier of the [[Woo Clan\|Woo Clan]] with a penchant for breaking shins.|[[z_assets/CLI/races/human\|Human]]|Mailman|
 |[[_Players and PCs/PCs/Hana of the Hidden Valley\|Hana of the Hidden Valley]]|Half-Elf druid on a search to find her destiny.|[[z_assets/CLI/races/half-elf\|Half-Elf]]|Adventurer|
@@ -129,12 +131,10 @@ view:
 |[[_Players and PCs/PCs/John Faruz\|John Faruz]]|A prodigous wizard with limitless imagination and potential.|[[human\|Human]]-[[aasimar-mpmm\|Aasimar]]|Adventurer|
 |[[_Players and PCs/PCs/Kinch na Shannach\|Kinch na Shannach]]|A member of the [[Takers Guild\|Takers Guild]].|[[z_assets/CLI/races/human\|Human]]|Thief|
 |[[_Players and PCs/PCs/Leda Swanec\|Leda Swanec]]|Life domain cleric of [[Lliira\|Lliira]] struggling with matters of the heart.|[[human\|Human]]/[[aarakocra-mpmm\|Aarakocra]]|Adventurer|
-|[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|A traveling bard and a gambling addict.|[[z_assets/CLI/races/halfling\|Halfling]]|Adventurer|
 |[[_Players and PCs/PCs/Ovo\|Ovo]]|A mystical guardian charged with protecting [[John Faruz\|John Faruz]].|Owlin|Guardian|
+|[[_Players and PCs/PCs/Remy LeBlanc\|Remy LeBlanc]]|A traveling bard and a gambling addict.|[[z_assets/CLI/races/halfling\|Halfling]]|Adventurer|
 |[[_Players and PCs/PCs/Rook Sandstone\|Rook Sandstone]]|Earth Genasi Paladin with a love for mayonnaise.|[[z_assets/CLI/races/genasi-earth-mpmm\|Earth Genasi]]|Adventurer|
 |[[_Players and PCs/PCs/Seven Solemn Sun Fells The Mountain\|Seven Solemn Sun Fells The Mountain]]|A dragonborn cleric that saved the world.|[[z_assets/CLI/races/dragonborn\|Dragonborn]]|Adventurer|
-|[[_Players and PCs/PCs/Bartholomeus Aroviste II\|Bartholomeus Aroviste II]]|A strange foreign wizard in thick robes that can control the forces of gravity.|Unknown|Archeologist|
-|[[_Players and PCs/PCs/Copernicus Silversaint\|Copernicus Silversaint]]|A traveling author on the search for the Purple Lights|[[z_assets/CLI/races/gnome-forest\|Gnome (Forest)]]|Author|
 |[[The World/NPCs/Agahnim\|Agahnim]]|A wizard on the search for [[The Sovereign\|The Sovereign]].|Human|Wizard|
 |[[The World/NPCs/Igor Rykov\|Igor Rykov]]|Warrior of the [[Ironhoof\|Ironhoof]] and father of [[Helga Rykov\|Helga Rykov]].|Centaur|Warrior|
 |[[The World/NPCs/Sylris Hunt\|Sylris Hunt]]|Spymaster of [[unnamed elf settlement\|unnamed elf settlement]].||Spymaster|

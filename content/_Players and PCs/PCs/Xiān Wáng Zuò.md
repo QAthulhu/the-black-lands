@@ -5,7 +5,7 @@ aliases:
 description: |
   An outcast on the run from his family's death.
 created: 2026-11-24T18:19:29.928Z
-modified: 2026-12-25T13:10:50.994Z
+modified: 2027-01-02T07:13:40.313Z
 ---
 
 
@@ -54,7 +54,3 @@ A brief description
 | Name | Description |
 | ---- | ----------- |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Xiān Wáng Zuò/IMG-Xiān Wáng Zuò-20261125021927096.webp]]

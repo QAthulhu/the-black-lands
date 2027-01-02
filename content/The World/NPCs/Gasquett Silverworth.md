@@ -2,7 +2,7 @@
 publish: true
 description: Member of [[The Tinkers]].
 created: 2025-05-09T19:15:31.720Z
-modified: 2026-12-25T13:10:50.553Z
+modified: 2027-01-02T07:13:40.403Z
 ---
 
 
@@ -37,7 +37,3 @@ A brief description
 
 
 # Images
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Gasquett Silverworth/Gasquett Silverworth-20250510031449283.webp]]

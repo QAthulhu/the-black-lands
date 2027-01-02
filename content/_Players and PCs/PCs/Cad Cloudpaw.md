@@ -4,7 +4,7 @@ aliases:
   - None
 description: A ranger from the party of heroes that can travel through planes.
 created: 2026-12-18T17:10:23.555Z
-modified: 2026-12-25T13:10:50.825Z
+modified: 2027-01-02T07:13:40.327Z
 ---
 
 > [!infobox]
@@ -59,7 +59,3 @@ A brief description
 | [[The World/Factions/Planar Vanguards.md\|Planar Vanguards]]       | A group of dimensional travelers.       |
 | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] | The party of heroes of The Black Lands. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Cad Cloudpaw/Cadd Cloudpaw-20240828032434117.webp]]

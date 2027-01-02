@@ -4,7 +4,7 @@ aliases:
   - 
 description: The foremost expert on giants and researcher trying to protect [[The Guardians]]' seeds.
 created: 2026-02-03T17:54:47.034Z
-modified: 2026-12-25T13:05:46.673Z
+modified: 2027-01-02T07:13:40.406Z
 ---
 
 
@@ -33,7 +33,3 @@ A brief description
 - Outline of events involving this character
 
 # Images
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Eisen Witwicky/Eisen-20251023232405556.webp]]

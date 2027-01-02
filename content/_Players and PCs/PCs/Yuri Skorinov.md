@@ -5,7 +5,7 @@ aliases:
 description: |
   A member of the [[Windhoof Clan]] on a mission across [[Faerûn]].
 created: 2026-12-12T18:55:29.441Z
-modified: 2026-12-25T13:10:50.998Z
+modified: 2027-01-02T07:13:40.309Z
 ---
 
 
@@ -57,7 +57,3 @@ A brief description
 | -------------------------------------------- | ------------------------------------------------------- |
 | [[The World/Factions/Windhoof.md\|Windhoof]] | The Skorinov clan, messengers that hold the third ring. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Yuri Skorinov/Yuri Skorinov-20260520002346978.webp]]

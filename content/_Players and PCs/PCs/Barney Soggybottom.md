@@ -5,7 +5,7 @@ aliases:
   - Swagbottom
 description: A former fisherman on the search for an actual job to pay bills.
 created: 2026-12-18T17:10:23.190Z
-modified: 2026-12-25T13:10:50.814Z
+modified: 2027-01-02T07:13:40.348Z
 ---
 
 > [!infobox]
@@ -54,7 +54,3 @@ A brief description
 | -------------------------------------------------------------------- | ---------------------------------------- |
 | [[The World/Factions/Mithril Stronghearts.md\|Mithril Stronghearts]] | The official grudgby team of [[Port 7]]. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Barney Soggybottom/Barney Soggybottom-20250616231730052.webp]]

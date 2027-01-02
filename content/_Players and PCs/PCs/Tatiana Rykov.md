@@ -4,7 +4,7 @@ aliases:
   - 
 description: A young bodyguard and close friend of [[Helga Rykov]].
 created: 2026-11-25T18:18:16.394Z
-modified: 2026-12-25T13:10:50.972Z
+modified: 2027-01-02T07:13:40.340Z
 ---
 
 
@@ -52,7 +52,3 @@ A brief description
 | -------------------------------------------- | -------------------------------------------------------------------------- |
 | [[The World/Factions/Ironhoof.md\|Ironhoof]] | The Rykov clan, warriors that guard the [[Feywild]] in the innermost ring. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Tatiana Rykov/IMG-Tatiana Rykov-20261126021813736.webp]]

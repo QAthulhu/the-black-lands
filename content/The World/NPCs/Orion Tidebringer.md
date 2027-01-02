@@ -4,7 +4,7 @@ aliases:
   - 
 description: Head cleric of the Church of [[Istishia]] in [[Port Meridian]].
 created: 2026-06-16T18:19:02.134Z
-modified: 2026-12-25T13:05:46.801Z
+modified: 2027-01-02T07:13:40.434Z
 ---
 
 
@@ -48,7 +48,3 @@ A brief description
 - Outline of events involving this character
 
 # Images
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Orion Tidebringer/Orion Tidebringer-20260617021900412.webp]]

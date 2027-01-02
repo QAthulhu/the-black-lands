@@ -2,7 +2,7 @@
 publish: true
 description: The elite grudgby team of [[Port 6]].
 created: 2025-06-16T16:11:26.510Z
-modified: 2026-12-25T13:05:45.126Z
+modified: 2027-01-02T07:13:40.444Z
 ---
 
 > [!infobox]
@@ -35,7 +35,3 @@ Full description
 | ------------------------------------------- | ------------------------------------------------------------------------ |
 | [[The World/Settlements/Port 6.md\|Port 6]] | A formerly prosperous city that has become a haven of criminal activity. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Titanium Tarrasques/Titanium Tarrasques-20250617001102089.webp]]

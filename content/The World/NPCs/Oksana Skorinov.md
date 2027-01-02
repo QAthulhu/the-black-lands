@@ -4,7 +4,7 @@ aliases:
   - 
 description: Herdmother of the [[Windhoof]] and the fastest rider.
 created: 2026-11-24T19:36:37.245Z
-modified: 2026-12-25T13:10:50.686Z
+modified: 2027-01-02T07:13:40.424Z
 ---
 
 > [!infobox]
@@ -50,7 +50,3 @@ A brief description
 | -------------------------------------------- | ------------------------------------------------------- |
 | [[The World/Factions/Windhoof.md\|Windhoof]] | The Skorinov clan, messengers that hold the third ring. |
 
-
-# Gallery
-> [!gallery|3]
-> ![[z_assets/images/Oksana Skorinov/IMG-Oksana Skorinov-20261125033633722.webp]]
