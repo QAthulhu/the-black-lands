@@ -4,7 +4,7 @@ aliases:
   - None
 description: Centaur Sorcerer whose courage and strength is only beaten by her heart.
 created: 2026-12-12T19:12:32.495Z
-modified: 2026-12-25T13:10:50.858Z
+modified: 2027-01-02T07:28:53.894Z
 ---
 
 > [!infobox]
@@ -73,6 +73,6 @@ A mighty centaur barbarian that discovered hidden powers of innate magic. On the
 |[[The World/Lore/Heart of Faerun\|Heart of Faerun]]|Magic||
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Helga Rykov/IMG-Helga Rykov-20261125023819470.webp]]
 > ![[z_assets/images/Helga Rykov/IMG-Helga Rykov-20261125034619014.webp]]

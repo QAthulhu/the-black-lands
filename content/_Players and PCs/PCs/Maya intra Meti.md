@@ -5,7 +5,7 @@ aliases:
 description: |
   A Scribe Wizard in search of purpose and knowledge.
 created: 2026-12-12T18:55:23.021Z
-modified: 2026-12-25T13:10:50.932Z
+modified: 2027-01-02T07:28:53.876Z
 ---
 
 
@@ -64,7 +64,7 @@ Now she makes a living out of mercenary work.
 
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Maya intra Meti/IMG-Maya intra Meti-20261125022129236.webp]]
 > ![[z_assets/images/Maya intra Meti/Maya intra Meti-20260617024311565.webp]]
 > ![[z_assets/images/Maya intra Meti/Maya-20260520000938461.webp]]

@@ -4,7 +4,7 @@ aliases:
   - 
 description: A veteran warrior of the [[Windhoof]] residing in [[Little Mash]].
 created: 2026-12-02T16:34:52.483Z
-modified: 2026-12-25T13:10:50.718Z
+modified: 2027-01-02T07:18:46.267Z
 ---
 
 > [!infobox]
@@ -50,6 +50,3 @@ A brief description
 | -------------------------------------------- | ------------------------------------------------------- |
 | [[The World/Factions/Windhoof.md\|Windhoof]] | The Skorinov clan, messengers that hold the third ring. |
 
-
-# Gallery
-> [!gallery|3]

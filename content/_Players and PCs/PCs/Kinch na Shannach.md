@@ -5,7 +5,7 @@ aliases:
   - Half-inch Kinch
 description: A member of the [[Takers Guild]].
 created: 2026-12-18T17:10:24.666Z
-modified: 2026-12-25T13:10:50.916Z
+modified: 2027-01-02T07:28:53.931Z
 ---
 
 > [!infobox]
@@ -74,7 +74,7 @@ A brief description
 
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Kinch na Shannach/Kinch na Shannach-20251024030619883.webp]]
 > ![[z_assets/images/Kinch na Shannach/Kinch na Shannach-shirtless.webp]]
 

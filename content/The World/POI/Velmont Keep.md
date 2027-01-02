@@ -2,7 +2,7 @@
 publish: true
 description: The seat of power in the [[Enchanted Kingdom]] and home of King [[Henry Velmont]]
 created: 2025-03-20T16:09:28.666Z
-modified: 2026-12-25T13:05:46.021Z
+modified: 2027-01-02T07:28:54.211Z
 ---
 
 
@@ -47,6 +47,6 @@ The seat of power in the [[Enchanted Kingdom]] and home of King [[Henry Velmont]
 ![[z_assets/images/Velmont Keep/Velmont Keep-20250128013307429.webp]]
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Velmont Keep/Velmont Keep-20250128013307429.webp]]
 > ![[z_assets/images/Velmont Keep/Velmont Keep-20250128020158485.webp]]

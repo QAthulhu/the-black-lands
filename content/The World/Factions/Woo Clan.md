@@ -2,7 +2,7 @@
 publish: true
 description: An information brokerage under the guise of a courier service.
 created: 2026-11-24T15:27:17.936Z
-modified: 2026-12-25T05:25:10.077Z
+modified: 2027-01-02T07:28:54.232Z
 ---
 
 > [!infobox]
@@ -42,5 +42,5 @@ Full description
 |[[The World/Lore/Dai Lo\|Dai Lo]]|Culture||
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Woo Clan/IMG-Woo Clan-20261124232707899.webp]]

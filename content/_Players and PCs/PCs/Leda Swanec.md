@@ -4,7 +4,7 @@ aliases:
   - Dada
 description: Life domain cleric of [[Lliira]] struggling with matters of the heart.
 created: 2026-06-30T16:53:33.186Z
-modified: 2026-12-25T13:10:50.920Z
+modified: 2027-01-02T07:28:53.938Z
 ---
 
 > [!infobox]
@@ -76,7 +76,7 @@ A brief description
 
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Leda Swanec/IMG-Leda Swanec-20260630002436477.webp]]
 > ![[z_assets/images/Leda Swanec/Leda Swanec-20240828041302506.webp]]
 > ![[z_assets/images/Leda Swanec/Leda Swanec-20250309151546825.webp|Human Leda]]

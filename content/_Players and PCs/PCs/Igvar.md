@@ -4,7 +4,7 @@ aliases:
   - None
 description: Short goblin Rune Knight
 created: 2026-07-12T15:47:13.051Z
-modified: 2026-12-25T13:10:50.868Z
+modified: 2027-01-02T07:28:53.881Z
 ---
 
 > [!infobox]
@@ -95,7 +95,7 @@ A brief description
 
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Igvar/Igvar-20240829205837201.webp]]
 > ![[z_assets/images/Igvar/Igvar-20250908235233011.webp]]
 

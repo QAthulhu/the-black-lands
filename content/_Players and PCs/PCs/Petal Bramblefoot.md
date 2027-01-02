@@ -4,7 +4,7 @@ aliases:
   - Pet
 description: A former pit fighter-turned florist and part-time grudgby player.
 created: 2026-12-12T18:56:12.322Z
-modified: 2026-12-25T13:10:50.948Z
+modified: 2027-01-02T07:28:53.870Z
 ---
 
 > [!infobox]
@@ -79,7 +79,7 @@ Despite everything she has endured, Petal remains stubbornly hopeful. She believ
 
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Petal Bramblefoot/IMG-Petal Bramblefoot-20261125022252855.webp]]
 > ![[z_assets/images/Petal Bramblefoot/Petal Bramblefoot-20250616231358713.webp]]
 > ![[z_assets/images/Petal Bramblefoot/petal's shovel-20260618005056358.webp]]

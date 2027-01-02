@@ -2,7 +2,7 @@
 publish: true
 description: The majestic Fabio.
 created: 2026-07-12T15:47:12.977Z
-modified: 2026-12-25T13:05:46.693Z
+modified: 2027-01-02T07:28:54.027Z
 ---
 
 > [!infobox]
@@ -35,6 +35,6 @@ modified: 2026-12-25T13:05:46.693Z
 	- [[John Faruz]] wins him back from [[Hitchclove]] in a game of dice, though he as undergone a significant makeover
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Fabio/Fabio-original.webp]]
 > ![[z_assets/images/Fabio/Fabio-20250226035441055.webp|Fabio as "Seabiscuit" under Hitchclove]]

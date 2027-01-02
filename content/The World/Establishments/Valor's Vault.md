@@ -2,7 +2,7 @@
 publish: true
 description: A casino in [[Port 7]].
 created: 2026-07-30T18:23:50.579Z
-modified: 2026-12-25T13:05:45.003Z
+modified: 2027-01-02T07:28:53.980Z
 ---
 
 
@@ -15,5 +15,5 @@ Basic overview
 # Services
 - Services offered
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Valor's Vault/IMG-Valor's Vault-20260728234354912.webp]]

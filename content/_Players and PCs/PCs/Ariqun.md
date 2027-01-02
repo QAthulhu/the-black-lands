@@ -4,7 +4,7 @@ aliases:
   - None
 description: A tiefling artificer with a passion for guns and exotic attire.
 created: 2025-10-23T19:03:31.369Z
-modified: 2026-12-25T13:10:50.807Z
+modified: 2027-01-02T07:28:53.928Z
 ---
 
 
@@ -54,6 +54,6 @@ A brief description
 
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Ariqun/Ariqun-20251023231757800.webp]]
 > ![[z_assets/images/Ariqun/Ariqun-20251023232553108.webp|Ariqun's Eldritch Canon]]

@@ -9,7 +9,7 @@ aliases:
 description: |
   A cunning con-artist that will stop at nothing to raise his own status.
 created: 2026-12-18T17:10:23.934Z
-modified: 2026-12-25T13:10:50.851Z
+modified: 2027-01-02T07:28:53.925Z
 ---
 
 > [!infobox]
@@ -77,7 +77,7 @@ A brief description
 
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Grandpa Joe/IMG-Grandpa Joe-0.webp]]
 > ![[z_assets/images/Grandpa Joe/IMG-Grandpa Joe-A.webp]]
 > ![[z_assets/images/Grandpa Joe/IMG-Grandpa Joe-B.webp]]

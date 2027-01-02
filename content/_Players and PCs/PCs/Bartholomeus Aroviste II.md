@@ -2,7 +2,7 @@
 publish: true
 description: A strange foreign wizard in thick robes that can control the forces of gravity.
 created: 2026-12-18T17:10:23.205Z
-modified: 2027-01-02T07:12:25.749Z
+modified: 2027-01-02T07:32:21.447Z
 ---
 
 > [!infobox]
@@ -43,6 +43,6 @@ A brief description
 
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Bartholomeus Aroviste II/IMG-Bartholomeus Aroviste II-20270102151148036.webp]]
 > ![[z_assets/images/Bartholomeus Aroviste II/IMG-Bartholomeus-20261231200102589.webp|Bartholomeus' true form.]]

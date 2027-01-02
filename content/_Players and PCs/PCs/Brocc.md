@@ -2,7 +2,7 @@
 publish: true
 description: A small but mighty barbarian who left his wife and friends to join [[The Lucky Sindicate]]
 created: 2026-12-18T17:10:23.527Z
-modified: 2026-12-25T13:10:50.821Z
+modified: 2027-01-02T07:28:53.916Z
 ---
 
 > [!infobox]
@@ -33,6 +33,6 @@ A brief description
 
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Brocc/Brocc-20260307024749797.webp|Nega-Brocc]]
 > ![[z_assets/images/Brocc/IMG-Brocc-20261125034511804.webp]]

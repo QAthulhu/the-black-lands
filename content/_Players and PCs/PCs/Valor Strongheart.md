@@ -5,7 +5,7 @@ aliases:
   - Mayor Valor
 description: A retired adventurer and the current mayor of [[Port 7]].
 created: 2026-12-18T17:10:25.758Z
-modified: 2026-12-25T13:33:44.944Z
+modified: 2027-01-02T07:28:53.940Z
 cssclasses:
   - json5e-monster
 ---

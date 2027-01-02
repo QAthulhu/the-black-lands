@@ -4,7 +4,7 @@ aliases:
   - King Purdue
 description: The King of the [[Enchanted Kingdom]], who first served [[Ambrose|King Ambrose]] as his chief advisor.
 created: 2026-12-23T10:18:38.789Z
-modified: 2026-12-25T13:05:46.813Z
+modified: 2027-01-02T07:18:46.274Z
 ---
 
 > [!infobox]
@@ -51,6 +51,3 @@ Once the chief advisor to [[Ambrose|King Ambrose]], Purdue pushed the king to ma
 |---|---|---|
 |[[The World/Lore/Moonpoppy\|Moonpoppy]]|Nature|A poppy plant that is harvested to make [[Pixie Dust\|Pixie Dust]].|
 |[[The World/Lore/Sunmaize\|Sunmaize]]|Nature|A special corn native to the [[Enchanted Kingdom\|Enchanted Kingdom]] that glows in the sun.|
-
-# Gallery
-> [!gallery|3]

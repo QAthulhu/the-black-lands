@@ -2,7 +2,7 @@
 publish: true
 description: The largest mercenary group in The Black Lands that worships demons led by [[Maliketh]].
 created: 2026-06-28T11:32:28.468Z
-modified: 2026-12-25T13:05:45.076Z
+modified: 2027-01-02T07:28:54.227Z
 ---
 
 > [!infobox]
@@ -39,7 +39,7 @@ Large mercenary group that wreaks havoc in The Black Lands. They make deals with
 
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/The Dusk Reavers/The Dusk Reavers-20251024001909466.webp]]
 > ![[z_assets/images/The Dusk Reavers/The Dusk Reavers-20260628192422607.webp]]
 > ![[z_assets/images/The Dusk Reavers/The Dusk Reavers-20260628192446437.webp]]

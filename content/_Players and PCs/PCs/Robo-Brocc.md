@@ -2,7 +2,7 @@
 publish: true
 description: A construct created by [[Gizmo]] and given life by [[The Party of Heroes]]. Gave his life to save [[The Made]].
 created: 2026-12-24T08:09:14.156Z
-modified: 2026-12-25T13:10:50.957Z
+modified: 2027-01-02T07:28:53.934Z
 ---
 
 > [!infobox]
@@ -52,6 +52,6 @@ A brief description
 
 
 # Gallery
-> [!gallery|3]
+> [!gallery|wiki 3]
 > ![[z_assets/images/Robo-Brocc/Robo-Brocc-20240829183622990.webp]]
 > ![[z_assets/images/Robo-Brocc/Robo-Brocc-20241202122439630.webp]]
