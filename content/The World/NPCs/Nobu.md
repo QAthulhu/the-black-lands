@@ -2,27 +2,41 @@
 publish: true
 description: Uncle of [[Hana of the Hidden Valley|Hana]] and [[Jace of the Hidden Valley|Jace]] and the Herald of [[The Void]].
 created: 2026-03-04T19:52:49.982Z
-modified: 2026-12-25T13:05:46.796Z
+modified: 2027-01-02T07:44:03.778Z
 ---
 
 
 > [!infobox]
 > # Nobu
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Half-Elf |
-> Age |  |
-> Gender | Male |
-> Occupation | Herald of [[The Void]] |
-> Home | [[The World/Settlements/The Hidden Valley.md|The Hidden Valley]]|
-> Current Location | Unknown |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> Uncle of [[Hana of the Hidden Valley|Hana]] and [[Jace of the Hidden Valley|Jace]] and the Herald of [[The Void]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Half-Elf |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Herald of [[The Void]] |
+> | Home | [[The World/Settlements/The Hidden Valley.md\|The Hidden Valley]] |
+> | Current Location | Unknown |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

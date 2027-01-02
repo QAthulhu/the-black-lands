@@ -4,25 +4,40 @@ aliases:
   - Giz
 description: A gnome artificer that is more than meets the eye.
 created: 2026-11-24T16:47:06.681Z
-modified: 2026-12-31T11:48:03.208Z
+modified: 2027-01-02T07:42:45.698Z
 ---
 
 > [!infobox]
 > # Gizmo Rockstein
 > ![[z_assets/images/Gizmo Rockstein/IMG-Gizmo Rockstein-20260628223205748.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | [[z_assets/CLI/races/gnome.md|Gnome]] |
-> Age |  |
-> Gender | Male |
-> Home | [[The World/Settlements/Port 7.md|Port 7]]|
-> Current Location | [[The World/Settlements/Port 7.md|Port 7]] |
-> Occupation | Artificer |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | [[z_assets/CLI/classes/artificer-tce.md|Artificer]] |
+> 
+> ### Overview
+> A gnome artificer that is more than meets the eye.
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | [[z_assets/CLI/races/gnome.md\|Gnome]] |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Artificer |
+> | Home | [[The World/Settlements/Port 7.md\|Port 7]] |
+> | Current Location | [[The World/Settlements/Port 7.md\|Port 7]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | [[z_assets/CLI/classes/artificer-tce.md\|Artificer]] |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> - Giz
 
 # Profile
 ```ad-quote

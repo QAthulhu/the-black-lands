@@ -2,27 +2,43 @@
 publish: true
 description: The head of [[House Rostrum]].
 created: 2026-03-04T19:52:50.010Z
-modified: 2026-12-25T13:10:50.703Z
+modified: 2027-01-02T07:44:03.785Z
 ---
 
 
 > [!infobox]
 > # Roan Rostrum
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Male |
-> Occupation | Head of [[House Rostrum]] |
-> Home | [[The World/Settlements/Raven's Rest.md|Raven's Rest]]|
-> Current Location | [[The World/Settlements/Raven's Rest.md|Raven's Rest]] |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> The head of [[House Rostrum]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Head of [[House Rostrum]] |
+> | Home | [[The World/Settlements/Raven's Rest.md\|Raven's Rest]] |
+> | Current Location | [[The World/Settlements/Raven's Rest.md\|Raven's Rest]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/House Rostrum|House Rostrum]]
+>
+> - [[The World/Factions/The Stalwarts|The Stalwarts]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

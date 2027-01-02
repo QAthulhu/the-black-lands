@@ -2,24 +2,40 @@
 publish: true
 description: The leader of [[The Stormkeepers]]
 created: 2024-08-28T14:40:49.082Z
-modified: 2026-12-25T13:10:50.760Z
+modified: 2027-01-02T07:42:45.843Z
 ---
 
 > [!infobox]
 > # Three Michael
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Male |
-> Home | The Temple of Kord|
-> Current Location | The Temple of Kord |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | Cleric |
+> 
+> ### Overview
+> The leader of [[The Stormkeepers]]
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Leader of [[The Stormkeepers]] |
+> | Home | The Temple of Kord |
+> | Current Location | The Temple of Kord |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | Cleric |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Stormkeepers|The Stormkeepers]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Biography
 A brief description

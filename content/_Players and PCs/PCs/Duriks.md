@@ -2,26 +2,43 @@
 publish: true
 description: A dwarven craftsman that inspires others through song.
 created: 2026-12-18T17:10:23.877Z
-modified: 2026-12-25T13:10:50.842Z
+modified: 2027-01-02T07:44:03.568Z
 ---
 
 > [!infobox]
 > # Duriks
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | [[z_assets/CLI/races/dwarf.md|Dwarf]] |
-> Age |  |
-> Gender | Male |
-> Occupation | Craftsman |
-> Home | [[The World/Settlements/Enchanted Kingdom.md|Enchanted Kingdom]]|
-> Current Location | [[The World/Settlements/Port 7.md|Port 7]] |
-> Other Names |  |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | [[z_assets/CLI/classes/bard.md|Bard]] - |
+> 
+> ### Overview
+> **Player:** Gab  
+> A dwarven craftsman that inspires others through song.
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | [[z_assets/CLI/races/dwarf.md\|Dwarf]] |
+> | Gender | Male |
+> | Age |  |
+> | Height | 4'2 |
+> | Weight |  |
+> | Occupation | Craftsman |
+> | Home | [[The World/Settlements/Enchanted Kingdom.md\|Enchanted Kingdom]] |
+> | Current Location | [[The World/Settlements/Port 7.md\|Port 7]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | [[z_assets/CLI/classes/bard.md\|Bard]] |
+> | Subclass |  |
+> | Level | 2 |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Masquerade Investigators|The Masquerade Investigators]]
+>
+> - [[The World/Factions/The Party of Heroes|The Party of Heroes]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

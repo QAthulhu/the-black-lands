@@ -4,7 +4,7 @@ aliases:
   - 
 description: The king of [[Tenerife]].
 created: 2026-02-03T17:23:47.627Z
-modified: 2026-12-25T13:05:46.739Z
+modified: 2027-01-02T07:42:45.730Z
 ---
 
 
@@ -13,7 +13,6 @@ modified: 2026-12-25T13:05:46.739Z
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > 
 > ### Overview
-> **Player:**   
 > The king of [[Tenerife]].
 > 
 > ### 🧍 Basic Information

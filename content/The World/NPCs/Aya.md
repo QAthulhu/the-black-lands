@@ -2,7 +2,7 @@
 publish: true
 description: The white flame and creator of the heavens.
 created: 2025-02-17T13:10:02.782Z
-modified: 2026-12-25T13:05:46.646Z
+modified: 2027-01-02T07:44:03.631Z
 ---
 
 

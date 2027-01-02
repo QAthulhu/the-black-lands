@@ -2,26 +2,41 @@
 publish: true
 description: A large devil in a black jacket and blue tengu mask
 created: 2026-02-03T14:19:51.065Z
-modified: 2026-12-31T12:09:52.907Z
+modified: 2027-01-02T07:42:45.779Z
 ---
 
 
 > [!infobox]
 > # Mr. Blue
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Devil |
-> Age |  |
-> Gender | Male |
-> Occupation | Representative of [[Hell 43]] |
-> Home | [[The World/Regions/Hell.md|Hell]]|
-> Current Location | [[The World/POI/The Shades Sewers.md|The Shades Sewers]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> A large devil in a black jacket and blue tengu mask
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Devil |
+> | Gender | Male |
+> | Age |  |
+> | Height | 6'0 |
+> | Weight |  |
+> | Occupation | Representative of [[Hell 43]] |
+> | Home | [[The World/Regions/Hell.md\|Hell]] |
+> | Current Location | [[The World/POI/The Shades Sewers.md\|The Shades Sewers]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/Hell 43|Hell 43]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

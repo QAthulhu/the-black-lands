@@ -4,7 +4,7 @@ aliases:
   - Princess of Lunaria
 description: The princess of [[Lunaria]] and one-half of the moon goddess [[Selene]]
 created: 2026-04-05T15:07:30.318Z
-modified: 2026-12-25T13:05:46.636Z
+modified: 2027-01-02T07:42:45.621Z
 ---
 
 
@@ -13,7 +13,6 @@ modified: 2026-12-25T13:05:46.636Z
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > 
 > ### Overview
-> **Player:**   
 > The princess of [[Lunaria]] and one-half of the moon goddess [[Selene]]
 > 
 > ### 🧍 Basic Information

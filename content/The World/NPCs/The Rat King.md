@@ -2,26 +2,41 @@
 publish: true
 description: An old ratfolk that has lived in [[The Shades Sewers]] for centuries
 created: 2026-02-03T14:19:56.888Z
-modified: 2027-01-02T07:13:40.412Z
+modified: 2027-01-02T07:42:45.838Z
 ---
 
 
 > [!infobox]
 > # The Rat King
 > ![[z_assets/images/The Rat King/The Rat King-20241216173815277.webp|The Rat King-20241216173815277.webp]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Ratfolk |
-> Age |  |
-> Gender | Male |
-> Occupation | The Rat King |
-> Home | [[The World/POI/The Shades Sewers.md|The Shades Sewers]]|
-> Current Location | [[The World/POI/The Shades Sewers.md|The Shades Sewers]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> An old ratfolk that has lived in [[The Shades Sewers]] for centuries
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Ratfolk |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | The Rat King |
+> | Home | [[The World/POI/The Shades Sewers.md\|The Shades Sewers]] |
+> | Current Location | [[The World/POI/The Shades Sewers.md\|The Shades Sewers]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

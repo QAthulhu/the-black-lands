@@ -4,7 +4,7 @@ aliases:
   - 
 description: Host of [[The Devil's in the Details]].
 created: 2026-06-28T11:35:16.949Z
-modified: 2027-01-02T07:13:40.391Z
+modified: 2027-01-02T07:42:45.624Z
 ---
 
 
@@ -13,7 +13,6 @@ modified: 2027-01-02T07:13:40.391Z
 > ![[z_assets/images/Auron tiefling/Auron tiefling-20260628193433070.webp|Auron tiefling-20260628193433070.webp]]
 > 
 > ### Overview
-> **Player:**   
 > Host of [[The Devil's in the Details]].
 > 
 > ### 🧍 Basic Information

@@ -2,26 +2,41 @@
 publish: true
 description: A version of [[Helga Raikov]] from an alternate future where [[The Party of Heroes]] died fighting [[Ursa]].
 created: 2026-02-03T14:20:03.344Z
-modified: 2026-12-25T13:10:50.701Z
+modified: 2027-01-02T07:42:45.798Z
 ---
 
 
 > [!infobox]
 > # Rigel Ahavok
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Centaur |
-> Age |  |
-> Gender | Female |
-> Occupation | Matriarch of the [[Lodge of Weavers]] |
-> Home | [[The World/POI/The Pinnacle.md|The Pinnacle]]|
-> Current Location | Unknown |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | [[z_assets/CLI/classes/sorcerer.md|Sorcerer]] |
+> 
+> ### Overview
+> A version of [[Helga Raikov]] from an alternate future where [[The Party of Heroes]] died fighting [[Ursa]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Centaur |
+> | Gender | Female |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Matriarch of the [[Lodge of Weavers]] |
+> | Home | [[The World/POI/The Pinnacle.md\|The Pinnacle]] |
+> | Current Location | Unknown |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | [[z_assets/CLI/classes/sorcerer.md\|Sorcerer]] |
+> | Subclass | [[z_assets/CLI/classes/sorcerer-wild-magic.md\|Wild Magic]] |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/Lodge of Weavers|Lodge of Weavers]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

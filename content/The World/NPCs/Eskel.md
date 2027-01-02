@@ -2,26 +2,41 @@
 publish: true
 description: Representative of [[The Beggar King]] and brother of [[Eska]]
 created: 2026-03-04T19:52:49.743Z
-modified: 2026-12-25T13:10:50.516Z
+modified: 2027-01-02T07:42:45.677Z
 ---
 
 
 > [!infobox]
 > # Eskel
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Male |
-> Occupation | Representative of [[The Beggar King]] |
-> Home | [[The World/Settlements/Crossed Mistletoe.md|Crossed Mistletoe]]|
-> Current Location | [[The World/Settlements/Crossed Mistletoe.md|Crossed Mistletoe]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> Representative of [[The Beggar King]] and brother of [[Eska]]
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Representative of [[The Beggar King]] |
+> | Home | [[The World/Settlements/Crossed Mistletoe.md\|Crossed Mistletoe]] |
+> | Current Location | [[The World/Settlements/Crossed Mistletoe.md\|Crossed Mistletoe]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Beggar King|The Beggar King]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

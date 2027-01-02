@@ -4,7 +4,7 @@ aliases:
   - 
 description: A butler working for [[Igvar]] during his time in [[Mischief]].
 created: 2026-04-05T15:06:35.941Z
-modified: 2026-12-25T13:05:46.835Z
+modified: 2027-01-02T07:42:45.825Z
 ---
 
 
@@ -13,7 +13,6 @@ modified: 2026-12-25T13:05:46.835Z
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > 
 > ### Overview
-> **Player:**   
 > A butler working for [[Igvar]] during his time in [[Mischief]].
 > 
 > ### 🧍 Basic Information

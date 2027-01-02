@@ -2,26 +2,41 @@
 publish: true
 description: Tattoo artist in [[Port 8]]
 created: 2025-04-09T18:16:34.450Z
-modified: 2026-12-25T13:05:46.667Z
+modified: 2027-01-02T07:42:45.657Z
 ---
 
 
 > [!infobox]
 > # Diz'Nutz
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race |  |
-> Age |  |
-> Gender | Female |
-> Occupation | Tattoo Artist |
-> Home | [[The World/Settlements/Port 8.md|Port 8]]|
-> Current Location | [[The World/Settlements/Port 8.md|Port 8]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> Tattoo artist in [[Port 8]]
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race |  |
+> | Gender | Female |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Tattoo Artist |
+> | Home | [[The World/Settlements/Port 8.md\|Port 8]] |
+> | Current Location | [[The World/Settlements/Port 8.md\|Port 8]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 Tattoo artist. Owns a pet pig named Chew

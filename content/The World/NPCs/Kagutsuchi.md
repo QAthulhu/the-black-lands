@@ -2,7 +2,7 @@
 publish: true
 description: The Lord of Flame of [[The Gods of Destruction]].
 created: 2026-03-03T17:52:58.976Z
-modified: 2026-12-25T13:05:46.731Z
+modified: 2027-01-02T07:44:03.740Z
 ---
 
 
@@ -21,7 +21,7 @@ modified: 2026-12-25T13:05:46.731Z
 > Type | Stat |
 > ---|---|
 > Type | Dark God
-> Other Names | The Lord of Flame |
+> Other Names |  |
 > Description | The Lord of Flame of [[The Gods of Destruction]]. |
 > Domain | Fire |
 

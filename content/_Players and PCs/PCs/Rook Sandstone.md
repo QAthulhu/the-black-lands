@@ -2,7 +2,7 @@
 publish: true
 description: Earth Genasi Paladin with a love for mayonnaise.
 created: 2026-12-18T17:10:25.369Z
-modified: 2026-12-31T12:07:36.713Z
+modified: 2027-01-02T07:42:45.579Z
 ---
 
 > [!infobox]
@@ -34,6 +34,8 @@ modified: 2026-12-31T12:07:36.713Z
 > 
 > ### 🏰 Affiliations
 > - [[The World/Factions/The Party of Heroes|The Party of Heroes]]
+> 
+> ### 🪞 Aliases
 > 
 
 # Biography

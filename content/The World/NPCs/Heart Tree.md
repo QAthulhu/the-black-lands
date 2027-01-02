@@ -2,27 +2,41 @@
 publish: true
 description: A massive tree of flesh that can consume memories and infests [[Faerûn]].
 created: 2026-06-19T16:46:51.968Z
-modified: 2027-01-02T07:13:40.417Z
+modified: 2027-01-02T07:44:03.714Z
 ---
 
 
 > [!infobox]
 > # Heart Tree
 > ![[z_assets/images/Heart Tree/Heart Tree-20251023234225696.webp|Heart Tree-20251023234225696.webp]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race |  |
-> Age |  |
-> Gender |  |
-> Occupation |  |
-> Home | [[The World/Regions/Faerûn.md|Faerûn]]|
-> Current Location | [[The World/Regions/Faerûn.md|Faerûn]] |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> A massive tree of flesh that can consume memories and infests [[Faerûn]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race |  |
+> | Gender |  |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation |  |
+> | Home | [[The World/Regions/Faerûn.md\|Faerûn]] |
+> | Current Location | [[The World/Regions/Faerûn.md\|Faerûn]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

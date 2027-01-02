@@ -4,7 +4,7 @@ aliases:
   - 
 description: The [[Dai Lo]] of the [[Woo Clan]] and [[Franklyn Woo]]'s adoptive father.
 created: 2026-06-19T15:09:30.406Z
-modified: 2027-01-02T07:13:40.365Z
+modified: 2027-01-02T07:42:45.796Z
 ---
 
 
@@ -13,7 +13,6 @@ modified: 2027-01-02T07:13:40.365Z
 > ![[z_assets/images/Richmond Woo/Richmond Woo-20260619230851397.webp|Richmond Woo-20260619230851397.webp]]
 > 
 > ### Overview
-> **Player:**   
 > The [[Dai Lo]] of the [[Woo Clan]] and [[Franklyn Woo]]'s adoptive father.
 > 
 > ### 🧍 Basic Information

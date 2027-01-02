@@ -4,27 +4,41 @@ aliases:
   - Ulvirra
 description: "[[Leda Swanec]]'s lover and general of the armies of [[Hell]]."
 created: 2026-06-29T16:25:11.872Z
-modified: 2027-01-02T07:13:40.420Z
+modified: 2027-01-02T07:42:45.754Z
 ---
 
 
 > [!infobox]
 > # Luvie
 > ![[z_assets/images/Luvie/Luvie-20250915215427384.webp|Luvie-20250915215427384.webp]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | [[z_assets/CLI/races/tiefling.md|Tiefling]] |
-> Age |  |
-> Gender | Female |
-> Occupation | General |
-> Home | [[The World/Regions/Hell.md|Hell]]|
-> Current Location | [[The World/Settlements/Crossed Mistletoe.md|Crossed Mistletoe]] |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | [[z_assets/CLI/classes/rogue.md|Rogue]] |
+> 
+> ### Overview
+> [[Leda Swanec]]'s lover and general of the armies of [[Hell]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | [[z_assets/CLI/races/tiefling.md\|Tiefling]] |
+> | Gender | Female |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | General |
+> | Home | [[The World/Regions/Hell.md\|Hell]] |
+> | Current Location | [[The World/Settlements/Crossed Mistletoe.md\|Crossed Mistletoe]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | [[z_assets/CLI/classes/rogue.md\|Rogue]] |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> - Ulvirra
 
 # Profile
 A brief description

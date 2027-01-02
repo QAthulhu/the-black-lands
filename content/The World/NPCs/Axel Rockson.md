@@ -4,7 +4,7 @@ aliases:
   - The Rusty Hag
 description: The Rusy Hag of [[Kaynamen's Drop]]
 created: 2026-04-05T08:06:34.959Z
-modified: 2026-12-25T13:05:46.643Z
+modified: 2027-01-02T07:42:45.626Z
 ---
 
 
@@ -13,7 +13,6 @@ modified: 2026-12-25T13:05:46.643Z
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > 
 > ### Overview
-> **Player:**   
 > The Rusy Hag of [[Kaynamen's Drop]]
 > 
 > ### 🧍 Basic Information

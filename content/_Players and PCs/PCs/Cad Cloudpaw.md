@@ -1,10 +1,10 @@
 ---
 publish: true
 aliases:
-  - None
+  - Cadow'pusht Cloudpaw
 description: A ranger from the party of heroes that can travel through planes.
 created: 2026-12-18T17:10:23.555Z
-modified: 2027-01-02T07:13:40.327Z
+modified: 2027-01-02T07:44:03.557Z
 ---
 
 > [!infobox]
@@ -40,7 +40,7 @@ modified: 2027-01-02T07:13:40.327Z
 > - [[The World/Factions/The Party of Heroes|The Party of Heroes]]
 > 
 > ### 🪞 Aliases
-> - None
+> - Cadow'pusht Cloudpaw
 
 # Profile
 A brief description

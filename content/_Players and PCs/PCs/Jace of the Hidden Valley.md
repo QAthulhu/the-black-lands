@@ -4,25 +4,41 @@ aliases:
   - Jacerion Zeisar Ludwig Berenger
 description: A monk in love with his cousin [[Hana of the Hidden Valley]].
 created: 2026-12-18T17:10:24.279Z
-modified: 2026-12-31T12:09:27.425Z
+modified: 2027-01-02T07:42:45.542Z
 ---
 
 > [!infobox]
 > # Jace of the Hidden Valley
 > ![[z_assets/images/Jace of the Hidden Valley/IMG-Jace of the Hidden Valley-20261231194918006.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | [[z_assets/CLI/races/half-elf.md|Half-Elf]] |
-> Age |  |
-> Gender | Male |
-> Home | [[The World/Settlements/The Hidden Valley.md|The Hidden Valley]]|
-> Current Location | [[The World/Settlements/Port 8.md|Port 8]] |
-> Occupation | Adventurer |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | [[z_assets/CLI/classes/monk.md|Monk]] - [[z_assets/CLI/classes/monk-way-of-shadow.md|Way of Shadow]]|
+> 
+> ### Overview
+> **Player:** Igi  
+> A monk in love with his cousin [[Hana of the Hidden Valley]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | [[z_assets/CLI/races/half-elf.md\|Half-Elf]] |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Adventurer |
+> | Home | [[The World/Settlements/The Hidden Valley.md\|The Hidden Valley]] |
+> | Current Location | [[The World/Settlements/Port 8.md\|Port 8]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | [[z_assets/CLI/classes/monk.md\|Monk]] |
+> | Subclass | [[z_assets/CLI/classes/monk-way-of-shadow.md\|Way of Shadow]] |
+> | Level | 9 |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Party of Heroes|The Party of Heroes]]
+> 
+> ### 🪞 Aliases
+> - Jacerion Zeisar Ludwig Berenger
 
 # Profile
 - Will do anything to protect [[Hana of the Hidden Valley]]

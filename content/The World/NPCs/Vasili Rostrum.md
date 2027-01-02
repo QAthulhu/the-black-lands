@@ -4,7 +4,7 @@ aliases:
   - 
 description: Servant of [[Dong Yue]].
 created: 2026-05-05T17:04:20.236Z
-modified: 2026-12-25T13:10:50.779Z
+modified: 2027-01-02T07:42:45.858Z
 ---
 
 
@@ -13,7 +13,6 @@ modified: 2026-12-25T13:10:50.779Z
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > 
 > ### Overview
-> **Player:**   
 > Servant of [[Dong Yue]].
 > 
 > ### 🧍 Basic Information

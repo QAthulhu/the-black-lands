@@ -2,7 +2,7 @@
 publish: true
 description: The goddess of forgotten nature and untamed beauty.
 created: 2026-02-03T15:41:44.236Z
-modified: 2026-12-25T13:05:46.848Z
+modified: 2027-01-02T07:44:03.804Z
 ---
 
 
@@ -21,7 +21,7 @@ modified: 2026-12-25T13:05:46.848Z
 > Type | Stat |
 > ---|---|
 > Type | Lesser Deity
-> Other Names | Goddess of Verdant Whispers,The Wild Bloom,Mistress of Hidden Roots |
+> Other Names |  |
 > Description | The goddess of forgotten nature and untamed beauty. |
 > Domain | Forgotten Nature,Groves |
 

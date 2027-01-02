@@ -2,26 +2,41 @@
 publish: true
 description: Leader of the [[Daughters of Lethander]] and ruler of [[Port 8]]
 created: 2026-03-04T19:52:49.944Z
-modified: 2026-12-25T13:10:50.677Z
+modified: 2027-01-02T07:42:45.777Z
 ---
 
 
 > [!infobox]
 > # Mother Ludmilla
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Female |
-> Occupation | Theocrat |
-> Home | [[The World/Settlements/Port 8.md|Port 8]]|
-> Current Location | [[The World/POI/The Sunspire.md|The Sunspire]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | Cleric |
+> 
+> ### Overview
+> Leader of the [[Daughters of Lethander]] and ruler of [[Port 8]]
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Female |
+> | Age |  |
+> | Height | 7'0 |
+> | Weight |  |
+> | Occupation | Theocrat |
+> | Home | [[The World/Settlements/Port 8.md\|Port 8]] |
+> | Current Location | [[The World/POI/The Sunspire.md\|The Sunspire]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | Cleric |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/Daughters of Lethander|Daughters of Lethander]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Involvement
 [[TBL - S03E19 - The Vote - 03-23-25]]

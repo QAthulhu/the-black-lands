@@ -2,27 +2,43 @@
 publish: true
 description: Son of [[Simpson Sturgil]] and the heir to [[House Sturgil]].
 created: 2026-02-03T14:20:11.163Z
-modified: 2026-12-25T13:10:50.647Z
+modified: 2027-01-02T07:44:03.758Z
 ---
 
 
 > [!infobox]
 > # Lukas Sturgil
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Male |
-> Occupation | Heir to [[House Sturgil]] |
-> Home | [[The World/Settlements/Raven's Rest.md|Raven's Rest]]|
-> Current Location | [[The World/POI/House Venture Palace.md|House Venture Palace]] |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> Son of [[Simpson Sturgil]] and the heir to [[House Sturgil]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Heir to [[House Sturgil]] |
+> | Home | [[The World/Settlements/Raven's Rest.md\|Raven's Rest]] |
+> | Current Location | [[The World/POI/House Venture Palace.md\|House Venture Palace]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/House Sturgil|House Sturgil]]
+>
+> - [[The World/Factions/The Stalwarts|The Stalwarts]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

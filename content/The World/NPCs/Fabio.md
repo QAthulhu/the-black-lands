@@ -1,27 +1,43 @@
 ---
 publish: true
+aliases:
+  - Seabiscuit
 description: The majestic Fabio.
 created: 2026-07-12T15:47:12.977Z
-modified: 2027-01-02T07:28:54.027Z
+modified: 2027-01-02T07:44:03.684Z
 ---
 
 > [!infobox]
 > # Fabio
 > ![[z_assets/images/Fabio/Fabio-original.webp|Fabio-original.webp]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Horse |
-> Age |  |
-> Gender | Male |
-> Home | [[The World/Settlements/Port 7.md|Port 7]]|
-> Current Location | [[John Faruz]]'s arm |
-> Other Names | Seabiscuit
-> Occupation | Horse |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | Warhorse |
+> 
+> ### Overview
+> The majestic Fabio.
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Horse |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Horse |
+> | Home | [[The World/Settlements/Port 7.md\|Port 7]] |
+> | Current Location | [[John Faruz]]'s arm |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | Warhorse |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> - Seabiscuit
 
 # Profile
 [[Valor Strongheart]]'s horse which he donated to [[John Faruz]] when he retired.

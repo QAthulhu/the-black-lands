@@ -2,27 +2,41 @@
 publish: true
 description: A wizard on the search for [[The Sovereign]].
 created: 2026-03-04T17:21:54.417Z
-modified: 2026-12-25T13:05:46.612Z
+modified: 2027-01-02T07:44:03.619Z
 ---
 
 
 > [!infobox]
 > # Agahnim
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Male |
-> Occupation | Wizard |
-> Home | Unknown|
-> Current Location | [[The World/Settlements/Port 7.md|Port 7]] |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | Wizard |
+> 
+> ### Overview
+> A wizard on the search for [[The Sovereign]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Wizard |
+> | Home | Unknown |
+> | Current Location | [[The World/Settlements/Port 7.md\|Port 7]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | Wizard |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

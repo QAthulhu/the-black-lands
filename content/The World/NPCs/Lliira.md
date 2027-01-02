@@ -2,7 +2,7 @@
 publish: true
 description: The goddess of joy.
 created: 2026-02-03T14:20:03.277Z
-modified: 2026-12-25T13:05:46.751Z
+modified: 2027-01-02T07:44:03.753Z
 ---
 
 
@@ -21,7 +21,7 @@ modified: 2026-12-25T13:05:46.751Z
 > Type | Stat |
 > ---|---|
 > Type | God
-> Other Names | Joybringer,Our Lady of Joy |
+> Other Names |  |
 > Description | The goddess of joy. |
 > Domain | Joy |
 

@@ -1,28 +1,44 @@
 ---
 publish: true
+aliases:
+  - Lady Eloise
 description: A young noble from [[Stenfeld]].
 created: 2026-02-03T14:20:11.149Z
-modified: 2027-01-02T07:13:40.376Z
+modified: 2027-01-02T07:44:03.662Z
 ---
 
 
 > [!infobox]
 > # Eloise Varok
 > ![[z_assets/images/Eloise Varok/Eloise Varok-20250304015441877.webp|Eloise Varok-20250304015441877.webp]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Vampire |
-> Age |  |
-> Gender | Female |
-> Occupation | Noble |
-> Home | [[The World/Settlements/Stenfeld.md|Stenfeld]]|
-> Current Location | [[The World/Settlements/Raven's Rest.md|Raven's Rest]] |
-> Other Names | Lady Eloise
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> A young noble from [[Stenfeld]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Vampire |
+> | Gender | Female |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Noble |
+> | Home | [[The World/Settlements/Stenfeld.md\|Stenfeld]] |
+> | Current Location | [[The World/Settlements/Raven's Rest.md\|Raven's Rest]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> - Lady Eloise
 
 # Profile
 A brief description

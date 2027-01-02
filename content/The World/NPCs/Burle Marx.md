@@ -5,7 +5,7 @@ aliases:
   - The Butcher of Virelya
 description: A captain of [[The Dusk Reavers]] and right-hand man of [[Valor Strongheart|Blake Blackblade]].
 created: 2026-07-02T18:26:24.051Z
-modified: 2027-01-02T07:13:40.426Z
+modified: 2027-01-02T07:42:45.641Z
 ---
 
 
@@ -14,7 +14,6 @@ modified: 2027-01-02T07:13:40.426Z
 > ![[z_assets/images/Burle Marx/Burle Marx-20260628193802097.webp|Burle Marx-20260628193802097.webp]]
 > 
 > ### Overview
-> **Player:**   
 > A captain of [[The Dusk Reavers]] and right-hand man of [[Valor Strongheart|Blake Blackblade]].
 > 
 > ### 🧍 Basic Information

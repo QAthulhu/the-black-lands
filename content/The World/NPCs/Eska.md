@@ -2,26 +2,41 @@
 publish: true
 description: Representative of [[The Beggar King]] and sister of [[Eskel]]
 created: 2026-03-04T19:52:49.706Z
-modified: 2026-12-31T12:09:52.904Z
+modified: 2027-01-02T07:42:45.676Z
 ---
 
 
 > [!infobox]
 > # Eska
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Female |
-> Occupation | Representative of [[The Beggar King]] |
-> Home | [[The World/Settlements/Crossed Mistletoe.md|Crossed Mistletoe]]|
-> Current Location | [[The World/Settlements/Lower Shades.md|Lower Shades]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> Representative of [[The Beggar King]] and sister of [[Eskel]]
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Female |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Representative of [[The Beggar King]] |
+> | Home | [[The World/Settlements/Crossed Mistletoe.md\|Crossed Mistletoe]] |
+> | Current Location | [[The World/Settlements/Lower Shades.md\|Lower Shades]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Beggar King|The Beggar King]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

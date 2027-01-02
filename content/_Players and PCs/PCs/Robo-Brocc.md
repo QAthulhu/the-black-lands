@@ -2,25 +2,43 @@
 publish: true
 description: A construct created by [[Gizmo]] and given life by [[The Party of Heroes]]. Gave his life to save [[The Made]].
 created: 2026-12-24T08:09:14.156Z
-modified: 2027-01-02T07:28:53.934Z
+modified: 2027-01-02T07:42:45.576Z
 ---
 
 > [!infobox]
 > # Robo-Brocc
 > ![[z_assets/images/Robo-Brocc/Robo-Brocc-20241202122439630.webp|Robo-Brocc-20241202122439630.webp]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Construct |
-> Age | P6M |
-> Gender | Male |
-> Home | [[The World/Factions/The Party of Heroes.md|The Party of Heroes]]|
-> Current Location | [[The World/POI/The All-Mind.md|The All-Mind]] |
-> Occupation | Adventurer |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | [[paladin|Paladin]]-[[sorcerer|Sorcerer]] |
+> 
+> ### Overview
+> **Player:** TJ  
+> A construct created by [[Gizmo]] and given life by [[The Party of Heroes]]. Gave his life to save [[The Made]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Construct |
+> | Gender | Male |
+> | Age | P6M |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Adventurer |
+> | Home | [[The World/Factions/The Party of Heroes.md\|The Party of Heroes]] |
+> | Current Location | [[The World/POI/The All-Mind.md\|The All-Mind]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | [[paladin\|Paladin]]-[[sorcerer\|Sorcerer]] |
+> | Subclass |  |
+> | Level | 9 |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Party of Heroes|The Party of Heroes]]
+>
+> - [[The World/Factions/The Made|The Made]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

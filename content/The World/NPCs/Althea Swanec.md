@@ -4,7 +4,7 @@ aliases:
   - 
 description: Sister of [[Leda Swanec]].
 created: 2026-02-03T15:57:54.721Z
-modified: 2026-12-25T13:05:46.621Z
+modified: 2027-01-02T07:44:03.623Z
 ---
 
 > [!infobox]
@@ -12,7 +12,6 @@ modified: 2026-12-25T13:05:46.621Z
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > 
 > ### Overview
-> **Player:**   
 > Sister of [[Leda Swanec]].
 > 
 > ### 🧍 Basic Information

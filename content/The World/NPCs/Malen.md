@@ -4,27 +4,41 @@ aliases:
   - 
 description: A general in [[Kagutsuchi]]'s army
 created: 2026-02-03T17:50:59.048Z
-modified: 2026-12-25T13:05:46.768Z
+modified: 2027-01-02T07:44:03.765Z
 ---
 
 
 > [!infobox]
 > # Malen
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | [[z_assets/CLI/races/tiefling.md|Tiefling]] |
-> Age |  |
-> Gender | Female |
-> Occupation | General |
-> Home | [[The World/Regions/Hell.md|Hell]]|
-> Current Location | [[Sunken Keep|Sunken Keep]] |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> A general in [[Kagutsuchi]]'s army
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | [[z_assets/CLI/races/tiefling.md\|Tiefling]] |
+> | Gender | Female |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | General |
+> | Home | [[The World/Regions/Hell.md\|Hell]] |
+> | Current Location | [[Sunken Keep\|Sunken Keep]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> - null
 
 # Profile
 A brief description

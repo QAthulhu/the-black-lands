@@ -2,26 +2,42 @@
 publish: true
 description: Son of [[Ezekiel Venture]] and heir to [[House Venture]].
 created: 2026-02-03T14:20:11.132Z
-modified: 2026-12-25T13:10:50.500Z
+modified: 2027-01-02T07:44:03.659Z
 ---
 
 > [!infobox]
 > # Ellend Venture
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Male |
-> Occupation | Heir to [[House Venture]] |
-> Home | [[The World/POI/House Venture Palace.md|House Venture Palace]]|
-> Current Location | [[The World/POI/House Venture Palace.md|House Venture Palace]] |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> Son of [[Ezekiel Venture]] and heir to [[House Venture]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Heir to [[House Venture]] |
+> | Home | [[The World/POI/House Venture Palace.md\|House Venture Palace]] |
+> | Current Location | [[The World/POI/House Venture Palace.md\|House Venture Palace]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/House Venture|House Venture]]
+>
+> - [[The World/Factions/The Stalwarts|The Stalwarts]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

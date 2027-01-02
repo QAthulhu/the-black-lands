@@ -16,8 +16,8 @@ modified: 2026-12-25T12:36:09.466Z
 ## NPCs
 |File|Class|Race|Description|Occupation|
 |---|---|---|---|---|
-|[[The World/NPCs/Coach Meatgrip\|Coach Meatgrip]]||Dwarf|Retired grudgby player and coach for the [[Mithril Stronghearts\|Mithril Stronghearts]].|Grudgby Coach|
-|[[The World/NPCs/Lunchbox Dreggs\|Lunchbox Dreggs]]||Goliath|Former [[Titanium Tarrasques\|Titanium Tarrasque]] and assistant florist.|Assistant Florist|
+|[[The World/NPCs/Coach Meatgrip\|Coach Meatgrip]]||Dwarf|Retired grudgby player and coach of the [[Mithril Stronghearts\|Mithril Stronghearts]].|Grudgby Coach|
+|[[The World/NPCs/Lunchbox Dreggs\|Lunchbox Dreggs]]||Goliath|Former [[Titanium Tarrasques\|Titanium Tarrasque]] and assistant florist to [[Petal Bramblefoot\|Petal Bramblefoot]].|Assistant Florist|
 |[[The World/NPCs/Max Steel\|Max Steel]]||Half-Orc|Former [[Titanium Tarrasques\|Titanium Tarrasque]], now head of security for [[Valor's Vault\|Valor's Vault]].|Bouncer|
 |[[The World/NPCs/Percival Quibblesworth\|Percival Quibblesworth]]||Human|The Vice Mayor of [[Port 7\|Port 7]].|Vice Mayor|
 |[[The World/NPCs/Trixi Vance\|Trixi Vance]]||Fire Genasi|Former grudgby player and assistant to Mayor [[Valor Strongheart\|Valor Strongheart]].|Mayor's Assistant|

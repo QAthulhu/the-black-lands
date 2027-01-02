@@ -4,7 +4,7 @@ aliases:
   - 
 description: Owner of [[Tidemother's Table]] desperately trying to keep her business afloat.
 created: 2026-06-07T06:04:01.816Z
-modified: 2027-01-02T07:13:40.386Z
+modified: 2027-01-02T07:42:45.780Z
 ---
 
 
@@ -13,7 +13,6 @@ modified: 2027-01-02T07:13:40.386Z
 > ![[z_assets/images/Nana Kettle/Nana Kettle-20260520003108546.webp|Nana Kettle-20260520003108546.webp]]
 > 
 > ### Overview
-> **Player:**   
 > Owner of [[Tidemother's Table]] desperately trying to keep her business afloat.
 > 
 > ### 🧍 Basic Information

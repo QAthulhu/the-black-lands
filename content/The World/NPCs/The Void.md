@@ -2,7 +2,7 @@
 publish: true
 description: Perfect Emptiness. The endless, hungry nothingness that exists outside of creation.
 created: 2026-02-03T14:20:11.120Z
-modified: 2026-12-25T13:05:46.855Z
+modified: 2027-01-02T07:44:03.807Z
 ---
 
 
@@ -22,7 +22,7 @@ modified: 2026-12-25T13:05:46.855Z
 > ---|---|
 > Type | Primordial God
 > Domain | Nothingness |
-> Other Names | The Dark One |
+> Other Names |  |
 > Description | Perfect Emptiness. The endless, hungry nothingness that exists outside of creation. |
 <iframe width="560" height="315" src="https://www.youtube.com/embed/PCfiqY05BpA?si=Tzif4qOSp1FYOrdy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

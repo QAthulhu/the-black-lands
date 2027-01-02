@@ -2,26 +2,41 @@
 publish: true
 description: A war mongering official of [[The Tinkers]]
 created: 2026-02-03T14:19:53.846Z
-modified: 2027-01-02T07:13:40.400Z
+modified: 2027-01-02T07:42:45.704Z
 ---
 
 
 > [!infobox]
 > # Havlock
 > ![[z_assets/images/Havlock/Havlock-20241216160155106.webp|Havlock-20241216160155106.webp]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race |  |
-> Age |  |
-> Gender | Male |
-> Occupation | Council member of [[The Tinkers]] |
-> Home | [[The World/Settlements/Ace's Foundry.md|Ace's Foundry]]|
-> Current Location | [[The World/Settlements/The Hive.md|The Hive]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> A war mongering official of [[The Tinkers]]
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race |  |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Council member of [[The Tinkers]] |
+> | Home | [[The World/Settlements/Ace's Foundry.md\|Ace's Foundry]] |
+> | Current Location | [[The World/Settlements/The Hive.md\|The Hive]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Tinkers|The Tinkers]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

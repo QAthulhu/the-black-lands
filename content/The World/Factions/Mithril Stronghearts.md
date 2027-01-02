@@ -23,7 +23,7 @@ Full description
 | Name                                                               | Description                                                                                   |
 | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- |
 | [[_Players and PCs/PCs/Barney Soggybottom.md\|Barney Soggybottom]] | A former fisherman on the search for an actual job to pay bills.                              |
-| [[The World/NPCs/Coach Meatgrip.md\|Coach Meatgrip]]               | Retired grudgby player and coach for the [[Mithril Stronghearts]].                            |
+| [[The World/NPCs/Coach Meatgrip.md\|Coach Meatgrip]]               | Retired grudgby player and coach of the [[Mithril Stronghearts]].                             |
 | [[_Players and PCs/PCs/Hjalmar Tordorroch.md\|Hjalmar Tordorroch]] | A writer and musician working as chief storyteller and head curator of the [[Hall of Heroes]] |
 | [[_Players and PCs/PCs/Petal Bramblefoot.md\|Petal Bramblefoot]]   | A former pit fighter-turned florist and part-time grudgby player.                             |
 

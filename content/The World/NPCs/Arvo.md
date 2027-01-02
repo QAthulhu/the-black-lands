@@ -2,26 +2,41 @@
 publish: true
 description: A former [[The Medicant Knights|Medicant Knight]] that spends his days drinking at [[The First Drop]]
 created: 2026-02-03T14:19:42.465Z
-modified: 2026-12-25T13:10:50.088Z
+modified: 2027-01-02T07:42:45.617Z
 ---
 
 
 > [!infobox]
 > # Arvo
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender |  |
-> Occupation | Former member of [[The Medicant Knights]]. |
-> Home | [[The World/Settlements/Crossed Mistletoe.md|Crossed Mistletoe]]|
-> Current Location | [[The World/Settlements/Crossed Mistletoe.md|Crossed Mistletoe]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> A former [[The Medicant Knights|Medicant Knight]] that spends his days drinking at [[The First Drop]]
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender |  |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Former member of [[The Medicant Knights]]. |
+> | Home | [[The World/Settlements/Crossed Mistletoe.md\|Crossed Mistletoe]] |
+> | Current Location | [[The World/Settlements/Crossed Mistletoe.md\|Crossed Mistletoe]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Beggar King|The Beggar King]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

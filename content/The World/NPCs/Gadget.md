@@ -2,26 +2,43 @@
 publish: true
 description: The president of [[The Tinkers]].
 created: 2026-07-12T15:47:13.000Z
-modified: 2026-12-25T13:10:50.545Z
+modified: 2027-01-02T07:42:45.691Z
 ---
 
 
 > [!infobox]
 > # Gadget
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Gnome |
-> Age |  |
-> Gender | Male |
-> Occupation | President of [[The Tinkers]]. |
-> Home | [[The World/Settlements/Ace's Foundry.md|Ace's Foundry]]|
-> Current Location | [[The World/POI/Main Forge.md|Main Forge]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | Artificer |
+> 
+> ### Overview
+> The president of [[The Tinkers]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Gnome |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | President of [[The Tinkers]]. |
+> | Home | [[The World/Settlements/Ace's Foundry.md\|Ace's Foundry]] |
+> | Current Location | [[The World/POI/Main Forge.md\|Main Forge]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | Artificer |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Tinkers|The Tinkers]]
+>
+> - [[The World/Factions/Council Dusk|Council Dusk]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

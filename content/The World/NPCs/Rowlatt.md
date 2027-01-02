@@ -4,7 +4,7 @@ aliases:
   - 
 description: A quick and nimble member of the [[House of Hearts]].
 created: 2026-06-28T11:34:04.820Z
-modified: 2027-01-02T07:13:40.388Z
+modified: 2027-01-02T07:42:45.807Z
 ---
 
 
@@ -13,7 +13,6 @@ modified: 2027-01-02T07:13:40.388Z
 > ![[z_assets/images/Rowlatt/Rowlatt-20260628193403695.webp|Rowlatt-20260628193403695.webp]]
 > 
 > ### Overview
-> **Player:**   
 > A quick and nimble member of the [[House of Hearts]].
 > 
 > ### 🧍 Basic Information

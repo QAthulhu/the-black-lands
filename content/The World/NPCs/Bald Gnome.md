@@ -2,26 +2,41 @@
 publish: true
 description: A bald gnome with a great, big, bushy beard and round spectacles.
 created: 2026-02-03T14:19:38.732Z
-modified: 2026-12-25T13:10:50.207Z
+modified: 2027-01-02T07:42:45.629Z
 ---
 
 
 > [!infobox]
 > # 
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Gnome |
-> Age |  |
-> Gender | Male |
-> Occupation | Representative of the [[The Tinkers]] |
-> Home | [[The World/Settlements/Ace's Foundry.md|Ace's Foundry]]|
-> Current Location | [[The World/Settlements/Ace's Foundry.md|Ace's Foundry]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | Artificer |
+> 
+> ### Overview
+> A bald gnome with a great, big, bushy beard and round spectacles.
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Gnome |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Representative of the [[The Tinkers]] |
+> | Home | [[The World/Settlements/Ace's Foundry.md\|Ace's Foundry]] |
+> | Current Location | [[The World/Settlements/Ace's Foundry.md\|Ace's Foundry]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | Artificer |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Tinkers|The Tinkers]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

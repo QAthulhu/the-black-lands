@@ -2,27 +2,41 @@
 publish: true
 description: A member of [[Lodge of Weavers]] and creditor of [[Remi LeBlanc]]'s debt.
 created: 2026-03-04T19:52:49.657Z
-modified: 2026-12-25T13:10:50.308Z
+modified: 2027-01-02T07:44:03.640Z
 ---
 
 
 > [!infobox]
 > # Cassiopeia
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Female |
-> Occupation | Member of the [[Lodge of Weavers]] |
-> Home | [[The World/POI/The Pinnacle.md|The Pinnacle]]|
-> Current Location | [[The World/POI/The Pinnacle.md|The Pinnacle]] |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> A member of [[Lodge of Weavers]] and creditor of [[Remi LeBlanc]]'s debt.
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Female |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Member of the [[Lodge of Weavers]] |
+> | Home | [[The World/POI/The Pinnacle.md\|The Pinnacle]] |
+> | Current Location | [[The World/POI/The Pinnacle.md\|The Pinnacle]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/Lodge of Weavers|Lodge of Weavers]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

@@ -2,27 +2,43 @@
 publish: true
 description: The head of [[House Venture]].
 created: 2026-02-03T14:20:11.156Z
-modified: 2026-12-25T13:10:50.525Z
+modified: 2027-01-02T07:44:03.678Z
 ---
 
 
 > [!infobox]
 > # Ezekiel Venture
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Male |
-> Occupation | Head of [[House Venture]] |
-> Home | [[The World/POI/House Venture Palace.md|House Venture Palace]]|
-> Current Location | [[The World/POI/House Venture Palace.md|House Venture Palace]] |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> The head of [[House Venture]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Head of [[House Venture]] |
+> | Home | [[The World/POI/House Venture Palace.md\|House Venture Palace]] |
+> | Current Location | [[The World/POI/House Venture Palace.md\|House Venture Palace]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/House Venture|House Venture]]
+>
+> - [[The World/Factions/The Stalwarts|The Stalwarts]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

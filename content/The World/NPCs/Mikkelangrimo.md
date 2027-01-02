@@ -2,26 +2,41 @@
 publish: true
 description: An ancient Stone Giant that trained [[Igvar]] in the ways of the Rune Knight
 created: 2026-06-07T05:59:35.351Z
-modified: 2027-01-02T07:13:40.415Z
+modified: 2027-01-02T07:42:45.772Z
 ---
 
 
 > [!infobox]
 > # Mikkelangrimo
 > ![[z_assets/images/Mikkelangrimo/Mikkelangrimo-20241216182620484.webp|Mikkelangrimo-20241216182620484.webp]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Stone Giant |
-> Age | 800 |
-> Gender | Male |
-> Occupation | Rune Carver |
-> Home | [[The World/Regions/Faerûn.md|Faerûn]]|
-> Current Location | [[The World/Regions/Jotunheim.md|Jotunheim]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | Rune Knight |
+> 
+> ### Overview
+> An ancient Stone Giant that trained [[Igvar]] in the ways of the Rune Knight
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Stone Giant |
+> | Gender | Male |
+> | Age | 800 |
+> | Height | 18'4 |
+> | Weight |  |
+> | Occupation | Rune Carver |
+> | Home | [[The World/Regions/Faerûn.md\|Faerûn]] |
+> | Current Location | [[The World/Regions/Jotunheim.md\|Jotunheim]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | Rune Knight |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

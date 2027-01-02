@@ -2,26 +2,41 @@
 publish: true
 description: A household construct by [[The Tinkers]] and the first to gain sentience.
 created: 2026-02-03T14:19:51.010Z
-modified: 2026-12-25T13:10:50.521Z
+modified: 2027-01-02T07:42:45.679Z
 ---
 
 
 > [!infobox]
 > # Eva
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Construct |
-> Age |  |
-> Gender | Female |
-> Occupation | Household construct. |
-> Home | [[The World/Settlements/The Hive.md|The Hive]]|
-> Current Location | [[The World/Settlements/The Hive.md|The Hive]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> A household construct by [[The Tinkers]] and the first to gain sentience.
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Construct |
+> | Gender | Female |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Household construct. |
+> | Home | [[The World/Settlements/The Hive.md\|The Hive]] |
+> | Current Location | [[The World/Settlements/The Hive.md\|The Hive]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Made|The Made]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

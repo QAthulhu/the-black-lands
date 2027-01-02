@@ -2,27 +2,41 @@
 publish: true
 description: An ancient red dragon that has made his hoard in the [[House Venture Vault]].
 created: 2026-03-04T19:52:43.361Z
-modified: 2026-12-25T13:05:46.696Z
+modified: 2027-01-02T07:44:03.693Z
 ---
 
 
 > [!infobox]
 > # Fafnir
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Red Dragon |
-> Age |  |
-> Gender | Male |
-> Occupation | Red Dragon |
-> Home | [[The World/POI/House Venture Vault.md|House Venture Vault]]|
-> Current Location | [[The World/POI/House Venture Vault.md|House Venture Vault]] |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> An ancient red dragon that has made his hoard in the [[House Venture Vault]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Red Dragon |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Red Dragon |
+> | Home | [[The World/POI/House Venture Vault.md\|House Venture Vault]] |
+> | Current Location | [[The World/POI/House Venture Vault.md\|House Venture Vault]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

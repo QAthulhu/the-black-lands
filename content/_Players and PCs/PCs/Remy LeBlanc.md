@@ -4,7 +4,7 @@ aliases:
   - None
 description: A traveling bard and a gambling addict.
 created: 2026-12-05T13:59:25.606Z
-modified: 2026-12-25T13:10:50.954Z
+modified: 2027-01-02T07:44:03.601Z
 ---
 
 > [!infobox]

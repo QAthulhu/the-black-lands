@@ -4,7 +4,7 @@ aliases:
   - 
 description: Leda's sidechick.
 created: 2026-06-25T18:15:29.157Z
-modified: 2026-12-25T13:05:46.755Z
+modified: 2027-01-02T07:42:45.746Z
 ---
 
 
@@ -13,7 +13,6 @@ modified: 2026-12-25T13:05:46.755Z
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > 
 > ### Overview
-> **Player:**   
 > Leda's sidechick.
 > 
 > ### 🧍 Basic Information

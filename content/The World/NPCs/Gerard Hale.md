@@ -2,26 +2,41 @@
 publish: true
 description: The butler in [[Velmont Keep]] and loyal servant to [[King Henry Velmont]]
 created: 2025-02-04T13:29:03.261Z
-modified: 2026-12-25T13:05:46.702Z
+modified: 2027-01-02T07:42:45.696Z
 ---
 
 
 > [!infobox]
 > # Gerard Hale
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Male |
-> Occupation | Butler |
-> Home | [[The World/POI/Velmont Keep.md|Velmont Keep]]|
-> Current Location | [[The World/POI/Velmont Keep.md|Velmont Keep]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> The butler in [[Velmont Keep]] and loyal servant to [[King Henry Velmont]]
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Butler |
+> | Home | [[The World/POI/Velmont Keep.md\|Velmont Keep]] |
+> | Current Location | [[The World/POI/Velmont Keep.md\|Velmont Keep]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

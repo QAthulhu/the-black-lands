@@ -4,7 +4,7 @@ aliases:
   - 
 description: Ruler of [[Diamond City]] and manager of the [[Diamond Tower]] casino.
 created: 2026-12-02T16:44:44.037Z
-modified: 2026-12-25T13:10:50.005Z
+modified: 2027-01-02T07:42:45.604Z
 ---
 
 
@@ -13,7 +13,6 @@ modified: 2026-12-25T13:10:50.005Z
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > 
 > ### Overview
-> **Player:**   
 > Ruler of [[Diamond City]] and manager of the [[Diamond Tower]] casino.
 > 
 > ### 🧍 Basic Information

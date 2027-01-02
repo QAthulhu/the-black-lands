@@ -2,26 +2,41 @@
 publish: true
 description: An apprentice smith working in the [[Main Forge]].
 created: 2026-02-03T14:19:42.540Z
-modified: 2026-12-25T13:10:50.708Z
+modified: 2027-01-02T07:42:45.803Z
 ---
 
 
 > [!infobox]
 > # Roland
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Dwarf |
-> Age |  |
-> Gender | Male |
-> Occupation | Apprentice smith |
-> Home | [[The World/Settlements/Ace's Foundry.md|Ace's Foundry]]|
-> Current Location | [[The World/POI/Main Forge.md|Main Forge]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> An apprentice smith working in the [[Main Forge]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Dwarf |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Apprentice smith |
+> | Home | [[The World/Settlements/Ace's Foundry.md\|Ace's Foundry]] |
+> | Current Location | [[The World/POI/Main Forge.md\|Main Forge]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Tinkers|The Tinkers]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

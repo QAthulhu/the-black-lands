@@ -2,27 +2,41 @@
 publish: true
 description: A member of the [[Daughters of Lethander]].
 created: 2025-05-25T10:10:41.830Z
-modified: 2026-12-25T13:10:50.731Z
+modified: 2027-01-02T07:44:03.794Z
 ---
 
 
 > [!infobox]
 > # Sister Adelhyde
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Female |
-> Occupation | Member of the [[Daughters of Lethander]] |
-> Home | [[The World/Settlements/Port 8.md|Port 8]]|
-> Current Location | [[The World/Settlements/Bridgertown.md|Bridgertown]] |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | Cleric |
+> 
+> ### Overview
+> A member of the [[Daughters of Lethander]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Female |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Member of the [[Daughters of Lethander]] |
+> | Home | [[The World/Settlements/Port 8.md\|Port 8]] |
+> | Current Location | [[The World/Settlements/Bridgertown.md\|Bridgertown]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | Cleric |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/Daughters of Lethander|Daughters of Lethander]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

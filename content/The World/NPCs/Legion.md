@@ -2,26 +2,43 @@
 publish: true
 description: A specialized unit of [[The Made]].
 created: 2026-07-12T15:47:13.016Z
-modified: 2026-12-25T13:10:28.837Z
+modified: 2027-01-02T07:42:45.742Z
 ---
 
 
 > [!infobox]
 > # Legion
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Construct |
-> Age |  |
-> Gender | None |
-> Occupation | Construct of [[The Made]] |
-> Home | [[The World/Settlements/The Hive.md|The Hive]]|
-> Current Location | [[The World/POI/The All-Mind.md|The All-Mind]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> A specialized unit of [[The Made]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Construct |
+> | Gender | None |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Construct of [[The Made]] |
+> | Home | [[The World/Settlements/The Hive.md\|The Hive]] |
+> | Current Location | [[The World/POI/The All-Mind.md\|The All-Mind]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Made|The Made]]
+>
+> - [[The World/Factions/Council Dusk|Council Dusk]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A bronze construct in the shape of a human. Contains more programs in its platform than most regular constructs from [[The Made]].

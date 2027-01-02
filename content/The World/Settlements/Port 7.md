@@ -101,7 +101,7 @@ view:
 |[[_Players and PCs/PCs/Barney Soggybottom\|Barney Soggybottom]]|A former fisherman on the search for an actual job to pay bills.|[[z_assets/CLI/races/human\|Human]]|Rat-catcher|
 |[[_Players and PCs/PCs/Hjalmar Tordorroch\|Hjalmar Tordorroch]]|A writer and musician working as chief storyteller and head curator of the [[Hall of Heroes\|Hall of Heroes]]|[[z_assets/CLI/races/human\|Human]]|Curator|
 |[[_Players and PCs/PCs/Valor Strongheart\|Valor Strongheart]]|A retired adventurer and the current mayor of [[Port 7\|Port 7]].|[[z_assets/CLI/races/human\|Human]]|Mayor|
-|[[The World/NPCs/Coach Meatgrip\|Coach Meatgrip]]|Retired grudgby player and coach for the [[Mithril Stronghearts\|Mithril Stronghearts]].|Dwarf|Grudgby Coach|
+|[[The World/NPCs/Coach Meatgrip\|Coach Meatgrip]]|Retired grudgby player and coach of the [[Mithril Stronghearts\|Mithril Stronghearts]].|Dwarf|Grudgby Coach|
 |[[The World/NPCs/Fabio\|Fabio]]|The majestic Fabio.|Horse|Horse|
 |[[The World/NPCs/Gizmo Rockstein\|Gizmo Rockstein]]|A gnome artificer that is more than meets the eye.|[[z_assets/CLI/races/gnome\|Gnome]]|Artificer|
 |[[The World/NPCs/Grease\|Grease]]|[[Gizmo\|Gizmo]]'s former assisstant and mechanic of [[The Gizmo\|The Gizmo]]|[[z_assets/CLI/races/half-orc\|Half-Orc]]|Mechanic|
@@ -109,7 +109,7 @@ view:
 |[[The World/NPCs/Hot Pockets\|Hot Pockets]]|An enterprising merchant and businessman.|Gnome|Merchant|
 |[[The World/NPCs/Jason\|Jason]]|A bright young boy.|Human|Ship Hand|
 |[[The World/NPCs/Kiki the Mokonoko\|Kiki the Mokonoko]]|An orange mokonoko with a parrot head and affinity to fire. It is proud and bold, always leading when walking.|Mokonoko|Mount|
-|[[The World/NPCs/Lunchbox Dreggs\|Lunchbox Dreggs]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]] and assistant florist.|Goliath|Assistant Florist|
+|[[The World/NPCs/Lunchbox Dreggs\|Lunchbox Dreggs]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]] and assistant florist to [[Petal Bramblefoot\|Petal Bramblefoot]].|Goliath|Assistant Florist|
 |[[The World/NPCs/Max Steel\|Max Steel]]|Former [[Titanium Tarrasques\|Titanium Tarrasque]], now head of security for [[Valor's Vault\|Valor's Vault]].|Half-Orc|Bouncer|
 |[[The World/NPCs/Meowra\|Meowra]]|A cleric at a temple in [[Port 7\|Port 7]]|Tabaxi|Cleric|
 |[[The World/NPCs/Nine Featherfalls\|Nine Featherfalls]]|The local cleric of [[Port 7\|Port 7]] and tavern owner of [[The Solemn Sphere\|The Solemn Sphere]]|Human|Innkeeper|

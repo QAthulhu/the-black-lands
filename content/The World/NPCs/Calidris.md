@@ -2,7 +2,7 @@
 publish: true
 description: The lesser deity of wayfarers and storytellers.
 created: 2026-02-03T18:32:42.754Z
-modified: 2026-12-25T13:05:46.657Z
+modified: 2027-01-02T07:44:03.636Z
 ---
 
 
@@ -21,7 +21,7 @@ modified: 2026-12-25T13:05:46.657Z
 > Type | Stat |
 > ---|---|
 > Type | Lesser Deity
-> Other Names | The Wandering Flame,The Hearthkeeper,Bearer of Golden Embers |
+> Other Names |  |
 > Description | The lesser deity of wayfarers and storytellers. |
 > Domain | Embers,Hearth |
 

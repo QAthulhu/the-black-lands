@@ -2,26 +2,41 @@
 publish: true
 description: A blacksmith in [[Ace's Foundry]]
 created: 2026-02-03T14:19:42.478Z
-modified: 2026-12-25T13:10:50.255Z
+modified: 2027-01-02T07:42:45.636Z
 ---
 
 
 > [!infobox]
 > # Belle
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Gnome |
-> Age |  |
-> Gender | Female |
-> Occupation | Blacksmith |
-> Home | [[The World/Settlements/Ace's Foundry.md|Ace's Foundry]]|
-> Current Location | [[The World/Settlements/Ace's Foundry.md|Ace's Foundry]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> A blacksmith in [[Ace's Foundry]]
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Gnome |
+> | Gender | Female |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Blacksmith |
+> | Home | [[The World/Settlements/Ace's Foundry.md\|Ace's Foundry]] |
+> | Current Location | [[The World/Settlements/Ace's Foundry.md\|Ace's Foundry]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Tinkers|The Tinkers]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

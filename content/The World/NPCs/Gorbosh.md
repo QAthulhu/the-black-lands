@@ -1,28 +1,44 @@
 ---
 publish: true
+aliases:
+  - Goblin Boss
 description: The boss of [[The Stone Foot Clan]]
 created: 2025-04-18T08:55:38.048Z
-modified: 2026-12-25T13:10:50.562Z
+modified: 2027-01-02T07:44:03.708Z
 ---
 
 
 > [!infobox]
 > # Gorbosh
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Goblin |
-> Age | 30 |
-> Gender | Male |
-> Occupation | Goblin Boss |
-> Home | [[The World/POI/Mount Thargrum.md|Mount Thargrum]]|
-> Current Location | [[The World/POI/Mount Thargrum.md|Mount Thargrum]] |
-> Other Names | Goblin Boss
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> The boss of [[The Stone Foot Clan]]
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Goblin |
+> | Gender | Male |
+> | Age | 30 |
+> | Height | 3'7 |
+> | Weight | 60 |
+> | Occupation | Goblin Boss |
+> | Home | [[The World/POI/Mount Thargrum.md\|Mount Thargrum]] |
+> | Current Location | [[The World/POI/Mount Thargrum.md\|Mount Thargrum]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level | 8 |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Stone Foot Clan|The Stone Foot Clan]]
+> 
+> ### 🪞 Aliases
+> - Goblin Boss
 
 # Profile
 A brief description

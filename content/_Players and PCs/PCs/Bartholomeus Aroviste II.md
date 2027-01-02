@@ -2,25 +2,43 @@
 publish: true
 description: A strange foreign wizard in thick robes that can control the forces of gravity.
 created: 2026-12-18T17:10:23.205Z
-modified: 2027-01-02T07:32:21.447Z
+modified: 2027-01-02T07:42:45.506Z
 ---
 
 > [!infobox]
 > # Bartholomeus Aroviste II
 > ![[z_assets/images/Bartholomeus Aroviste II/IMG-Bartholomeus Aroviste II-20270102151148036.webp|IMG-Bartholomeus Aroviste II-20270102151148036.webp]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Unknown |
-> Age |  |
-> Gender | Male |
-> Occupation | Archeologist |
-> Home | [[The World/Regions/Droskyn.md|Droskyn]]|
-> Current Location | [[The World/Settlements/Port 7.md|Port 7]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | [[wizard|Wizard]]/[[rogue|Rogue]] - Graviturgy/[[rogue-soulknife-tce|Soulknife]]|
+> 
+> ### Overview
+> **Player:** Igi  
+> A strange foreign wizard in thick robes that can control the forces of gravity.
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Unknown |
+> | Gender | Male |
+> | Age |  |
+> | Height | 5'8 |
+> | Weight |  |
+> | Occupation | Archeologist |
+> | Home | [[The World/Regions/Droskyn.md\|Droskyn]] |
+> | Current Location | [[The World/Settlements/Port 7.md\|Port 7]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | [[wizard\|Wizard]]/[[rogue\|Rogue]] |
+> | Subclass | Graviturgy/[[rogue-soulknife-tce\|Soulknife]] |
+> | Level | 9 |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/The Party of Heroes|The Party of Heroes]]
+>
+> - [[The World/Factions/The Grey Vicars|The Grey Vicars]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

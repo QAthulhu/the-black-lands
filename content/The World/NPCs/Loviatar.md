@@ -2,7 +2,7 @@
 publish: true
 description: The goddess of pain and servant of [[Bane]]
 created: 2026-06-19T15:48:09.411Z
-modified: 2026-12-25T13:05:46.758Z
+modified: 2027-01-02T07:44:03.756Z
 ---
 
 
@@ -21,7 +21,7 @@ modified: 2026-12-25T13:05:46.758Z
 > Type | Stat |
 > ---|---|
 > Type | God
-> Other Names | The Maiden of Pain |
+> Other Names |  |
 > Description | The goddess of pain and servant of [[Bane]] |
 > Domain | Pain |
 

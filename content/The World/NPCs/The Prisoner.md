@@ -2,26 +2,41 @@
 publish: true
 description: A devil trapped in the [[Lower Shades]]
 created: 2026-02-03T14:19:38.839Z
-modified: 2026-12-25T13:10:50.753Z
+modified: 2027-01-02T07:42:45.836Z
 ---
 
 
 > [!infobox]
 > # The Prisoner
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Devil |
-> Age |  |
-> Gender |  |
-> Occupation |  |
-> Home | [[The World/Regions/Hell.md|Hell]]|
-> Current Location | [[The World/Settlements/Lower Shades.md|Lower Shades]] |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> A devil trapped in the [[Lower Shades]]
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Devil |
+> | Gender |  |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation |  |
+> | Home | [[The World/Regions/Hell.md\|Hell]] |
+> | Current Location | [[The World/Settlements/Lower Shades.md\|Lower Shades]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/Hell 43|Hell 43]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

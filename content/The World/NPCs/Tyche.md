@@ -2,7 +2,7 @@
 publish: true
 description: The God of Luck and ruler of [[Mischief]].
 created: 2026-04-05T08:12:57.963Z
-modified: 2026-12-25T13:05:46.862Z
+modified: 2027-01-02T07:44:03.816Z
 ---
 
 
@@ -21,7 +21,7 @@ modified: 2026-12-25T13:05:46.862Z
 > Type | Stat |
 > ---|---|
 > Type | God
-> Other Names | Grey God of Luck |
+> Other Names |  |
 > Description | The God of Luck and ruler of [[Mischief]]. |
 > Domain | Luck |
 

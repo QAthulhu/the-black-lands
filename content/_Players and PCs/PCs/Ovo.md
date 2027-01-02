@@ -4,7 +4,7 @@ aliases:
   - None
 description: A mystical guardian charged with protecting [[John Faruz]].
 created: 2026-06-30T16:54:55.446Z
-modified: 2027-01-02T07:28:53.885Z
+modified: 2027-01-02T07:44:03.596Z
 ---
 
 > [!infobox]

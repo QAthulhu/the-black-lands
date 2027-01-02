@@ -2,25 +2,40 @@
 publish: true
 description: Devil in a red mask that tried to steal [[The Resurrection Stone]]
 created: 2026-07-12T15:47:13.027Z
-modified: 2026-12-25T13:05:46.807Z
+modified: 2027-01-02T07:42:45.791Z
 ---
 
 > [!infobox]
 > # Oscar
 > 
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Devil |
-> Age |  |
-> Gender |  |
-> Occupation | [[Gizmo|Gizmo's]] assistant |
-> Home | [[The World/Settlements/Lower Shades.md|Lower Shades]]|
-> Current Location | Unknown |
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> Devil in a red mask that tried to steal [[The Resurrection Stone]]
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Devil |
+> | Gender |  |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | [[Gizmo\|Gizmo's]] assistant |
+> | Home | [[The World/Settlements/Lower Shades.md\|Lower Shades]] |
+> | Current Location | Unknown |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> 
 
 # Biography
 - Season 3

@@ -2,27 +2,41 @@
 publish: true
 description: A devil in an obsidian mask and high-ranking member of the [[Takers Guild]].
 created: 2026-02-03T17:50:59.038Z
-modified: 2026-12-25T13:10:50.536Z
+modified: 2027-01-02T07:44:03.696Z
 ---
 
 
 > [!infobox]
 > # Fallibor
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | [[z_assets/CLI/races/tiefling.md|Tiefling]] |
-> Age |  |
-> Gender | Male |
-> Occupation | Mercenary |
-> Home | Unknown|
-> Current Location | Unknown |
-> Other Names | 
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class | [[z_assets/CLI/classes/rogue.md|Rogue]] |
+> 
+> ### Overview
+> A devil in an obsidian mask and high-ranking member of the [[Takers Guild]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | [[z_assets/CLI/races/tiefling.md\|Tiefling]] |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Mercenary |
+> | Home | Unknown |
+> | Current Location | Unknown |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class | [[z_assets/CLI/classes/rogue.md\|Rogue]] |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/Takers Guild|Takers Guild]]
+> 
+> ### 🪞 Aliases
+> 
 
 # Profile
 A brief description

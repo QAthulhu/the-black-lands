@@ -1,28 +1,44 @@
 ---
 publish: true
+aliases:
+  - Percy
 description: The Vice Mayor of [[Port 7]].
 created: 2026-03-04T19:30:52.032Z
-modified: 2026-12-25T20:48:32.429Z
+modified: 2027-01-02T07:44:03.782Z
 ---
 
 
 > [!infobox]
 > # Percival Quibblesworth
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Human |
-> Age |  |
-> Gender | Male |
-> Occupation | Vice Mayor |
-> Home | [[The World/Settlements/Port 7.md|Port 7]]|
-> Current Location | [[The World/Settlements/Port 7.md|Port 7]] |
-> Other Names | Percy
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> The Vice Mayor of [[Port 7]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Human |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Vice Mayor |
+> | Home | [[The World/Settlements/Port 7.md\|Port 7]] |
+> | Current Location | [[The World/Settlements/Port 7.md\|Port 7]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> 
+> 
+> ### 🪞 Aliases
+> - Percy
 
 # Profile
 A brief description

@@ -4,7 +4,7 @@ aliases:
   - None
 description: A tiefling artificer with a passion for guns and exotic attire.
 created: 2025-10-23T19:03:31.369Z
-modified: 2027-01-02T07:28:53.928Z
+modified: 2027-01-02T07:44:03.551Z
 ---
 
 

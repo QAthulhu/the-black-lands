@@ -1,28 +1,44 @@
 ---
 publish: true
-description: Retired grudgby player and coach for the [[Mithril Stronghearts]].
+aliases:
+  - Sturgis Fellwood
+description: Retired grudgby player and coach of the [[Mithril Stronghearts]].
 created: 2025-06-16T15:46:46.388Z
-modified: 2026-12-25T13:10:50.477Z
+modified: 2027-01-02T07:44:44.518Z
 ---
 
 
 > [!infobox]
 > # Coach Meatgrip
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
-> ###### Basic Information
-> Type | Stat |
-> ---|---|
-> Race | Dwarf |
-> Age |  |
-> Gender | Male |
-> Occupation | Grudgby Coach |
-> Home | [[The World/Settlements/Port 7.md|Port 7]]|
-> Current Location | [[The World/Settlements/Port 7.md|Port 7]] |
-> Other Names | Sturgis Fellwood
-> ###### Rules Info
-> Type | Stat |
-> ---|---|
-> Class |  |
+> 
+> ### Overview
+> Retired grudgby player and coach of the [[Mithril Stronghearts]].
+> 
+> ### 🧍 Basic Information
+> | Field | Detail |
+> |:------|:--------|
+> | Race | Dwarf |
+> | Gender | Male |
+> | Age |  |
+> | Height |  |
+> | Weight |  |
+> | Occupation | Grudgby Coach |
+> | Home | [[The World/Settlements/Port 7.md\|Port 7]] |
+> | Current Location | [[The World/Settlements/Port 7.md\|Port 7]] |
+> 
+> ### ⚔️ Rules & Stats
+> | Field | Detail |
+> |:------|:--------|
+> | Class |  |
+> | Subclass |  |
+> | Level |  |
+> 
+> ### 🏰 Affiliations
+> - [[The World/Factions/Mithril Stronghearts|Mithril Stronghearts]]
+> 
+> ### 🪞 Aliases
+> - Sturgis Fellwood
 
 # Profile
 A brief description

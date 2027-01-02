@@ -4,7 +4,7 @@ aliases:
   - 
 description: A member of [[The Lucky Syndicate]].
 created: 2026-04-05T15:04:47.897Z
-modified: 2026-12-25T13:10:50.630Z
+modified: 2027-01-02T07:42:45.737Z
 ---
 
 
@@ -13,7 +13,6 @@ modified: 2026-12-25T13:10:50.630Z
 > ![[z_assets/images/placeholder_image.webp|cover hsmall]]
 > 
 > ### Overview
-> **Player:**   
 > A member of [[The Lucky Syndicate]].
 > 
 > ### 🧍 Basic Information
