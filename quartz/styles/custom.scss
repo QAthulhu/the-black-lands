@@ -654,11 +654,14 @@ $gallery-radius: 6px;
   > .callout-content {
     display: block; // the theme makes callouts a grid, which would block the columns
     padding: 0;
-    column-count: 3;
-    column-gap: $gallery-gap;
 
+    // the columns live on the paragraph that holds the images (columns inside a
+    // "display: contents" wrapper are unreliable in some browsers)
     p {
-      display: contents; // let the images flow into the columns
+      display: block;
+      margin: 0;
+      column-count: 3;
+      column-gap: $gallery-gap;
     }
 
     br {
@@ -692,7 +695,7 @@ $gallery-radius: 6px;
   }
 
   @for $n from 1 through 6 {
-    &[data-callout-metadata~="#{$n}"] > .callout-content {
+    &[data-callout-metadata~="#{$n}"] > .callout-content p {
       column-count: $n;
     }
   }
@@ -704,6 +707,11 @@ $gallery-radius: 6px;
   column-count: auto;
   grid-template-columns: repeat(4, 1fr);
   gap: $gallery-gap;
+
+  p {
+    display: contents; // the images are the grid items
+    column-count: auto;
+  }
 
   .gl-fig { margin: 0; }
 
@@ -1015,7 +1023,7 @@ $gallery-radius: 6px;
   }
 
   // galleries: two columns at most
-  .callout[data-callout="gallery"] > .callout-content {
+  .callout[data-callout="gallery"] > .callout-content p {
     column-count: 2;
   }
 
